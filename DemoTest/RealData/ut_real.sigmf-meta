@@ -1,0 +1,15 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:version": "1.0.0",
+    "core:sample_rate": 250000000,
+    "core:description": "https://rnl-data.ae.utexas.edu/datastore/supplementaryMaterial/qin-starlink-pilots/raw-iq-data/exemplar250-257.zip"
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 12075117197.1668
+    }
+  ],
+  "annotations": []
+}

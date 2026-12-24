@@ -1,0 +1,8 @@
+{'sample_rate_hz': 6000, 'center_frequency_hz': 0, 'samples': 327680, 'full_windows': 5, 'max_feature_error_db': 4.687450427809381e-11, 'kind': 'full_window_comparison'}
+{'sample_rate_hz': 12000, 'center_frequency_hz': 0, 'samples': 327680, 'full_windows': 5, 'max_feature_error_db': 3.814697265625e-06, 'kind': 'full_window_comparison'}
+{'sample_rate_hz': 48000, 'center_frequency_hz': 0, 'samples': 327680, 'full_windows': 5, 'max_feature_error_db': 3.814742576935259e-06, 'kind': 'full_window_comparison'}
+{'sample_rate_hz': 250000, 'center_frequency_hz': 0, 'samples': 327680, 'full_windows': 5, 'max_feature_error_db': 3.814701173610047e-06, 'kind': 'full_window_comparison'}
+{'sample_rate_hz': 6000000, 'center_frequency_hz': 0, 'samples': 9830400, 'full_windows': 5, 'max_feature_error_db': 3.8146808591932313e-06, 'kind': 'full_window_comparison'}
+{'sample_rate_hz': 20000000, 'center_frequency_hz': 0, 'samples': 32768000, 'full_windows': 5, 'max_feature_error_db': 7.629438670164745e-06, 'kind': 'full_window_comparison'}
+{'sample_rate_hz': 50000000, 'center_frequency_hz': 0, 'samples': 65536, 'full_windows': 0, 'max_feature_error_db': None, 'kind': 'short_input_acceptance_only'}
+{'sample_rate_hz': 240000000, 'center_frequency_hz': 0, 'samples': 65536, 'full_windows': 0, 'max_feature_error_db': None, 'kind': 'short_input_acceptance_only'}

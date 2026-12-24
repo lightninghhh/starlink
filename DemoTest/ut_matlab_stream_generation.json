@@ -1,0 +1,23 @@
+{
+  "frames": 1500,
+  "samples": 1.2E+7,
+  "sample_rate_hz": 6.0E+6,
+  "native_sample_rate_hz": 2.4E+8,
+  "center_frequency_hz": 1.20751171875E+10,
+  "seconds": 2,
+  "dtype": "cf32_le",
+  "shape": [
+    1.2E+7,
+    1
+  ],
+  "numpy_shape": 1.2E+7,
+  "iq_order": "I0,Q0,I1,Q1,...",
+  "fir_taps": 801,
+  "fir_group_delay_input_samples": 400,
+  "fir_group_delay_output_samples": 10,
+  "whole_vs_stream_max_error": 1.0179146870343963E-15,
+  "cfo_hz": 15000,
+  "frequency_slope_hz_per_s": 100,
+  "model_snr_db": 20.028318299142498,
+  "elapsed_seconds": 52.8966855
+}

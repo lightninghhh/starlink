@@ -1,0 +1,129 @@
+{
+  "target": "D:\\实习项目\\starlink-clean-20261224-111727",
+  "copied_from": "D:\\实习项目\\starlink-module",
+  "removed_derived_files": [
+    "cpp-reference/starlink_test.exe",
+    "interface.json",
+    "comparison.json",
+    "channel_comparison.json",
+    "ut_structural_channel_comparison.json",
+    "ut_matlab_stream_comparison.json",
+    "ut_matlab_stream_matlab_comparison.json",
+    "文档规范检查.json",
+    "input_range.json",
+    "ut_matlab_frame.mat",
+    "ut_matlab_frame.cf32",
+    "ut_matlab_frame.json",
+    "ut_matlab_stream.sigmf-data",
+    "ut_matlab_stream.sigmf-meta",
+    "ut_matlab_stream_generation.json",
+    "ut_matlab_stream_matlab_reference.mat",
+    "ut_structural_channel.sigmf-data",
+    "ut_structural_channel.sigmf-meta",
+    "generation.json"
+  ],
+  "tests": [
+    {
+      "test": "build_cpp",
+      "exit_code": 0,
+      "seconds": 10.362520456314087
+    },
+    {
+      "test": "interface",
+      "exit_code": 0,
+      "seconds": 0.5387667000013607,
+      "final_source_rerun": true
+    },
+    {
+      "test": "python_generator",
+      "exit_code": 0,
+      "seconds": 59.85808730125427
+    },
+    {
+      "test": "matlab_generator_reference",
+      "exit_code": 0,
+      "seconds": 64.63779401779175
+    },
+    {
+      "test": "legacy_regression",
+      "exit_code": 0,
+      "seconds": 2.289901899999677,
+      "final_source_rerun": true
+    },
+    {
+      "test": "python_capture",
+      "exit_code": 0,
+      "seconds": 0.6450805999993463,
+      "final_source_rerun": true
+    },
+    {
+      "test": "matlab_capture",
+      "exit_code": 0,
+      "seconds": 0.7007603999991261,
+      "final_source_rerun": true
+    },
+    {
+      "test": "independent_matlab",
+      "exit_code": 0,
+      "seconds": 0.7275876999992761,
+      "final_source_rerun": true
+    },
+    {
+      "test": "input_range",
+      "exit_code": 0,
+      "seconds": 33.991881699999794,
+      "final_source_rerun": true
+    },
+    {
+      "test": "adversarial",
+      "exit_code": 0,
+      "seconds": 4.637927300000229,
+      "final_source_rerun": true
+    },
+    {
+      "test": "statistics",
+      "exit_code": 0,
+      "seconds": 10.34624199999962,
+      "final_source_rerun": true
+    },
+    {
+      "test": "cpp_trace",
+      "exit_code": 0,
+      "seconds": 11.47919229999934,
+      "final_source_rerun": true
+    },
+    {
+      "test": "recorded_envelopes",
+      "exit_code": 0,
+      "seconds": 7.276651399999537,
+      "final_source_rerun": true
+    },
+    {
+      "test": "counterexample",
+      "exit_code": 0,
+      "seconds": 1.0192679000010685,
+      "final_source_rerun": true
+    },
+    {
+      "test": "plots",
+      "exit_code": 0,
+      "seconds": 1.536614179611206
+    },
+    {
+      "test": "recorded_iq",
+      "exit_code": 0,
+      "seconds": 0.8777302999988024,
+      "final_source_rerun": true
+    }
+  ],
+  "source_sha256": {
+    "Source\\analyze_envelope.py": "f2cd13839866ba4f9b2054dd33fb46c7d73f96d4d90ff1e5a5d1431b0be10bb2",
+    "Source\\create_detector.py": "0229f20a35ceece70da7d17850fd773ebb399a361e5999e7f2830f534c7f415e",
+    "Source\\process_samples.py": "65dbf00a5ac1a4599f0eb016015bc203a01a73b6a28f13889616cb3265df4b42",
+    "Source\\read_iq.py": "06c59b7fb36d71c104380854be485b3f6876cd72fa1d18762a720b6a85d34893",
+    "Source\\validate_iq.py": "bfbf5ef511de869368a661d93d5b67afdbc7df760595f2aeebc37cd01861e98b"
+  },
+  "passed": true,
+  "supplemental_test_note": "Real IQ input fixtures added after initial copy; unchanged Source SHA256 retained; this test rerun in the reproduction directory.",
+  "final_source_note": "Added strict boolean/array parameter rejection after initial reproduction; all affected detector tests rerun in reproduction directory, generators/build unchanged."
+}

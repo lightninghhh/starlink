@@ -1,0 +1,10 @@
+                samples: 320000
+         sample_rate_hz: 240000000
+    center_frequency_hz: 1.2075e+10
+                seconds: 0.0013
+          guard_samples: 1088
+          frame_rate_hz: 750
+          average_power: 0.9927
+              pss_power: 1
+              sss_power: 0.9947
+

@@ -1,0 +1,35 @@
+{
+  "clean_directory_reproduced": true,
+  "overview_characters": 87,
+  "functional_requirements": 9,
+  "performance_requirements": 7,
+  "all_requirements_have_test_rows": true,
+  "unique_agents": true,
+  "unique_headings": true,
+  "unique_project_address": true,
+  "broken_markdown_links": [],
+  "own_python_file_count": 25,
+  "evidence_files": [
+    "adversarial.json",
+    "clean_reproduction.json",
+    "comparison.json",
+    "counterexample.json",
+    "input_range.json",
+    "interface.json",
+    "ut_matlab_stream_comparison.json",
+    "ut_matlab_stream_generation.json",
+    "ut_matlab_stream_matlab_comparison.json",
+    "ut_structural_channel_comparison.json",
+    "交付边界检查.json",
+    "文档规范检查.json"
+  ],
+  "manual_review": [
+    "Historical statuses replaced by current results; old versions archived",
+    "Test result claims restricted to observed cases",
+    "Directory and project identity definitions remain in AGENTS only"
+  ],
+  "not_completed": [
+    "independently_labeled_long_real_iq_accuracy",
+    "unbounded_or_exhaustive_input_proof_not_claimed"
+  ]
+}

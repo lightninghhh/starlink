@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/ece257b/starlink-passive-detection/main/README.md",
+    "file": "README.txt",
+    "sha256": "d32c4c7223ba3e159fd1a8355962d9903e23cc6e4337b617b1e0381f7d198329"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ece257b/starlink-passive-detection/main/sentinel/starlink_sentinel.py",
+    "file": "sentinel_source.txt",
+    "sha256": "aefcee90666d3b951ee65ff791d69711ea117598119350cfa274ff097789dba5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ece257b/starlink-passive-detection/main/scripts/2_plot_750hz_fingerprint.py",
+    "file": "fingerprint_script.txt",
+    "sha256": "c28f4efbd75500cc68ab503dfd545bf0f9c426da1e3f0ffc52881f2944f32d7e"
+  }
+]

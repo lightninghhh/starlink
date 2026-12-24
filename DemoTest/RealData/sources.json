@@ -1,0 +1,32 @@
+[
+  {
+    "name": "env_z3.3_2026-03-13T16-35-59-567315.npy",
+    "bytes": 2440608,
+    "source": "https://raw.githubusercontent.com/ece257b/starlink-passive-detection/main/data/envelopes/env_z3.3_2026-03-13T16-35-59-567315.npy",
+    "sha256": "fc2bdd972eec01e1250b07c29ac757df6e2e53368db751f81f8eefc2010c616c"
+  },
+  {
+    "name": "env_z3.4_2026-03-13T18-49-10-348202.npy",
+    "bytes": 2440608,
+    "source": "https://raw.githubusercontent.com/ece257b/starlink-passive-detection/main/data/envelopes/env_z3.4_2026-03-13T18-49-10-348202.npy",
+    "sha256": "8c386bccd0fc990d652135f23f34d409f7ce76ff86b3fce66c31d0bbd0ea30e1"
+  },
+  {
+    "name": "env_z3.5_2026-03-13T17-45-22-803885.npy",
+    "bytes": 2440608,
+    "source": "https://raw.githubusercontent.com/ece257b/starlink-passive-detection/main/data/envelopes/env_z3.5_2026-03-13T17-45-22-803885.npy",
+    "sha256": "c77dd0fc5cdf203ec444443897634a18c9d427bea4feb7f9ec720f32474bf075"
+  },
+  {
+    "name": "env_z4.3_2026-03-13T17-26-27-068591.npy",
+    "bytes": 2440608,
+    "source": "https://raw.githubusercontent.com/ece257b/starlink-passive-detection/main/data/envelopes/env_z4.3_2026-03-13T17-26-27-068591.npy",
+    "sha256": "275ca240a8a719cf95989a94a99845548fbf5286a9a280ad169d0d11a7a149b0"
+  },
+  {
+    "name": "env_z4.4_2026-02-28T11-02-39-737567.npy",
+    "bytes": 2440608,
+    "source": "https://raw.githubusercontent.com/ece257b/starlink-passive-detection/main/data/envelopes/env_z4.4_2026-02-28T11-02-39-737567.npy",
+    "sha256": "013b3638d87f01238036ca2e34a764e6f5dfdec227d7ab17d5fbba667f9e7d63"
+  }
+]

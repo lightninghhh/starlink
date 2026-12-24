@@ -1,0 +1,3 @@
+lto-wrapper.exe: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper.exe: note: see the '-flto' option documentation for more information
+Archived reference build succeeded; existing project sources unchanged.

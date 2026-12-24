@@ -1,0 +1,122 @@
+{
+  "metadata_rejections": 60,
+  "metadata_cases": [
+    "top_list",
+    "global_missing",
+    "global_list",
+    "core:sample_rateNone",
+    "core:sample_rateTrue",
+    "core:sample_rate'200000'",
+    "core:sample_rate0",
+    "core:sample_rate-1",
+    "core:sample_ratenan",
+    "core:sample_rateinf",
+    "core:sample_rate10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "core:num_channels0",
+    "core:num_channels2",
+    "core:num_channelsTrue",
+    "core:num_channels'1'",
+    "core:offset1",
+    "core:offset-1",
+    "core:offsetTrue",
+    "core:trailing_bytes1",
+    "core:trailing_bytesTrue",
+    "core:versionNone",
+    "core:version1",
+    "core:version''",
+    "core:datatype'cf64_le'",
+    "core:datatype'rf32_le'",
+    "core:datatype'cf32_be'",
+    "core:sample_startNone",
+    "core:sample_startTrue",
+    "core:sample_start-1",
+    "core:sample_start1",
+    "core:sample_start'0'",
+    "core:frequencyNone",
+    "core:frequencyTrue",
+    "core:frequency'0'",
+    "core:frequencynan",
+    "core:frequencyinf",
+    "core:frequency10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "core:header_bytes1",
+    "core:header_bytesTrue",
+    "core:header_bytes-1",
+    "capturesNone",
+    "captures{}",
+    "captures[]",
+    "captures[None]",
+    "captures[{}, {}]",
+    "annotationsNone",
+    "annotations{}",
+    "annotations[None]",
+    "annotations[{'core:sample_start': -1}]",
+    "annotations[{'core:sample_start': 100}]",
+    "annotations[{'core:sample_start': 0, 'core:sample_count': 100}]"
+  ],
+  "amplitude_tests": [
+    {
+      "amplitude": 0.0,
+      "result": "finite"
+    },
+    {
+      "amplitude": 1e-40,
+      "result": "finite"
+    },
+    {
+      "amplitude": 1e-20,
+      "result": "finite"
+    },
+    {
+      "amplitude": 1e-10,
+      "result": "finite"
+    },
+    {
+      "amplitude": 1.0,
+      "result": "finite"
+    },
+    {
+      "amplitude": 10000.0,
+      "result": "finite"
+    },
+    {
+      "amplitude": 10000000000.0,
+      "result": "finite"
+    },
+    {
+      "amplitude": 1e+19,
+      "result": "finite"
+    },
+    {
+      "amplitude": 3.4028234663852886e+38,
+      "result": "explicit_error_and_state_invalidated"
+    }
+  ],
+  "varied_amplitude_tests": [
+    {
+      "amplitude": 1e-20,
+      "result": "finite"
+    },
+    {
+      "amplitude": 1,
+      "result": "finite"
+    },
+    {
+      "amplitude": 10000.0,
+      "result": "finite"
+    },
+    {
+      "amplitude": 10000000000.0,
+      "result": "explicit_error_and_state_invalidated"
+    },
+    {
+      "amplitude": 1e+19,
+      "result": "explicit_error_and_state_invalidated"
+    }
+  ],
+  "extreme_rate_checks_passed": true,
+  "long_window_count": 1000,
+  "equivalent_envelope_seconds": 327.68,
+  "long_test_wall_seconds": 3.846110899999985,
+  "forced_overflow_scale": 2.0,
+  "scope": "finite adversarial suite; long accumulation tested directly, not infinite-time proof"
+}

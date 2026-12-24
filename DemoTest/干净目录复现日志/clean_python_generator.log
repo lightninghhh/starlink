@@ -1,0 +1,31 @@
+{
+  "samples": 12000000,
+  "seconds": 2.0,
+  "sample_rate_hz": 6000000,
+  "center_frequency_hz": 12075117187.5,
+  "frames": 1500,
+  "seed": 20261224,
+  "shape": [
+    12000000
+  ],
+  "dtype": "<c8",
+  "iq_order": "I0,Q0,I1,Q1,...",
+  "channel_scenario": {
+    "cfo_hz": 15000,
+    "frequency_slope_hz_per_s": 100,
+    "amplitude_ripple": 0.1,
+    "ripple_hz": 0.2,
+    "echo_delay_samples": 2,
+    "echo_gain": 0.25,
+    "echo_phase_rad": 0.7,
+    "complex_noise_variance": 0.0002
+  },
+  "model_snr_db": 20.23567836542217,
+  "wall_seconds": 62.253464899999926,
+  "caveats": [
+    "not calibrated to a particular real capture",
+    "no Doppler time-scaling",
+    "uniform random QAM distribution, not MATLAB symbol-by-symbol mapping",
+    "no independent MATLAB equivalence due local startup failure"
+  ]
+}

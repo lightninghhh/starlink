@@ -1,0 +1,43 @@
+                samples: 320000
+         sample_rate_hz: 240000000
+    center_frequency_hz: 1.2075e+10
+                seconds: 0.0013
+          guard_samples: 1088
+          frame_rate_hz: 750
+          average_power: 0.9927
+              pss_power: 1
+              sss_power: 0.9947
+
+frames=250/1500 samples=2000000 elapsed=9.4s
+frames=500/1500 samples=4000000 elapsed=17.5s
+frames=750/1500 samples=6000000 elapsed=26.1s
+frames=1000/1500 samples=8000000 elapsed=34.4s
+frames=1250/1500 samples=10000000 elapsed=43.6s
+frames=1500/1500 samples=12000000 elapsed=52.9s
+                            frames: 1500
+                           samples: 12000000
+                    sample_rate_hz: 6000000
+             native_sample_rate_hz: 240000000
+               center_frequency_hz: 1.2075e+10
+                           seconds: 2
+                             dtype: 'cf32_le'
+                             shape: [12000000 1]
+                       numpy_shape: 12000000
+                          iq_order: 'I0,Q0,I1,Q1,...'
+                          fir_taps: 801
+     fir_group_delay_input_samples: 400
+    fir_group_delay_output_samples: 10
+         whole_vs_stream_max_error: 1.0179e-15
+                            cfo_hz: 15000
+          frequency_slope_hz_per_s: 100
+                      model_snr_db: 20.0283
+                   elapsed_seconds: 52.8967
+
+MATLAB_REFERENCE_OK
+    1.0000  749.9550   22.6996         0
+    2.0000  749.9550   21.8538         0
+    3.0000  749.9550   21.2950         0
+    4.0000  749.9700   21.4064    1.0000
+    5.0000  749.9550   21.3122    1.0000
+    6.0000  749.9550   21.3358    1.0000
+

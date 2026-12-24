@@ -1,0 +1,17 @@
+{
+  "input": {
+    "sample_count": 12000000,
+    "sample_rate_hz": 6000000,
+    "center_frequency_hz": 12075117187.5,
+    "shape": [
+      12000000
+    ],
+    "dtype": "<c8",
+    "iq_order": "I0,Q0,I1,Q1,...",
+    "byte_order": "little"
+  },
+  "final_complete_windows": 6,
+  "final_feature_db": 21.335847854614258,
+  "detected": true,
+  "note": "Intermediate envelope from independent MATLAB; spectrum from Python; same input, compared in existing numeric tests. GUI shows last published snapshot rather than final internal window."
+}

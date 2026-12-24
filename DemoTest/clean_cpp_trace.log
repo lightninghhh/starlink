@@ -1,0 +1,22 @@
+samples=12000000 signal_seconds=2 wall_seconds=0.21903
+{
+  "all_fft_power_relative_l2": 1.8953492259081265e-07,
+  "instrumented_telemetry_exact_to_unmodified": true,
+  "exported_windows": 6,
+  "all_group_envelope_points": 400000,
+  "fft_complex_relative_l2": 1.9215567068742585e-07,
+  "accumulation_trajectory_relative_l2": 1.2363076279065678e-07,
+  "harmonic_records": 1488,
+  "reconstructed_feature_error_db": 1.2056066687193834e-06,
+  "original_sha256": "74343a652995a5c4f78ce761035fb2aa740420e8125a380249929d35d7862615",
+  "instrumented_sha256": "1101edac5721db2804cd69382c9ebd3b1078f3c4066bcb2053198cf5d761b43a",
+  "power_samples": 12000000,
+  "envelope_samples": 393216,
+  "power_exact": true,
+  "envelope_exact": true,
+  "window_exact": true,
+  "fft_power_relative_l2": 1.8204393147521545e-07,
+  "accumulated_relative_l2": 1.1621370031513578e-07,
+  "final_feature_db": 21.335847854614258,
+  "scope": "observability-only patch in temporary reference copy; complete arrays for this finite input, not all possible inputs"
+}

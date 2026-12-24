@@ -1,0 +1,15 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 6000000,
+    "core:version": "1.0.0",
+    "core:description": "UT-derived mixed-modulation structural simulation with continuous neighbor-overlap resampling and scenario channel; NOT real capture"
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 12075117187.5
+    }
+  ],
+  "annotations": []
+}
