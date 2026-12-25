@@ -1,9 +1,0 @@
-{
-  "passed": true,
-  "sections": 8,
-  "all_relative_links_exist": true,
-  "evidence_copies_exact": true,
-  "long_input_files_sha256_verified": true,
-  "single_html_no_network_or_javascript": true,
-  "screen_rendering_status": "not verified: browser policy blocks file URLs; structural and attachment checks passed"
-}

@@ -47,5 +47,7 @@
     "no full OnAir GUI/hardware port",
     "no C++ random-bit identity",
     "no independent real-world accuracy proof"
-  ]
+  ],
+  "record_status": "historical",
+  "current_scope_note": "旧Source布局迁移阶段的静态检查；当前结构/哈希请使用文档规范检查.json及clean_reproduction.json。"
 }
