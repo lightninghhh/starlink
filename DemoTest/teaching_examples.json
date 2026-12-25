@@ -1,0 +1,89 @@
+{
+  "document": "Doc/星链周期特征检测模块_教案.md",
+  "document_sha256": "a1a3d943d9eb175243a668c34d30c7c27cb53367acf638f55ee6aa40333c66bb",
+  "python_version": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "execution_method": "Current Source import path; Python blocks extracted from this document; dependencies already installed",
+  "exercises": [
+    {
+      "exercise": 1,
+      "exit_code": 0,
+      "stdout": "lesson A passed\n",
+      "stderr": "",
+      "code_sha256": "8eb3e277f9d1531c7c79aabb3ee9188bb9667da8b0ccc813cb01e6fb385428e3"
+    },
+    {
+      "exercise": 2,
+      "exit_code": 0,
+      "stdout": "lesson B passed\n",
+      "stderr": "",
+      "code_sha256": "cfa0fa77ab0e57af2bfd2117f3a0155fd72a0bfec55b8f61163eb13d7fd80b0e"
+    },
+    {
+      "exercise": 3,
+      "exit_code": 0,
+      "stdout": "lesson C passed\n",
+      "stderr": "",
+      "code_sha256": "4d5c5563f07010732ac1bd3c58e585a3aff9028e96cea7ee220f756f17dbbee6"
+    }
+  ],
+  "cli_cases": [
+    {
+      "source": "signal",
+      "exit_code": 0,
+      "processed_samples": 12000037,
+      "complete_windows": 6,
+      "pending_power_samples": 7,
+      "pending_envelope_samples": 6785,
+      "eof": true,
+      "padded_samples": 0,
+      "final_detector": {
+        "detected": true,
+        "feature_db": 14.496238708496094,
+        "measured_hz": 749.955
+      },
+      "plots": {
+        "plotted": true,
+        "preview_samples": 65536,
+        "stft_shape": [
+          1024,
+          127
+        ],
+        "frequency_reference": "baseband; RF coordinate = frequency_hz + center_frequency_hz",
+        "power_units": "relative STFT power, not calibrated dBm/Hz",
+        "output_spectrum": "accumulated envelope periodicity power, scaled",
+        "spectrum_scale": 1.0
+      }
+    },
+    {
+      "source": "noise",
+      "exit_code": 0,
+      "processed_samples": 12000037,
+      "complete_windows": 6,
+      "pending_power_samples": 7,
+      "pending_envelope_samples": 6785,
+      "eof": true,
+      "padded_samples": 0,
+      "final_detector": {
+        "detected": false,
+        "feature_db": 1.4095758199691772,
+        "measured_hz": 749.9699999999999
+      },
+      "plots": {
+        "plotted": true,
+        "preview_samples": 65536,
+        "stft_shape": [
+          1024,
+          127
+        ],
+        "frequency_reference": "baseband; RF coordinate = frequency_hz + center_frequency_hz",
+        "power_units": "relative STFT power, not calibrated dBm/Hz",
+        "output_spectrum": "accumulated envelope periodicity power, scaled",
+        "spectrum_scale": 1.0
+      }
+    }
+  ],
+  "all_examples_passed": true,
+  "full_22_test_suite_rerun": false,
+  "file_input_lesson_rerun": false,
+  "scope": "Teaching examples and built-in signal/noise commands; not a real-world identification accuracy claim"
+}
