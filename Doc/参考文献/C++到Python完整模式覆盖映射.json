@@ -1,0 +1,146 @@
+{
+  "upstream_commit": "d411bcfdc2e2cef0ca376d21c677d8a267a1b671",
+  "mappings": [
+    {
+      "behavior": "模式身份和调谐",
+      "cpp_location": "core/src/satmisc/satdetect_systems.cpp:30,52; satdetect_live.cpp:419",
+      "python_files": [
+        "get_mode_config.py"
+      ],
+      "evidence": [
+        "mode_contract.json"
+      ]
+    },
+    {
+      "behavior": "建立/配置/就绪",
+      "cpp_location": "satdetect_live.cpp:87,373,374,378",
+      "python_files": [
+        "create_mode.py",
+        "configure_mode.py",
+        "query_readiness.py",
+        "create_detector.py"
+      ],
+      "evidence": [
+        "mode_contract.json"
+      ]
+    },
+    {
+      "behavior": "运行控制",
+      "cpp_location": "satdetect_live.cpp:376,379..381,388..390",
+      "python_files": [
+        "set_center_frequency.py",
+        "set_threshold.py",
+        "reset_receiver.py",
+        "clear_results.py"
+      ],
+      "evidence": [
+        "mode_contract.json"
+      ]
+    },
+    {
+      "behavior": "输入合同及数值安全",
+      "cpp_location": "satdetect_live.cpp:388..411; cf32 interface",
+      "python_files": [
+        "validate_scalar.py",
+        "validate_iq.py"
+      ],
+      "evidence": [
+        "interface.json",
+        "adversarial.json"
+      ]
+    },
+    {
+      "behavior": "功率包络和周期算法",
+      "cpp_location": "satdetect_live.cpp:219..267",
+      "python_files": [
+        "process_samples.py",
+        "analyze_envelope.py"
+      ],
+      "evidence": [
+        "cpp_trace.json",
+        "ut_matlab_stream_matlab_comparison.json"
+      ]
+    },
+    {
+      "behavior": "快照/摘要",
+      "cpp_location": "satdetect_live.cpp:314..370,412; satdetect_tel.h:69..80",
+      "python_files": [
+        "feed_mode.py",
+        "read_telemetry.py",
+        "format_summary.py"
+      ],
+      "evidence": [
+        "mode_contract.json"
+      ]
+    },
+    {
+      "behavior": "内置信号/噪声源",
+      "cpp_location": "satdetect_gen.cpp:13..36,59..88; makeSatDetectSynth",
+      "python_files": [
+        "create_generator.py",
+        "configure_generator.py",
+        "generate_symbols.py",
+        "modulate_symbols.py",
+        "generate_samples.py"
+      ],
+      "evidence": [
+        "generator_contract.json"
+      ]
+    },
+    {
+      "behavior": "源增益和8位ADC",
+      "cpp_location": "source.cpp:produceMode; dsp/quant8.h",
+      "python_files": [
+        "quantize_samples.py"
+      ],
+      "evidence": [
+        "generator_gain.json"
+      ]
+    },
+    {
+      "behavior": "文件、独立宿主和三图",
+      "cpp_location": "engine integration + app/satmisc/satdetect_ui.cpp:234..257; independent host replacement",
+      "python_files": [
+        "read_iq.py",
+        "run_receiver.py",
+        "plot_results.py"
+      ],
+      "evidence": [
+        "runner_contract.json"
+      ]
+    }
+  ],
+  "excluded_or_no_effect": [
+    {
+      "item": "setSignalOffset",
+      "reason": "原版空函数，无计算行为可迁移"
+    },
+    {
+      "item": "setStartUtc/baseUtc",
+      "reason": "只影响Carrier轨道匹配时标；Starlink FrameGap不读它"
+    },
+    {
+      "item": "setSatellites/TLE",
+      "reason": "starlink.tleMatch=false，UI不推送TLE，未迁移其他模式"
+    },
+    {
+      "item": "setLogCallback",
+      "reason": "固定文件只有存储setter，未见调用，无FrameGap输出效果"
+    },
+    {
+      "item": "Carrier/Channel/RepeatSeq/ISS hopping",
+      "reason": "其他模式分支，不属于Starlink detector"
+    },
+    {
+      "item": "ImGui/设备驱动/插件/全宿主设置",
+      "reason": "用独立Python宿主替代，用户已明确无需嵌入OnAir"
+    }
+  ],
+  "compatibility_differences": [
+    "SciPy FFT容差而非浮点位相同",
+    "NumPy随机流统计与结构一致，不复刻C++随机比特",
+    "无效参数与极值保护更严格",
+    "周期谱共同缩放是长期累计安全扩展",
+    "三图为独立新增观察输出，不声称复制原GUI像素"
+  ]
+}

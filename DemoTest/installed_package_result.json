@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "requested_samples": 12000000,
+  "processed_samples": 12000000,
+  "processed_seconds": 2.0,
+  "eof": true,
+  "padded_samples": 0,
+  "complete_windows": 6,
+  "pending_power_samples": 0,
+  "pending_envelope_samples": 6784,
+  "final_detector": {
+    "detected": true,
+    "feature_db": 14.496238708496094,
+    "measured_hz": 749.955
+  },
+  "last_published": {
+    "seq": 8,
+    "state": 2,
+    "cfoHz": 0.0,
+    "snrDb": 14.56736946105957,
+    "levelDb": -200.0,
+    "dataValid": true,
+    "blocksOk": 1,
+    "blocksBad": 0,
+    "standard": 555,
+    "timeSec": 1.769472,
+    "inputRate": 6000000.0,
+    "binHz": 0.0,
+    "centreHz": 11325000000.0,
+    "catalog": 0,
+    "lines": [],
+    "channels": [],
+    "frames": [
+      {
+        "rateHz": 750.0,
+        "measuredHz": 749.955,
+        "levelDb": 14.56736946105957,
+        "detected": true,
+        "name": "Starlink detector"
+      }
+    ],
+    "spectrum": []
+  },
+  "summary": "Starlink detector detected: 14.6 dB",
+  "plots": {
+    "plotted": false,
+    "reason": "fewer than two preview samples",
+    "preview_samples": 0
+  },
+  "identity_confirmed": false
+}

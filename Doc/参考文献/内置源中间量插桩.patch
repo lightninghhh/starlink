@@ -1,0 +1,43 @@
+--- original
++++ observability
+@@ -4,6 +4,7 @@
+ // Test signals of the satellite detector modes. Nothing is transmitted; the samples only exist in memory or a file.
+ #include "dect2/satmisc/satdetect_live.h"
+ #include <cmath>
++#include <fstream>
+ #include <random>
+ #include <vector>
+ 
+@@ -11,6 +12,8 @@
+ using namespace satmisc;
+ 
+ namespace {
++size_t traceSymbols=0,tracePositions=0;
++std::ofstream traceCoefficients("native_coefficients.cf32",std::ios::binary),traceOutput("native_symbols.cf32",std::ios::binary),traceGuards("native_guards.u8",std::ios::binary);
+ class SatDetectSynth : public ModeSynth {
+ public:
+     SatDetectSynth(const SatSystem& s, const SynthConfig& c, double rate) : s_(s), rate_(rate), g_(77), n_(0.f, 1.f), u_(0.f, 1.f) {
+@@ -62,6 +65,7 @@
+         const double pos = frameT_;
+         frameT_ += 1;
+         if (frameT_ >= frame_) { frameT_ -= frame_; }
++        if(tracePositions++<2000000){unsigned char g=pos>=frame_*(302.0*1056.0/320000.0);traceGuards.write((char*)&g,1);}
+         if (pos >= frame_ * (302.0 * 1056.0 / 320000.0)) return cf32(0, 0);
+         if (symPos_ >= sym_.size()) makeSymbol();
+         return sym_[symPos_++] * (float)amp_;
+@@ -74,6 +78,7 @@
+         const int K = 32;
+         for (int k = 0; k < K; k++) {
+             const double re = u_(g_) < 0.5 ? 1 : -1, im = u_(g_) < 0.5 ? 1 : -1;
++            if(traceSymbols<64){cf32 c((float)re,(float)im);traceCoefficients.write((char*)&c,8);}
+             // carrier k - K/2 at sample i is the root (k - K/2) i mod N of the circle
+             const size_t inc = (size_t)((k - K / 2 + (long)K * (long)N) % (long)N);
+             for (size_t i = 0, q = 0; i < N; i++, q = q + inc >= N ? q + inc - N : q + inc) {
+@@ -83,6 +88,7 @@
+         }
+         const float sc = 1.f / std::sqrt((float)K * 2);
+         for (auto& v : sym_) v *= sc;
++        if(traceSymbols<64){traceOutput.write((char*)sym_.data(),sym_.size()*8);traceSymbols++;}
+         symPos_ = 0;
+     }
+     // Random QPSK with a 40 us sequence repeated every period

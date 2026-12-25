@@ -1,0 +1,164 @@
+{
+  "upstream_commit": "d411bcfdc2e2cef0ca376d21c677d8a267a1b671",
+  "selection": "Starlink detector reachable mode implementation, contracts, UI and integration references; not a full build checkout",
+  "archive": "Starlink整模式源码基线.zip",
+  "archive_sha256": "e4a2ec4304ca47e5cef0819136732ef0c420c0ec8ce6ab2b2be2a23a8b23e641",
+  "files": [
+    {
+      "path": "core/include/dect2/common/ring.h",
+      "bytes": 11320,
+      "sha256": "eed5c08b3647e1d1aa22d5e6c2c437fa488c31ce6399eef335ca59bada4e2701",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/include/dect2/common/ring.h",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/include/dect2/satmisc/satdetect_live.h",
+      "bytes": 3619,
+      "sha256": "3c52930173f71d48162c3238fc0885eaceb73fdb9ea83f946e62ff55d12556d7",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/include/dect2/satmisc/satdetect_live.h",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/include/dect2/satmisc/satdetect_tel.h",
+      "bytes": 3416,
+      "sha256": "2d06ed0dc2c5f141ac790417aff33ca97e2a5aab5bc88a05ba806d7345bcb90b",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/include/dect2/satmisc/satdetect_tel.h",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/include/dect2/engine/mode_tuning.h",
+      "bytes": 5504,
+      "sha256": "9f7f10fde33b048e19d9ba0e5b713d0c9c29ed5c5381a4ba67e7b76329d12357",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/include/dect2/engine/mode_tuning.h",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/include/dect2/engine/mode_synth.h",
+      "bytes": 1804,
+      "sha256": "a55df339c611e081b759f6d585bd08a5f64eec1378542d130f37a520c9604666",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/include/dect2/engine/mode_synth.h",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/include/dect2/source/source.h",
+      "bytes": 27527,
+      "sha256": "d463c763b00beecc89b4f0b21d643a0abdd4d2b36474693e07e3767de7a1c8be",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/include/dect2/source/source.h",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/src/satmisc/satdetect_systems.cpp",
+      "bytes": 5132,
+      "sha256": "a4fcfdc257f31126d16ac7b16439ecbeed274f177602b8fe7313225c8ad2f230",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/src/satmisc/satdetect_systems.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/src/satmisc/satdetect_live.cpp",
+      "bytes": 20647,
+      "sha256": "74343a652995a5c4f78ce761035fb2aa740420e8125a380249929d35d7862615",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/src/satmisc/satdetect_live.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/src/satmisc/satdetect_gen.cpp",
+      "bytes": 5392,
+      "sha256": "92519e9b956cbd663ee0c0e72a8ee4e00021ab369ec9e008580cabfa37241824",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/src/satmisc/satdetect_gen.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/src/engine/modes.cpp",
+      "bytes": 61419,
+      "sha256": "16f1255ac3c5f64e13da669235adb463f5a4f55ec54e1f69e76473804bfcedf8",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/src/engine/modes.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/src/engine/engine_start.cpp",
+      "bytes": 78424,
+      "sha256": "3367070032973457899f282b1f3f58c040b2c302837a3038ea5ec4447add7e7a",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/src/engine/engine_start.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/src/engine/engine_telemetry.cpp",
+      "bytes": 34658,
+      "sha256": "747c7d1eef89bc14b60319a93b1f44c12269ced299123323d1613ce55fab5088",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/src/engine/engine_telemetry.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "app/ui/mode_table.cpp",
+      "bytes": 250424,
+      "sha256": "4ec5fcb868353f326f8cd42446b7086624ac19d35badbe48fa8bfa2e661b8e6f",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/app/ui/mode_table.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "app/panels/modeui.cpp",
+      "bytes": 35758,
+      "sha256": "3386208b3b8e0df963f8fa81b52916ed5156851e113dfd99b92b15ec7c1148b9",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/app/panels/modeui.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "app/satmisc/satdetect_ui.cpp",
+      "bytes": 14278,
+      "sha256": "cd5156866fc866b5ffeeb7d32a7a2a15e013a43f2e704ace3d93ad85464518fd",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/app/satmisc/satdetect_ui.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "docs/SAT-MISC-3.8.md",
+      "bytes": 6625,
+      "sha256": "0b569f227bd0816d9c2b562f4f70a754a4ced3f77883f6b7a26c63d000c2d09f",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/docs/SAT-MISC-3.8.md",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/LICENSE",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "ADDITIONAL-TERMS.md",
+      "bytes": 2021,
+      "sha256": "a0238fc91b7fa25458d59ac830ca951b836da10eef9c1bb2e9265436308fc9f2",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/ADDITIONAL-TERMS.md",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "CONTRIBUTORS.md",
+      "bytes": 38009,
+      "sha256": "eae953fff3f8ac3c25dab9cac92ca987c7a7afa743b065e460494dc28bd55a48",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/CONTRIBUTORS.md",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/src/source/source.cpp",
+      "bytes": 39360,
+      "sha256": "0d57ee3748e91ae94b6c9c4ddbf6daf37c538358c16c3852bc4c5bcf0c489997",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/src/source/source.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/src/engine/engine_place.cpp",
+      "bytes": 33387,
+      "sha256": "7ab6674b2d83e81a87c9be3a9f30abbef1942355e51fde4bab3341089825bb64",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/src/engine/engine_place.cpp",
+      "matches_previous_ignoring_crlf": true
+    },
+    {
+      "path": "core/include/dect2/dsp/quant8.h",
+      "bytes": 1195,
+      "sha256": "1eec75a4761abf6cdc78687f4325a95bac693173ba0c65a18c6cb25350c39075",
+      "source_url": "https://raw.githubusercontent.com/adswill/OnAir-SDR/d411bcfdc2e2cef0ca376d21c677d8a267a1b671/core/include/dect2/dsp/quant8.h",
+      "matches_previous_ignoring_crlf": true
+    }
+  ],
+  "differences_from_previous_local_snapshot": [],
+  "source_count": 22
+}

@@ -1,0 +1,112 @@
+{
+  "step": 1,
+  "source_research_completed": true,
+  "admission_tool_tested": true,
+  "tool_test_cases": 11,
+  "acquired_eligible_long_real_iq": false,
+  "step_exit_condition_met": false,
+  "eligible_count": 0,
+  "candidates": [
+    {
+      "id": "UT_EXEMPLAR",
+      "source_url": "https://rnl-data.ae.utexas.edu/datastore/supplementaryMaterial/qin-starlink-pilots/raw-iq-data/exemplar250-257.zip",
+      "kind": "real IQ",
+      "sample_rate_hz": 250000000,
+      "duration_seconds": 0.05,
+      "local_file_verified": true,
+      "status": "rejected_short",
+      "reason": "actual 12500000 complex points; needs 327680000 at this Fs for four windows"
+    },
+    {
+      "id": "UCSD_SNIPPET",
+      "source_url": "https://github.com/ece257b/starlink-passive-detection/tree/main/data/snippets",
+      "kind": "real IQ",
+      "sample_rate_hz": 50000000,
+      "duration_seconds": 0.1,
+      "local_file_verified": true,
+      "status": "rejected_short",
+      "reason": "actual 5000000 complex points; only one snippet listed; no loop/concatenation"
+    },
+    {
+      "id": "UCSD_ENVELOPES",
+      "source_url": "https://github.com/ece257b/starlink-passive-detection",
+      "kind": "processed power envelope",
+      "duration_seconds": 30,
+      "records": 5,
+      "status": "not_raw_iq",
+      "reason": "already averaged envelope; cannot reconstruct IQ phase; existing stage-only comparison retained"
+    },
+    {
+      "id": "UK_MONITORING",
+      "source_url": "https://zenodo.org/records/8400658",
+      "readme_url": "https://zenodo.org/records/8400658/files/readme.txt?download=1",
+      "kind": "frequency-power scans",
+      "status": "not_raw_iq",
+      "reason": "downloaded readme and plotting code identify scans in frequency/power; calendar month does not mean continuous time-domain IQ"
+    },
+    {
+      "id": "UT_COURSE",
+      "source_url": "https://rnl-data.ae.utexas.edu/datastore/spaceSystemsSigProcCourse/",
+      "metadata_url": "https://rnl-data.ae.utexas.edu/datastore/spaceSystemsSigProcCourse/starlink_ku.json",
+      "kind": "candidate real IQ",
+      "sample_rate_hz": 250000000,
+      "declared_sample_count": 12500000000,
+      "declared_duration_seconds": 50,
+      "listed_binary_size": "95M approximate directory display",
+      "status": "unresolved_metadata_size_conflict",
+      "reason": "sc16 layout implies about 0.1s from listed size, not 50s; exact physical bytes not obtained; TLS verification and proxy connection errors recorded, verification was not disabled"
+    },
+    {
+      "id": "UT_DECODED_1009",
+      "source_url": "https://rnl-data.ae.utexas.edu/datastore/supplementaryMaterial/qin-starlink-pilots/exemplar-frames-data/EXEMPLAR_FRAMES_GUIDE.txt",
+      "kind": "phase/timing corrected frequency-domain symbols",
+      "status": "not_raw_iq",
+      "reason": "yDataDec/yDataSoft are [1024,301,nFrames] processed arrays; no time-domain PSS/guard and raw continuity cannot be reconstructed as evidence"
+    },
+    {
+      "id": "MISAKA_CAPTURE",
+      "source_url": "https://github.com/misaka666/Starlink-Downlink-Analysis",
+      "kind": "changed public data link",
+      "status": "original_unavailable_current_link_short",
+      "reason": "current README states original approx24ms unavailable; replacement is the same UT50ms dataset, not independent long capture"
+    },
+    {
+      "id": "DTC_LONG",
+      "source_url": "https://www.mdpi.com/2226-4310/13/10/944",
+      "kind": "Starlink direct-to-cell LTE reference",
+      "reported_duration_seconds": [
+        41,
+        61
+      ],
+      "reported_sample_rate_hz": 10000000,
+      "reported_center_frequency_hz": 1992500000,
+      "status": "wrong_waveform_for_positive",
+      "reason": "long does not make DTC/LTE equivalent to Ku FrameGap; article account is provenance only, no download/independent identity established here"
+    },
+    {
+      "id": "WISC_85MIN",
+      "source_url": "https://www.spectrumx.org/wp-content/uploads/2025/10/Tanveer_SpectrumX_Fall2025.pdf",
+      "kind": "reported real labelled IQ research",
+      "reported_recording_minutes": 85,
+      "reported_events": 170,
+      "reported_event_seconds": 30,
+      "status": "lead_no_direct_download_verified",
+      "reason": "poster describes recorded data but provides no direct IQ download in inspected text; independent data request/collection needed; research accuracy not ours"
+    },
+    {
+      "id": "PNT_SOFTWARE",
+      "source_url": "https://github.com/przemyslawpiekarski/starlink-leo-pnt",
+      "kind": "capture/simulation software",
+      "status": "software_not_acquired_real_dataset",
+      "reason": "commands can capture or simulate; code availability does not itself supply a measured long Ku record"
+    }
+  ],
+  "blocking": "No accessible, physically verified continuous long Ku-band IQ has been obtained in this search.",
+  "next_action": "Obtain original long IQ from data holder or existing suitable LNB/SDR; use acquisition checklist, then audit before detector testing.",
+  "detector_source_changed": false,
+  "upload_approved": false,
+  "uploaded": false,
+  "active_route": "public_generator_authorized_by_user",
+  "synthetic_generator_selected": "UT Austin unmodified genStrlkFrame plus stateful wrapper",
+  "real_capture_goal_still_pending": true
+}

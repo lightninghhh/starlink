@@ -1,0 +1,29 @@
+{
+  "sample_rate_hz": 6000000.0,
+  "center_frequency_hz": 11325000000.0,
+  "sample_count": 12000037,
+  "shape": [
+    12000037
+  ],
+  "dtype": "<c8",
+  "iq_order": "I0,Q0,I1,Q1,...",
+  "byte_order": "little",
+  "synthetic": true,
+  "source": "noise",
+  "seed": 77,
+  "quantized": true,
+  "generator_config": {
+    "sample_rate_hz": 6000000.0,
+    "snr_db": 10.0,
+    "noise_only": true,
+    "seed": 77,
+    "gain_model": false,
+    "amp_on": false,
+    "echo_delay": 300,
+    "lna_db": 32.0,
+    "vga_db": 30.0,
+    "cfo_hz": 0.0,
+    "sro_ppm": 0.0,
+    "echo_db": 0.0
+  }
+}

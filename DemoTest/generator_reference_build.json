@@ -1,0 +1,14 @@
+{
+  "source_hash_normalization": "UTF-8 source text with LF; archive and executable hashes use raw bytes",
+  "archives": {
+    "C++\u57fa\u51c6\u53c2\u8003\u6e90\u7801.zip": "2e69f5843697821919851bbdb53d410993a4995d3d26abdcbdd97cf180adc84b",
+    "Starlink\u6574\u6a21\u5f0f\u6e90\u7801\u57fa\u7ebf.zip": "e4a2ec4304ca47e5cef0819136732ef0c420c0ec8ce6ab2b2be2a23a8b23e641",
+    "\u5185\u7f6e\u6e90C++\u6d4b\u8bd5\u9a71\u52a8.zip": "4ce2d3edcd4fd05186dbd176c289a810af3c3e666d615def842ab088a8d2b84f"
+  },
+  "original_source_sha256": "92519e9b956cbd663ee0c0e72a8ee4e00021ab369ec9e008580cabfa37241824",
+  "trace_source_sha256": "288173e0b7db6a6f8fed2d30d2a464bc4f1c0e447076a5b6d764537afdd4d44f",
+  "executables": {
+    "starlink_generator_test.exe": "95f3b1f9cf4498fa64ceb0ba31508f94c875294e2ffc3ea5d6467b1c3b42a0ed",
+    "starlink_generator_trace.exe": "8e2ae0e0e3a21e1354fa18ffe56e8e5d4ee21b97a812e0de6f73fa13239f720e"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "passed": true,
+  "route": "public generator accepted by user",
+  "synthetic": true,
+  "real_capture": false,
+  "source": {
+    "selected": "UT Austin Starlink Signal Simulator",
+    "source_url": "https://gitlab.com/radionavlab/public/ut-starlink-signal-simulator",
+    "source_archive_sha256": "d8c249497214da32e2eda7f8aa9ea5fa426ba78f9950d297b7c2ac05d3eedc3c",
+    "local_reading_directory": "D:\\实习项目\\提升验证\\公开生成器\\UT源码_本轮",
+    "original_frame_function": "utils/genStrlkFrame.m",
+    "original_stream_function": "utils/genStrlkStream.m",
+    "wrapper": "DemoTest/generate_long_stream.m",
+    "wrapper_sha256": "611f8c40873f887ce4823cd15ddf8680c90cc9f1e3bff90f0764aec6d237efc5",
+    "method": "Call unmodified original genStrlkFrame with new random payload, keep FIR decimator state and phase across all frames, save cf32_le",
+    "original_stream_bit_equivalence_claimed": false,
+    "synthetic": true,
+    "real_capture": false,
+    "backup_source": "https://github.com/rgrundy202/StarSAR/blob/main/signalGenerator.m",
+    "backup_status": "code and README inspected; not run; radar model, clipping and Doppler limitations stated upstream",
+    "user_authorized_generated_input": true
+  },
+  "generation": {
+    "source_url": "https://gitlab.com/radionavlab/public/ut-starlink-signal-simulator",
+    "generator": "original genStrlkFrame + independent stateful receiver wrapper",
+    "synthetic": true,
+    "real_capture": false,
+    "seed": 20261225.0,
+    "frames": 7500,
+    "frame_rate_hz": 750,
+    "samples": 60000000.0,
+    "sample_rate_hz": 6000000.0,
+    "native_sample_rate_hz": 240000000.0,
+    "center_frequency_hz": 12075117187.5,
+    "seconds": 10,
+    "datatype": "cf32_le",
+    "numpy_shape": 60000000.0,
+    "iq_order": "I0,Q0,I1,Q1,...",
+    "byte_order": "little",
+    "fir_taps": 801,
+    "fir_group_delay_output_samples": 10,
+    "whole_vs_stream_max_error": 1.0179146870343963e-15,
+    "distinct_frame_prefixes_checked": true,
+    "cfo_hz": 15000,
+    "frequency_slope_hz_per_s": 100,
+    "model_snr_db": 20.02852569971243,
+    "elapsed_seconds": 258.7118372,
+    "native_genStrlkStream_equivalence_claimed": false
+  },
+  "signal_comparison": {
+    "passed": true,
+    "input": {
+      "sample_count": 60000000,
+      "sample_rate_hz": 6000000,
+      "center_frequency_hz": 12075117187.5,
+      "shape": [
+        60000000
+      ],
+      "dtype": "<c8",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little"
+    },
+    "seconds": 10.0,
+    "input_sha256": "58d733117cf1d830c98f86528b4791867dfe90e54d867605427ee4325ff47048",
+    "finite_samples": 60000000,
+    "mean_power": 0.020332739668928148,
+    "cases": [
+      {
+        "block_size": 65536,
+        "processed_samples": 60000000,
+        "published_snapshots": 40,
+        "complete_windows": 30,
+        "max_cpp_python_feature_error_db": 1.9073919936829498e-06,
+        "final_internal_feature_db": 20.838104248046875,
+        "detected": true,
+        "last_published": {
+          "sample_count": 58851328,
+          "sample_rate_hz": 6000000.0,
+          "center_frequency_hz": 12075117187.5,
+          "signal_seconds": 9.808554666666666,
+          "window_count": 29,
+          "detected": true,
+          "feature_db": 20.87862205505371,
+          "measured_hz": 749.955
+        },
+        "python_processing_seconds": 0.6874831000022823
+      },
+      {
+        "block_size": 3217,
+        "processed_samples": 60000000,
+        "published_snapshots": 40,
+        "complete_windows": 30,
+        "max_cpp_python_feature_error_db": 1.9073919936829498e-06,
+        "final_internal_feature_db": 20.838104248046875,
+        "detected": true,
+        "last_published": {
+          "sample_count": 58594438,
+          "sample_rate_hz": 6000000.0,
+          "center_frequency_hz": 12075117187.5,
+          "signal_seconds": 9.765739666666667,
+          "window_count": 29,
+          "detected": true,
+          "feature_db": 20.87862205505371,
+          "measured_hz": 749.955
+        },
+        "python_processing_seconds": 0.9010128999980225
+      }
+    ],
+    "block_invariance_internal_arrays_exact": true,
+    "window_count_check": "formula from C++ exported sample count; legacy CSV does not export a window counter",
+    "elapsed_seconds": 3.451036899998144,
+    "scope": "long generated input numerical/streaming agreement, not real recording or real-world accuracy"
+  },
+  "noise_comparison": {
+    "passed": true,
+    "input": {
+      "sample_count": 60000000,
+      "sample_rate_hz": 6000000,
+      "center_frequency_hz": 12075117187.5,
+      "shape": [
+        60000000
+      ],
+      "dtype": "<c8",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little"
+    },
+    "seconds": 10.0,
+    "input_sha256": "846076cce037c3496c8c241ce49d0747fe3fcfe691116cee508bb8814a4603a8",
+    "finite_samples": 60000000,
+    "mean_power": 0.00020001995256204694,
+    "cases": [
+      {
+        "block_size": 65536,
+        "processed_samples": 60000000,
+        "published_snapshots": 40,
+        "complete_windows": 30,
+        "max_cpp_python_feature_error_db": 9.536784277841548e-07,
+        "final_internal_feature_db": 0.8962514996528625,
+        "detected": false,
+        "last_published": {
+          "sample_count": 58851328,
+          "sample_rate_hz": 6000000.0,
+          "center_frequency_hz": 12075117187.5,
+          "signal_seconds": 9.808554666666666,
+          "window_count": 29,
+          "detected": false,
+          "feature_db": 0.940601110458374,
+          "measured_hz": 749.9699999999999
+        },
+        "python_processing_seconds": 1.1007261000013386
+      },
+      {
+        "block_size": 3217,
+        "processed_samples": 60000000,
+        "published_snapshots": 40,
+        "complete_windows": 30,
+        "max_cpp_python_feature_error_db": 9.536784277841548e-07,
+        "final_internal_feature_db": 0.8962514996528625,
+        "detected": false,
+        "last_published": {
+          "sample_count": 58594438,
+          "sample_rate_hz": 6000000.0,
+          "center_frequency_hz": 12075117187.5,
+          "signal_seconds": 9.765739666666667,
+          "window_count": 29,
+          "detected": false,
+          "feature_db": 0.940601110458374,
+          "measured_hz": 749.9699999999999
+        },
+        "python_processing_seconds": 1.1780687999998918
+      }
+    ],
+    "block_invariance_internal_arrays_exact": true,
+    "window_count_check": "formula from C++ exported sample count; legacy CSV does not export a window counter",
+    "elapsed_seconds": 4.98027860000002,
+    "scope": "long generated input numerical/streaming agreement, not real recording or real-world accuracy"
+  },
+  "cpp_executable_sha256": "d3aac03c0bbfeed12b455cf870a3a59a968f71bd39cfcfde7fb7a01919e9490f",
+  "source_sha256": {
+    "Source\\analyze_envelope.py": "af4c473bd2dcd05b1a9640864b7318b952f4ee5a6a6c846aae8c57dcf385d0af",
+    "Source\\clear_results.py": "8f1a82b62e9e79c3cd0443d2ed12863b33e75c2db6c4826fb16e10baa8382a08",
+    "Source\\configure_generator.py": "17398905beab1e60341080d59d4c14f0243f350f1640e8d664f6e3007b9b6e04",
+    "Source\\configure_mode.py": "077621c909210b5806efe828b8a8ce63b9031382cbb449bcd3b8579650df8d2c",
+    "Source\\create_detector.py": "0229f20a35ceece70da7d17850fd773ebb399a361e5999e7f2830f534c7f415e",
+    "Source\\create_generator.py": "5800b199ec4b8bc77cabff386625969b99569cdf30b260576779332051757fe4",
+    "Source\\create_mode.py": "b4bc5f9bf027fdbc6a9e40be011d80d8fea75749c6beeb6ede70fedaf1e7bc21",
+    "Source\\feed_mode.py": "11cb8295fee36618b4154bb054f26ac99fa58afd93092615091ee38b4153cb2c",
+    "Source\\format_summary.py": "dcc3e3693033a6f04d8929da3191711f941cf714ced128827fc190deae4de00e",
+    "Source\\generate_samples.py": "dc4c669760371371ca79a5e90a221859e80460ea5726d4abb312a1bd4056c9dd",
+    "Source\\generate_symbols.py": "648d9cd966a277a907c9351e09d8e69abbdbc082bd464c4b3dc2ab10a652dbb6",
+    "Source\\get_mode_config.py": "871efc3d450f1905f987583b134a83e6bb3fcc412773b1618ba479c58a4d2f4b",
+    "Source\\modulate_symbols.py": "1c40a1436acbe0ccbe56e579369f43e579fc1530dad17ec4925d57aeb29fa1ff",
+    "Source\\plot_results.py": "c3e143dbeead69c23e3f3e8497f49cabefd23dcf6181ceaaf89a8d9c7cb0c644",
+    "Source\\process_samples.py": "65dbf00a5ac1a4599f0eb016015bc203a01a73b6a28f13889616cb3265df4b42",
+    "Source\\quantize_samples.py": "64af215f31c1a830613129c51d4b579d1b8eca0f123c2eaa67940091d76ad17d",
+    "Source\\query_readiness.py": "beee342fefe8d67e9b4d1dd3a69a800e23b11502a91de5043b38023811fcabd5",
+    "Source\\read_iq.py": "06c59b7fb36d71c104380854be485b3f6876cd72fa1d18762a720b6a85d34893",
+    "Source\\read_telemetry.py": "4465dc5676b75a016ab6d51e140a8f4b307b5791f98e80efb9d1b96589b75fa0",
+    "Source\\reset_receiver.py": "d96409e83e32bc88588067fc310f0f438552b093b4ed57970894600d9d56233b",
+    "Source\\run_receiver.py": "1da4ffed2b8ce2cff24c431e9c3fc81bd16cc01fdb32603b0094aea25b09af37",
+    "Source\\set_center_frequency.py": "e2a42b771d99e008e0a8dfc5538dc82ad28cd3686d92180ac2d4b9519ecac6f9",
+    "Source\\set_threshold.py": "08763e5b30bacff1c13f862abbf87fc34fb209f6fc9eb02c7da70c2f81e36dfa",
+    "Source\\validate_iq.py": "bfbf5ef511de869368a661d93d5b67afdbc7df760595f2aeebc37cd01861e98b",
+    "Source\\validate_scalar.py": "b0c9cc40338e5ec3c5434761f3f3534ec9675db0449592e97e7c0902c08b51f6"
+  },
+  "reference_csv_schema": "samples,signal_seconds,state,detected,measured_hz,feature_db; window counter checked by formula, not direct export",
+  "earlier_test_driver_failures": [
+    "first runner assumed wrong CSV columns; corrected without changing algorithm",
+    "second runner JSON NumPy-int serialization failure; corrected and all comparisons rerun"
+  ],
+  "scope": "10-second generated waveform and Gaussian negative control; finite implementation agreement, no real accuracy claim",
+  "uploaded": false
+}

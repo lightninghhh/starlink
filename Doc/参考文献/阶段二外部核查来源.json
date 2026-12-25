@@ -1,0 +1,32 @@
+[
+  {
+    "title": "OnAir frozen upstream",
+    "url": "https://github.com/adswill/OnAir-SDR/tree/d411bcfdc2e2cef0ca376d21c677d8a267a1b671",
+    "purpose": "implementation contract, not a universal industry standard"
+  },
+  {
+    "title": "SOSP 2021 artifact badges",
+    "url": "https://sysartifacts.github.io/sosp2021/badges",
+    "purpose": "independent artifact review criteria; no badge claimed"
+  },
+  {
+    "title": "Signal Structure of the Starlink Ku-Band Downlink",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10107477",
+    "doi": "10.1109/TAES.2023.3268610",
+    "venue": "IEEE Transactions on Aerospace and Electronic Systems 59(5), 2023, pp.6016-6030",
+    "author_pdf": "https://radionavlab.ae.utexas.edu/wp-content/uploads/starlink_structure.pdf",
+    "purpose": "waveform structure reference, not certification or same detector"
+  },
+  {
+    "title": "Signal Simulator for Starlink Ku-Band Downlink",
+    "url": "https://radionavlab.ae.utexas.edu/wp-content/uploads/komodromos_starlink_simulator.pdf",
+    "venue": "ION GNSS+ 2023 conference preprint",
+    "purpose": "simulation and hypothesis-test evaluation; different CAF detector"
+  },
+  {
+    "title": "SigMF specification",
+    "url": "https://sigmf.org/",
+    "version_read": "1.2.6",
+    "purpose": "IQ data format interpretation; no full-schema/application certification claimed"
+  }
+]

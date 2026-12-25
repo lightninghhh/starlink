@@ -1,0 +1,11 @@
+{
+  "samples": 320000,
+  "sample_rate_hz": 2.4E+8,
+  "center_frequency_hz": 1.20751171875E+10,
+  "seconds": 0.0013333333333333333,
+  "guard_samples": 1088,
+  "frame_rate_hz": 750,
+  "average_power": 0.99266779686656625,
+  "pss_power": 1,
+  "sss_power": 0.99472573976590628
+}

@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "signal",
+      "samples": 12000037,
+      "tail_samples": 6949,
+      "snapshots": 8,
+      "api_exact": true,
+      "common_stft_exact": true,
+      "period_spectrum_exact": true
+    },
+    {
+      "case": "file",
+      "samples": 12000037,
+      "tail_samples": 6949,
+      "snapshots": 8,
+      "api_exact": true,
+      "common_stft_exact": true,
+      "period_spectrum_exact": true
+    },
+    {
+      "case": "short",
+      "samples": 0,
+      "passed": true
+    },
+    {
+      "case": "short",
+      "samples": 1,
+      "passed": true
+    },
+    {
+      "case": "short",
+      "samples": 17,
+      "passed": true
+    },
+    {
+      "case": "empty_file",
+      "passed": true
+    },
+    {
+      "case": "invalid_inputs_and_overwrite",
+      "rejections": 8,
+      "existing_output_unchanged": true
+    },
+    {
+      "case": "interrupt_handler",
+      "processed_samples": 65536,
+      "exit_code": 130,
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "Source\\starlink_detector\\analyze_envelope.py": "af4c473bd2dcd05b1a9640864b7318b952f4ee5a6a6c846aae8c57dcf385d0af",
+    "Source\\starlink_detector\\clear_results.py": "8f1a82b62e9e79c3cd0443d2ed12863b33e75c2db6c4826fb16e10baa8382a08",
+    "Source\\starlink_detector\\configure_generator.py": "6a5b903cbaf0d3aa94ec0d181b53f4d30607d3e0d317482bbc6d497991d4d1ac",
+    "Source\\starlink_detector\\configure_mode.py": "5ba5559104f804e3d520ec9bc43a4ab2ee726c9c20f477d022341ac6673cbc5c",
+    "Source\\starlink_detector\\create_detector.py": "0229f20a35ceece70da7d17850fd773ebb399a361e5999e7f2830f534c7f415e",
+    "Source\\starlink_detector\\create_generator.py": "c2c326d7f7e118329933cb9e305c3bf6f37d57b4731533aab08385ef84d4ed1e",
+    "Source\\starlink_detector\\create_mode.py": "d055d7675929dbf205e779523284d743673acd261dc32dd1ed5d48b822e5513d",
+    "Source\\starlink_detector\\feed_mode.py": "2ee148e0f1e92431d9fc9f9d7b4749f08cd088964e0aad86cb8a3243e6f65380",
+    "Source\\starlink_detector\\format_summary.py": "dcc3e3693033a6f04d8929da3191711f941cf714ced128827fc190deae4de00e",
+    "Source\\starlink_detector\\generate_samples.py": "a235df24f0f2c9a2119fbfbbff611f2be0389515d9c34e185cfe25f89f2e7825",
+    "Source\\starlink_detector\\generate_symbols.py": "be982205b71ee7152031bb47055c6c4e3c542ae332fa982ed10631e443d1a992",
+    "Source\\starlink_detector\\get_mode_config.py": "871efc3d450f1905f987583b134a83e6bb3fcc412773b1618ba479c58a4d2f4b",
+    "Source\\starlink_detector\\modulate_symbols.py": "1c40a1436acbe0ccbe56e579369f43e579fc1530dad17ec4925d57aeb29fa1ff",
+    "Source\\starlink_detector\\plot_results.py": "1b6feb0b76ec133b7d9ee4f91fdc291969706ea258e019792ceec29bc99471d3",
+    "Source\\starlink_detector\\process_samples.py": "92d875856de3486418133fc1b0d1e6d1af48729fca6b11f64964af9ba363b732",
+    "Source\\starlink_detector\\quantize_samples.py": "2e9b14b3aeee52f2af5358fa799bf8e989256aad8608497ffc5e99d615e9f4df",
+    "Source\\starlink_detector\\query_readiness.py": "beee342fefe8d67e9b4d1dd3a69a800e23b11502a91de5043b38023811fcabd5",
+    "Source\\starlink_detector\\read_iq.py": "06c59b7fb36d71c104380854be485b3f6876cd72fa1d18762a720b6a85d34893",
+    "Source\\starlink_detector\\read_telemetry.py": "4465dc5676b75a016ab6d51e140a8f4b307b5791f98e80efb9d1b96589b75fa0",
+    "Source\\starlink_detector\\reset_receiver.py": "d96409e83e32bc88588067fc310f0f438552b093b4ed57970894600d9d56233b",
+    "Source\\starlink_detector\\run_receiver.py": "008611a1cfe3d95dc54fbc3fe83a5d4375e040218c05dd7c0afb83894a380798",
+    "Source\\starlink_detector\\set_center_frequency.py": "7cf85f6c1f9d4897d0325c9e30c01476a90d61a1acf871c1f6a7fdffe725ae9d",
+    "Source\\starlink_detector\\set_threshold.py": "673a3546fed6b24b11cd733678a56d4cd04016a9f98754f4e8bafd2ae1ea19f1",
+    "Source\\starlink_detector\\validate_iq.py": "bfbf5ef511de869368a661d93d5b67afdbc7df760595f2aeebc37cd01861e98b",
+    "Source\\starlink_detector\\validate_scalar.py": "b0c9cc40338e5ec3c5434761f3f3534ec9675db0449592e97e7c0902c08b51f6"
+  },
+  "scope": "standalone finite CLI contract, public API parity and plot matrices; not real accuracy",
+  "interrupt_note": "KeyboardInterrupt injected at generation boundary; OS terminal signal dispatch not separately tested"
+}

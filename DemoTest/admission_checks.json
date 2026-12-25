@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "cases": [
+    "four_window_boundary_arithmetic",
+    "declared count differs",
+    "continuity not established",
+    "not the target",
+    "not established as real",
+    "shape differs",
+    "IQ order",
+    "one_sample_short_rejected",
+    "truncated_complex_rejected",
+    "missing_metadata_rejected",
+    "missing_file_rejected"
+  ],
+  "scope": "audit utility tests only; sparse byte fixtures are not real signals and do not validate detector accuracy"
+}

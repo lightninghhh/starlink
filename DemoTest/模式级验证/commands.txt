@@ -1,0 +1,66 @@
+ready
+read 0
+feed 0
+feed 31
+threshold 12
+centre 12075117187.5
+configure 200000
+ready
+read 0
+feed 31
+read 1
+read 0
+read 999
+feed 0
+feed 1
+feed 327680
+threshold 100
+read 0
+feed 65536
+threshold 0
+feed 65536
+threshold -1
+centre 0
+read 0
+feed 65536
+reset
+read 0
+feed 0
+read 0
+feed 1
+clear
+read 0
+feed 31
+reset
+clear
+feed 11
+feed 0
+read 0
+feed 19
+configure 6000000
+feed 31
+centre 15000000000
+read 0
+feed 1
+feed 1600000
+configure 20000000
+feed 10007
+feed 1
+clear
+feed 0
+configure 200000
+threshold 8
+feed 393216
+threshold 100
+feed 131072
+threshold 0
+feed 131072
+read 0
+reset
+feed 0
+feed 0
+feed 65536
+configure 200000
+feed 327680
+read 1
+read 999

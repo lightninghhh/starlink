@@ -1,0 +1,11 @@
+{
+  "sample_count": 12000000,
+  "sample_rate_hz": 6000000,
+  "center_frequency_hz": 12075117187.5,
+  "shape": [
+    12000000
+  ],
+  "dtype": "<c8",
+  "iq_order": "I0,Q0,I1,Q1,...",
+  "byte_order": "little"
+}

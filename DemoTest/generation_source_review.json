@@ -1,0 +1,17 @@
+{
+  "selected": "UT Austin Starlink Signal Simulator",
+  "source_url": "https://gitlab.com/radionavlab/public/ut-starlink-signal-simulator",
+  "source_archive_sha256": "d8c249497214da32e2eda7f8aa9ea5fa426ba78f9950d297b7c2ac05d3eedc3c",
+  "local_reading_directory": "D:\\实习项目\\提升验证\\公开生成器\\UT源码_本轮",
+  "original_frame_function": "utils/genStrlkFrame.m",
+  "original_stream_function": "utils/genStrlkStream.m",
+  "wrapper": "DemoTest/generate_long_stream.m",
+  "wrapper_sha256": "611f8c40873f887ce4823cd15ddf8680c90cc9f1e3bff90f0764aec6d237efc5",
+  "method": "Call unmodified original genStrlkFrame with new random payload, keep FIR decimator state and phase across all frames, save cf32_le",
+  "original_stream_bit_equivalence_claimed": false,
+  "synthetic": true,
+  "real_capture": false,
+  "backup_source": "https://github.com/rgrundy202/StarSAR/blob/main/signalGenerator.m",
+  "backup_status": "code and README inspected; not run; radar model, clipping and Doppler limitations stated upstream",
+  "user_authorized_generated_input": true
+}

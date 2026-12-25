@@ -1,0 +1,15 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:version": "1.0.0",
+    "core:sample_rate": 50000000,
+    "core:description": "https://github.com/ece257b/starlink-passive-detection"
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 11575000000
+    }
+  ],
+  "annotations": []
+}

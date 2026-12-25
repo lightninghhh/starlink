@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "real_capture": false,
+  "seed": 20261226,
+  "samples": 60000000,
+  "seconds": 10.0,
+  "noise_power": 0.0002,
+  "measured_power": 0.00020001995256204675,
+  "datatype": "cf32_le",
+  "shape": [
+    60000000
+  ],
+  "iq_order": "I0,Q0,I1,Q1,...",
+  "byte_order": "little"
+}

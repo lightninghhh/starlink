@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "eligible": false,
+      "issues": [
+        "fewer than four complete envelope windows"
+      ],
+      "path": "D:\\实习项目\\starlink-module\\DemoTest\\RealData\\ut_real.sigmf-data",
+      "bytes": 100000000,
+      "physical_sample_count": 12500000,
+      "declared_sample_count": 12500000,
+      "shape": [
+        12500000
+      ],
+      "datatype": "cf32_le",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little",
+      "sample_rate_hz": 250000000,
+      "center_frequency_hz": 12075117197.1668,
+      "duration_seconds": 0.05,
+      "required_samples_for_four_windows": 327680000,
+      "required_seconds_for_four_windows": 1.31072,
+      "complete_envelope_windows": 0,
+      "sha256": "394f9378a98622c3bf331d578f2248edcbe8b23b091f929356a23c99783c149e",
+      "needs_complex64_conversion": false,
+      "independent_identity_verified": false,
+      "scope": "format/count/duration/provenance declarations only; not signal identity or detection accuracy"
+    },
+    {
+      "eligible": false,
+      "issues": [
+        "fewer than four complete envelope windows"
+      ],
+      "path": "D:\\实习项目\\starlink-module\\DemoTest\\RealData\\ucsd_real.sigmf-data",
+      "bytes": 40000000,
+      "physical_sample_count": 5000000,
+      "declared_sample_count": 5000000,
+      "shape": [
+        5000000
+      ],
+      "datatype": "cf32_le",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little",
+      "sample_rate_hz": 50000000,
+      "center_frequency_hz": 11575000000,
+      "duration_seconds": 0.1,
+      "required_samples_for_four_windows": 65536000,
+      "required_seconds_for_four_windows": 1.31072,
+      "complete_envelope_windows": 0,
+      "sha256": "30fe9450f3bc17633b35ef5cb2b579eb9a47d41981989aebccd356a8f89a61c0",
+      "needs_complex64_conversion": false,
+      "independent_identity_verified": false,
+      "scope": "format/count/duration/provenance declarations only; not signal identity or detection accuracy"
+    }
+  ],
+  "eligible_count": 0,
+  "scope": "actual existing file byte lengths and SHA256 checked; real/continuous descriptions inherit author provenance, no independent identity"
+}

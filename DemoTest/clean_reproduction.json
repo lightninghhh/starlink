@@ -1,0 +1,174 @@
+{
+  "target": "D:\\实习项目\\starlink-clean-20261225-092033",
+  "copied_from": "D:\\实习项目\\starlink-python-v0.2.0",
+  "removed_derived_files": [
+    "cpp-reference/starlink_mode_test.exe",
+    "mode_contract.json",
+    "mode_reference_build.json",
+    "cpp-reference/starlink_generator_test.exe",
+    "cpp-reference/starlink_generator_trace.exe",
+    "generator_reference_build.json",
+    "generator_contract.json",
+    "generator_gain.json",
+    "runner_contract.json",
+    "interface.json",
+    "comparison.json",
+    "channel_comparison.json",
+    "ut_structural_channel_comparison.json",
+    "ut_matlab_stream_comparison.json",
+    "ut_matlab_stream_matlab_comparison.json",
+    "文档规范检查.json",
+    "input_range.json",
+    "ut_matlab_frame.mat",
+    "ut_matlab_frame.cf32",
+    "ut_matlab_frame.json",
+    "ut_matlab_stream.sigmf-data",
+    "ut_matlab_stream.sigmf-meta",
+    "ut_matlab_stream_generation.json",
+    "ut_matlab_stream_matlab_reference.mat",
+    "ut_structural_channel.sigmf-data",
+    "ut_structural_channel.sigmf-meta",
+    "generation.json"
+  ],
+  "tests": [
+    {
+      "test": "build_cpp",
+      "exit_code": 0,
+      "seconds": 16.31974983215332
+    },
+    {
+      "test": "interface",
+      "exit_code": 0,
+      "seconds": 0.8376729488372803
+    },
+    {
+      "test": "mode_build",
+      "exit_code": 0,
+      "seconds": 11.524659872055054
+    },
+    {
+      "test": "mode_contract",
+      "exit_code": 0,
+      "seconds": 1.7927601337432861
+    },
+    {
+      "test": "generator_build",
+      "exit_code": 0,
+      "seconds": 19.631269216537476
+    },
+    {
+      "test": "generator_contract",
+      "exit_code": 0,
+      "seconds": 83.53561544418335
+    },
+    {
+      "test": "generator_gain",
+      "exit_code": 0,
+      "seconds": 0.7655255794525146
+    },
+    {
+      "test": "standalone_runner",
+      "exit_code": 0,
+      "seconds": 15.857757329940796
+    },
+    {
+      "test": "python_generator",
+      "exit_code": 0,
+      "seconds": 51.508363008499146
+    },
+    {
+      "test": "matlab_generator_reference",
+      "exit_code": 0,
+      "seconds": 64.44754147529602
+    },
+    {
+      "test": "legacy_regression",
+      "exit_code": 0,
+      "seconds": 2.2058968544006348
+    },
+    {
+      "test": "python_capture",
+      "exit_code": 0,
+      "seconds": 1.8068580627441406
+    },
+    {
+      "test": "matlab_capture",
+      "exit_code": 0,
+      "seconds": 1.0042145252227783
+    },
+    {
+      "test": "independent_matlab",
+      "exit_code": 0,
+      "seconds": 0.8542144298553467
+    },
+    {
+      "test": "input_range",
+      "exit_code": 0,
+      "seconds": 35.479130029678345
+    },
+    {
+      "test": "adversarial",
+      "exit_code": 0,
+      "seconds": 4.533604621887207
+    },
+    {
+      "test": "statistics",
+      "exit_code": 0,
+      "seconds": 10.52774691581726
+    },
+    {
+      "test": "cpp_trace",
+      "exit_code": 0,
+      "seconds": 11.517065525054932
+    },
+    {
+      "test": "recorded_envelopes",
+      "exit_code": 0,
+      "seconds": 7.705300807952881
+    },
+    {
+      "test": "recorded_iq",
+      "exit_code": 0,
+      "seconds": 0.8635969161987305
+    },
+    {
+      "test": "counterexample",
+      "exit_code": 0,
+      "seconds": 1.0684423446655273
+    },
+    {
+      "test": "plots",
+      "exit_code": 0,
+      "seconds": 1.3555781841278076
+    }
+  ],
+  "source_sha256": {
+    "Source\\starlink_detector\\analyze_envelope.py": "af4c473bd2dcd05b1a9640864b7318b952f4ee5a6a6c846aae8c57dcf385d0af",
+    "Source\\starlink_detector\\clear_results.py": "8f1a82b62e9e79c3cd0443d2ed12863b33e75c2db6c4826fb16e10baa8382a08",
+    "Source\\starlink_detector\\configure_generator.py": "6a5b903cbaf0d3aa94ec0d181b53f4d30607d3e0d317482bbc6d497991d4d1ac",
+    "Source\\starlink_detector\\configure_mode.py": "5ba5559104f804e3d520ec9bc43a4ab2ee726c9c20f477d022341ac6673cbc5c",
+    "Source\\starlink_detector\\create_detector.py": "0229f20a35ceece70da7d17850fd773ebb399a361e5999e7f2830f534c7f415e",
+    "Source\\starlink_detector\\create_generator.py": "c2c326d7f7e118329933cb9e305c3bf6f37d57b4731533aab08385ef84d4ed1e",
+    "Source\\starlink_detector\\create_mode.py": "d055d7675929dbf205e779523284d743673acd261dc32dd1ed5d48b822e5513d",
+    "Source\\starlink_detector\\feed_mode.py": "2ee148e0f1e92431d9fc9f9d7b4749f08cd088964e0aad86cb8a3243e6f65380",
+    "Source\\starlink_detector\\format_summary.py": "dcc3e3693033a6f04d8929da3191711f941cf714ced128827fc190deae4de00e",
+    "Source\\starlink_detector\\generate_samples.py": "a235df24f0f2c9a2119fbfbbff611f2be0389515d9c34e185cfe25f89f2e7825",
+    "Source\\starlink_detector\\generate_symbols.py": "be982205b71ee7152031bb47055c6c4e3c542ae332fa982ed10631e443d1a992",
+    "Source\\starlink_detector\\get_mode_config.py": "871efc3d450f1905f987583b134a83e6bb3fcc412773b1618ba479c58a4d2f4b",
+    "Source\\starlink_detector\\modulate_symbols.py": "1c40a1436acbe0ccbe56e579369f43e579fc1530dad17ec4925d57aeb29fa1ff",
+    "Source\\starlink_detector\\plot_results.py": "1b6feb0b76ec133b7d9ee4f91fdc291969706ea258e019792ceec29bc99471d3",
+    "Source\\starlink_detector\\process_samples.py": "92d875856de3486418133fc1b0d1e6d1af48729fca6b11f64964af9ba363b732",
+    "Source\\starlink_detector\\quantize_samples.py": "2e9b14b3aeee52f2af5358fa799bf8e989256aad8608497ffc5e99d615e9f4df",
+    "Source\\starlink_detector\\query_readiness.py": "beee342fefe8d67e9b4d1dd3a69a800e23b11502a91de5043b38023811fcabd5",
+    "Source\\starlink_detector\\read_iq.py": "06c59b7fb36d71c104380854be485b3f6876cd72fa1d18762a720b6a85d34893",
+    "Source\\starlink_detector\\read_telemetry.py": "4465dc5676b75a016ab6d51e140a8f4b307b5791f98e80efb9d1b96589b75fa0",
+    "Source\\starlink_detector\\reset_receiver.py": "d96409e83e32bc88588067fc310f0f438552b093b4ed57970894600d9d56233b",
+    "Source\\starlink_detector\\run_receiver.py": "008611a1cfe3d95dc54fbc3fe83a5d4375e040218c05dd7c0afb83894a380798",
+    "Source\\starlink_detector\\set_center_frequency.py": "7cf85f6c1f9d4897d0325c9e30c01476a90d61a1acf871c1f6a7fdffe725ae9d",
+    "Source\\starlink_detector\\set_threshold.py": "673a3546fed6b24b11cd733678a56d4cd04016a9f98754f4e8bafd2ae1ea19f1",
+    "Source\\starlink_detector\\validate_iq.py": "bfbf5ef511de869368a661d93d5b67afdbc7df760595f2aeebc37cd01861e98b",
+    "Source\\starlink_detector\\validate_scalar.py": "b0c9cc40338e5ec3c5434761f3f3534ec9675db0449592e97e7c0902c08b51f6"
+  },
+  "passed": true,
+  "rectification_notes": "Resumed failed checks in the same clean workspace after correcting child-process and trace test imports. All 22 final exits were zero."
+}

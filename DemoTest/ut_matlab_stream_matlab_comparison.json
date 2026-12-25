@@ -1,0 +1,31 @@
+{
+  "frame_checks": [
+    {
+      "implementation": "MATLAB",
+      "samples": 320000,
+      "cp_max_error": 0.0,
+      "gutter_max": 8.473409486550037e-16,
+      "psk4_error": 4.17183936908393e-15,
+      "qam16_grid_error": 3.1086244689504383e-15,
+      "qam4_grid_error": 1.7763568394002505e-15
+    },
+    {
+      "implementation": "Python",
+      "samples": 320000,
+      "cp_max_error": 0.0,
+      "gutter_max": 7.850462293418876e-16,
+      "psk4_error": 3.977109115445013e-15,
+      "qam16_grid_error": 3.1086244689504383e-15,
+      "qam4_grid_error": 1.7763568394002505e-15
+    }
+  ],
+  "relative_l2_errors": {
+    "first_envelope": 0.0,
+    "first_window": 0.0,
+    "first_power": 1.9169101134060413e-07
+  },
+  "spectrum_relative_l2_error": 1.39014461135586e-07,
+  "max_feature_error_db": 1.9073486328125e-06,
+  "window_count": 6,
+  "all_decisions_equal": true
+}

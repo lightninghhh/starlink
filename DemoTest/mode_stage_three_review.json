@@ -1,0 +1,21 @@
+{
+  "stage": 3,
+  "passed": true,
+  "scope": "native Signal/Noise generator and source gain/ADC layer",
+  "source_files": 23,
+  "clean_reproduction_tests": 21,
+  "document_example_summary": "Starlink detector detected: 14.6 dB",
+  "random_bit_identity_claimed": false,
+  "real_accuracy_claimed": false,
+  "remaining_requirements": [
+    "功能20"
+  ],
+  "complete_mode_ready": false,
+  "publication_authorized_here": false,
+  "evidence": [
+    "generator_contract.json",
+    "generator_gain.json",
+    "clean_reproduction.json",
+    "文档规范检查.json"
+  ]
+}

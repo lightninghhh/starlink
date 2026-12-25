@@ -1,0 +1,29 @@
+system.stdMode	556
+system.id	starlink
+system.name	Starlink detector
+system.defMhz	11325
+system.minMhz	10700
+system.maxMhz	12700
+system.sampleRate	20000000
+system.binHz	0
+system.thresholdDb	8
+system.frameHz	750
+system.channelHz	0
+system.numChannels	0
+system.tleMatch	0
+system.note	Starlink's Ku downlink has no public specification. The 750 Hz frame rate is from published reverse engineering (Humphreys et al.). Detects the frame gap only; needs an LNB and a dish.
+system.method	FrameGap
+family	554
+tuning.stdMode	556
+tuning.id	starlink
+tuning.name	Starlink detector
+tuning.defMhz	11325
+tuning.minMhz	10700
+tuning.maxMhz	12700
+tuning.sampleRate	20000000
+tuning.basebandHz	0
+tuning.bandwidthMhz	18
+tuning.minSampleRate	250000
+tuning.tuneOffsetHz	0
+tuning.carrierAtCentre	0
+tuning.notCircular	0

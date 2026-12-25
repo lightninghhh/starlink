@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "requested_samples": 60000000,
+  "processed_samples": 60000000,
+  "processed_seconds": 10.0,
+  "eof": true,
+  "padded_samples": 0,
+  "complete_windows": 30,
+  "pending_power_samples": 0,
+  "pending_envelope_samples": 33920,
+  "final_detector": {
+    "detected": true,
+    "feature_db": 20.838104248046875,
+    "measured_hz": 749.955
+  },
+  "last_published": {
+    "seq": 40,
+    "state": 2,
+    "cfoHz": 0.0,
+    "snrDb": 20.87862205505371,
+    "levelDb": -200.0,
+    "dataValid": true,
+    "blocksOk": 1,
+    "blocksBad": 0,
+    "standard": 555,
+    "timeSec": 9.808554666666666,
+    "inputRate": 6000000.0,
+    "binHz": 0.0,
+    "centreHz": 12075117187.5,
+    "catalog": 0,
+    "lines": [],
+    "channels": [],
+    "frames": [
+      {
+        "rateHz": 750.0,
+        "measuredHz": 749.955,
+        "levelDb": 20.87862205505371,
+        "detected": true,
+        "name": "Starlink detector"
+      }
+    ],
+    "spectrum": []
+  },
+  "summary": "Starlink detector detected: 20.9 dB",
+  "plots": {
+    "plotted": true,
+    "preview_samples": 65536,
+    "stft_shape": [
+      1024,
+      127
+    ],
+    "frequency_reference": "baseband; RF coordinate = frequency_hz + center_frequency_hz",
+    "power_units": "relative STFT power, not calibrated dBm/Hz",
+    "output_spectrum": "accumulated envelope periodicity power, scaled",
+    "spectrum_scale": 1.0
+  },
+  "identity_confirmed": false
+}

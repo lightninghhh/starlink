@@ -1,0 +1,468 @@
+{
+  "quick": false,
+  "passed": true,
+  "kernel_probes": [
+    {
+      "sample_rate_hz": 250000,
+      "symbol_samples": 1,
+      "symbol_count": 64,
+      "kernel_max_abs_error": 0.0,
+      "guard_samples": 196,
+      "trace_unchanged": true
+    },
+    {
+      "sample_rate_hz": 6000000,
+      "symbol_samples": 26,
+      "symbol_count": 64,
+      "kernel_max_abs_error": 4.76837158203125e-07,
+      "guard_samples": 216,
+      "trace_unchanged": true
+    },
+    {
+      "sample_rate_hz": 20000000,
+      "symbol_samples": 88,
+      "symbol_count": 64,
+      "kernel_max_abs_error": 4.777675712830387e-07,
+      "guard_samples": 271,
+      "trace_unchanged": true
+    },
+    {
+      "sample_rate_hz": 240000000,
+      "symbol_samples": 1056,
+      "symbol_count": 64,
+      "kernel_max_abs_error": 7.158763537518098e-07,
+      "guard_samples": 3264,
+      "trace_unchanged": true
+    }
+  ],
+  "chunk_invariance_cases": [
+    {
+      "fs": 250000,
+      "noise_only": false,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 250000,
+      "noise_only": false,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 250000,
+      "noise_only": true,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 250000,
+      "noise_only": true,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 6000000,
+      "noise_only": false,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 6000000,
+      "noise_only": false,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 6000000,
+      "noise_only": true,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 6000000,
+      "noise_only": true,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 20000000,
+      "noise_only": false,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 20000000,
+      "noise_only": false,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 20000000,
+      "noise_only": true,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 20000000,
+      "noise_only": true,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 240000000,
+      "noise_only": false,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 240000000,
+      "noise_only": false,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 240000000,
+      "noise_only": true,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 240000000,
+      "noise_only": true,
+      "quantized": true,
+      "max_error": 0.0
+    }
+  ],
+  "quantizer_golden_complex_values": 1975,
+  "gain_cases": 3,
+  "invalid_parameter_rejections": 15,
+  "switch_restarts_passed": true,
+  "unsupported_impairments_rejected": true,
+  "statistics": [
+    {
+      "case": "fs6000000_signal_snr-5_raw",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 12000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        12000000
+      ],
+      "cpp_mean_power": 0.0032867361374223033,
+      "python_mean_power": 0.0032875806637674776,
+      "power_relative_error": 0.0002569498462497997,
+      "same_cpp_input_receiver_max_error_db": 4.76837158203125e-07,
+      "cpp_detected": false,
+      "python_own_detected": false,
+      "cpp_feature_db": 3.511366605758667,
+      "python_own_feature_db": 2.213245153427124,
+      "cpp_input_sha256": "4fcc5a55c6af6ec2cf07082546ef0454a13d4f9b05dfbe24c276d0d03268ba27"
+    },
+    {
+      "case": "fs6000000_signal_snr-5_adc8",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 12000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        12000000
+      ],
+      "cpp_mean_power": 0.003296965749104818,
+      "python_mean_power": 0.0032977001291910808,
+      "power_relative_error": 0.00022274422670671412,
+      "same_cpp_input_receiver_max_error_db": 4.76837158203125e-07,
+      "cpp_detected": false,
+      "python_own_detected": false,
+      "cpp_feature_db": 3.4535298347473145,
+      "python_own_feature_db": 2.1721181869506836,
+      "cpp_input_sha256": "2a1851be48e34dfd337295a311aad5e7075bfd71dd7480118b7142c1a9592d5f"
+    },
+    {
+      "case": "fs6000000_signal_snr0_raw",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 12000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        12000000
+      ],
+      "cpp_mean_power": 0.004990468324747397,
+      "python_mean_power": 0.004990761735953025,
+      "power_relative_error": 5.879432280390795e-05,
+      "same_cpp_input_receiver_max_error_db": 9.5367431640625e-07,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 7.772314071655273,
+      "python_own_feature_db": 6.744271755218506,
+      "cpp_input_sha256": "65fec61904fffe5d2e528a1fd0baa76302168fc74ecc1b2ad151aa58a6bd253c"
+    },
+    {
+      "case": "fs6000000_signal_snr0_adc8",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 12000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        12000000
+      ],
+      "cpp_mean_power": 0.005000568868001302,
+      "python_mean_power": 0.005000962926228841,
+      "power_relative_error": 7.880267984320907e-05,
+      "same_cpp_input_receiver_max_error_db": 9.5367431640625e-07,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 7.710327625274658,
+      "python_own_feature_db": 6.640929222106934,
+      "cpp_input_sha256": "cff8badf84ef72bc2d2f39be4ae00ef5c638330ff5218c539e12f9f1ead9c641"
+    },
+    {
+      "case": "fs6000000_signal_snr10_raw",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 12000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        12000000
+      ],
+      "cpp_mean_power": 0.027417968553309857,
+      "python_mean_power": 0.027413383413874035,
+      "power_relative_error": 0.0001672311873473358,
+      "same_cpp_input_receiver_max_error_db": 9.5367431640625e-07,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 14.90853214263916,
+      "python_own_feature_db": 14.574682235717773,
+      "cpp_input_sha256": "2512bf6161da291bd637b99fbf979534a747152f3f93c48969511265ab9823f8"
+    },
+    {
+      "case": "fs6000000_signal_snr10_adc8",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 12000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        12000000
+      ],
+      "cpp_mean_power": 0.027428235727945963,
+      "python_mean_power": 0.02742362427775065,
+      "power_relative_error": 0.00016812784610184303,
+      "same_cpp_input_receiver_max_error_db": 0.0,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 14.840859413146973,
+      "python_own_feature_db": 14.56736946105957,
+      "cpp_input_sha256": "6c133e338fe01506104ffbb92579dd7003e808b928bbc5b1b2ba4b3585c663d9"
+    },
+    {
+      "case": "fs6000000_noise_snr0_raw",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 12000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        12000000
+      ],
+      "cpp_mean_power": 0.002500121593391564,
+      "python_mean_power": 0.0025003894746783847,
+      "power_relative_error": 0.00010714730336673028,
+      "same_cpp_input_receiver_max_error_db": 7.152557373046875e-07,
+      "cpp_detected": false,
+      "python_own_detected": false,
+      "cpp_feature_db": 1.751013994216919,
+      "python_own_feature_db": 1.8415992259979248,
+      "cpp_input_sha256": "f75521d228f72df25e791fd5f758c703a1457dafa5de7411489e83c01ee41eb1"
+    },
+    {
+      "case": "fs6000000_noise_snr0_adc8",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 12000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        12000000
+      ],
+      "cpp_mean_power": 0.002510375005086263,
+      "python_mean_power": 0.002510522699991862,
+      "power_relative_error": 5.8833801842268944e-05,
+      "same_cpp_input_receiver_max_error_db": 1.1920928955078125e-06,
+      "cpp_detected": false,
+      "python_own_detected": false,
+      "cpp_feature_db": 1.7135907411575317,
+      "python_own_feature_db": 1.7792716026306152,
+      "cpp_input_sha256": "47db35205d2453c4917530faefd98c1755f4d36c82c7799d4aa216097c621675"
+    },
+    {
+      "case": "fs20000000_signal_snr-5_raw",
+      "sample_rate_hz": 20000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 40000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        40000000
+      ],
+      "cpp_mean_power": 0.0032879654495113564,
+      "python_mean_power": 0.003287266920681213,
+      "power_relative_error": 0.00021245017347948353,
+      "same_cpp_input_receiver_max_error_db": 0.0,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 6.368480205535889,
+      "python_own_feature_db": 6.2902631759643555,
+      "cpp_input_sha256": "32f9b088741b17519c7c9ac832193980a3ce9ab92c4f84cef0c7a2b792e8fb38"
+    },
+    {
+      "case": "fs20000000_signal_snr-5_adc8",
+      "sample_rate_hz": 20000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 40000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        40000000
+      ],
+      "cpp_mean_power": 0.003298124044799805,
+      "python_mean_power": 0.003297457490539551,
+      "power_relative_error": 0.00020210102809954604,
+      "same_cpp_input_receiver_max_error_db": 4.76837158203125e-07,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 6.361954689025879,
+      "python_own_feature_db": 6.212896347045898,
+      "cpp_input_sha256": "ce38fbee909ee410c316f458a501d8c092bc0b5b20ebbcf1481a6c4569f32601"
+    },
+    {
+      "case": "fs20000000_signal_snr0_raw",
+      "sample_rate_hz": 20000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 40000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        40000000
+      ],
+      "cpp_mean_power": 0.004991674521860616,
+      "python_mean_power": 0.0049905591671109,
+      "power_relative_error": 0.00022344300391209995,
+      "same_cpp_input_receiver_max_error_db": 9.5367431640625e-07,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 12.608111381530762,
+      "python_own_feature_db": 12.38840389251709,
+      "cpp_input_sha256": "70aab6ef293ed8ea68975c446bcfcc45d526360bae83c029670bfe791a44d472"
+    },
+    {
+      "case": "fs20000000_signal_snr0_adc8",
+      "sample_rate_hz": 20000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 40000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        40000000
+      ],
+      "cpp_mean_power": 0.005001796078491211,
+      "python_mean_power": 0.005000782220458984,
+      "power_relative_error": 0.000202698793856651,
+      "same_cpp_input_receiver_max_error_db": 1.9073486328125e-06,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 12.52708911895752,
+      "python_own_feature_db": 12.339478492736816,
+      "cpp_input_sha256": "c68dd65d6324b903353616f86a7e64adf0867ac80b5a9806a201997a12890fd8"
+    },
+    {
+      "case": "fs20000000_signal_snr10_raw",
+      "sample_rate_hz": 20000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 40000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        40000000
+      ],
+      "cpp_mean_power": 0.02741562298147641,
+      "python_mean_power": 0.027412448611167154,
+      "power_relative_error": 0.00011578691140456268,
+      "same_cpp_input_receiver_max_error_db": 1.9073486328125e-06,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 23.575876235961914,
+      "python_own_feature_db": 23.490440368652344,
+      "cpp_input_sha256": "9163f772765e540824f2947d13808ab4a30a50e2db79d4f00dd009ebfc65b124"
+    },
+    {
+      "case": "fs20000000_signal_snr10_adc8",
+      "sample_rate_hz": 20000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 40000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        40000000
+      ],
+      "cpp_mean_power": 0.02742571826477051,
+      "python_mean_power": 0.027422600254821777,
+      "power_relative_error": 0.00011368927218718993,
+      "same_cpp_input_receiver_max_error_db": 0.0,
+      "cpp_detected": true,
+      "python_own_detected": true,
+      "cpp_feature_db": 23.515634536743164,
+      "python_own_feature_db": 23.45603370666504,
+      "cpp_input_sha256": "2e4190a8f657df18ae2df77b2b266cabdd1e86576fdd460e7ac80dd82c7f97f2"
+    },
+    {
+      "case": "fs20000000_noise_snr0_raw",
+      "sample_rate_hz": 20000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 40000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        40000000
+      ],
+      "cpp_mean_power": 0.002499737344050877,
+      "python_mean_power": 0.002499804694726274,
+      "power_relative_error": 2.69431008650932e-05,
+      "same_cpp_input_receiver_max_error_db": 4.76837158203125e-07,
+      "cpp_detected": false,
+      "python_own_detected": false,
+      "cpp_feature_db": 1.3826813697814941,
+      "python_own_feature_db": 2.075486660003662,
+      "cpp_input_sha256": "a2ccfe93679e2259737b74a0bc4010b4615012a8a4ccc01f2167448f7d9db61e"
+    },
+    {
+      "case": "fs20000000_noise_snr0_adc8",
+      "sample_rate_hz": 20000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 40000000,
+      "seconds": 2.0,
+      "datatype": "cf32_le",
+      "shape": [
+        40000000
+      ],
+      "cpp_mean_power": 0.002509892268371582,
+      "python_mean_power": 0.0025099236587524413,
+      "power_relative_error": 1.2506664630541338e-05,
+      "same_cpp_input_receiver_max_error_db": 5.960464477539062e-07,
+      "cpp_detected": false,
+      "python_own_detected": false,
+      "cpp_feature_db": 1.2764118909835815,
+      "python_own_feature_db": 2.202838659286499,
+      "cpp_input_sha256": "d98b7db86f730b22d5741f3cf0a68c8bdcfb58d368bca9ee1c0d944c709ba408"
+    }
+  ],
+  "max_power_relative_error": 0.0002569498462497997,
+  "max_same_input_receiver_error_db": 1.9073486328125e-06,
+  "wall_seconds": 83.02572529999998,
+  "random_stream_caveat": "separate NumPy MT19937 streams; statistically matched, not C++ random bit identity",
+  "scope": "native-source functional/structure/numeric validation; no real Starlink accuracy claim"
+}

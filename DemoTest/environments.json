@@ -1,0 +1,167 @@
+{
+  "passed": true,
+  "environments": [
+    {
+      "label": "py312",
+      "environment": {
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "executable": "D:\\实习项目\\提升验证\\env312\\Scripts\\python.exe",
+        "numpy": "2.3.5",
+        "scipy": "1.16.3",
+        "matplotlib": "3.10.6"
+      },
+      "tests": [
+        {
+          "test": "interface",
+          "exit_code": 0,
+          "seconds": 5.706258599999273
+        },
+        {
+          "test": "mode_contract",
+          "exit_code": 0,
+          "seconds": 14.686339600000792
+        },
+        {
+          "test": "generator_contract",
+          "exit_code": 0,
+          "seconds": 89.12099899999885
+        },
+        {
+          "test": "gain",
+          "exit_code": 0,
+          "seconds": 0.6104759000008926
+        },
+        {
+          "test": "runner",
+          "exit_code": 0,
+          "seconds": 24.377035599998635
+        },
+        {
+          "test": "input_range",
+          "exit_code": 0,
+          "seconds": 35.25417269999889
+        },
+        {
+          "test": "adversarial",
+          "exit_code": 0,
+          "seconds": 5.356348799999978
+        },
+        {
+          "test": "admission",
+          "exit_code": 0,
+          "seconds": 0.11183339999843156
+        },
+        {
+          "test": "long_signal",
+          "exit_code": 0,
+          "seconds": 4.092562400001043
+        },
+        {
+          "test": "long_noise",
+          "exit_code": 0,
+          "seconds": 5.833642300000065
+        }
+      ],
+      "long_signal_final_db": 20.838104248046875,
+      "long_noise_final_db": 0.8962514996528625,
+      "long_signal_detected": true,
+      "long_noise_detected": false
+    },
+    {
+      "label": "py313",
+      "environment": {
+        "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+        "executable": "D:\\anaconda\\python.exe",
+        "numpy": "2.3.5",
+        "scipy": "1.16.3",
+        "matplotlib": "3.10.6"
+      },
+      "tests": [
+        {
+          "test": "interface",
+          "exit_code": 0,
+          "seconds": 1.3900587000025553
+        },
+        {
+          "test": "mode_contract",
+          "exit_code": 0,
+          "seconds": 14.588189599999168
+        },
+        {
+          "test": "generator_contract",
+          "exit_code": 0,
+          "seconds": 100.85005589999855
+        },
+        {
+          "test": "gain",
+          "exit_code": 0,
+          "seconds": 0.7285661999994772
+        },
+        {
+          "test": "runner",
+          "exit_code": 0,
+          "seconds": 16.975573300001997
+        },
+        {
+          "test": "input_range",
+          "exit_code": 0,
+          "seconds": 53.65332169999965
+        },
+        {
+          "test": "adversarial",
+          "exit_code": 0,
+          "seconds": 7.6686756999988575
+        },
+        {
+          "test": "admission",
+          "exit_code": 0,
+          "seconds": 0.14790150000044378
+        },
+        {
+          "test": "long_signal",
+          "exit_code": 0,
+          "seconds": 6.862177599999995
+        },
+        {
+          "test": "long_noise",
+          "exit_code": 0,
+          "seconds": 6.972687599998608
+        }
+      ],
+      "long_signal_final_db": 20.838104248046875,
+      "long_noise_final_db": 0.8962514996528625,
+      "long_signal_detected": true,
+      "long_noise_detected": false
+    }
+  ],
+  "source_sha256": {
+    "analyze_envelope.py": "af4c473bd2dcd05b1a9640864b7318b952f4ee5a6a6c846aae8c57dcf385d0af",
+    "clear_results.py": "8f1a82b62e9e79c3cd0443d2ed12863b33e75c2db6c4826fb16e10baa8382a08",
+    "configure_generator.py": "17398905beab1e60341080d59d4c14f0243f350f1640e8d664f6e3007b9b6e04",
+    "configure_mode.py": "077621c909210b5806efe828b8a8ce63b9031382cbb449bcd3b8579650df8d2c",
+    "create_detector.py": "0229f20a35ceece70da7d17850fd773ebb399a361e5999e7f2830f534c7f415e",
+    "create_generator.py": "5800b199ec4b8bc77cabff386625969b99569cdf30b260576779332051757fe4",
+    "create_mode.py": "b4bc5f9bf027fdbc6a9e40be011d80d8fea75749c6beeb6ede70fedaf1e7bc21",
+    "feed_mode.py": "11cb8295fee36618b4154bb054f26ac99fa58afd93092615091ee38b4153cb2c",
+    "format_summary.py": "dcc3e3693033a6f04d8929da3191711f941cf714ced128827fc190deae4de00e",
+    "generate_samples.py": "dc4c669760371371ca79a5e90a221859e80460ea5726d4abb312a1bd4056c9dd",
+    "generate_symbols.py": "648d9cd966a277a907c9351e09d8e69abbdbc082bd464c4b3dc2ab10a652dbb6",
+    "get_mode_config.py": "871efc3d450f1905f987583b134a83e6bb3fcc412773b1618ba479c58a4d2f4b",
+    "modulate_symbols.py": "1c40a1436acbe0ccbe56e579369f43e579fc1530dad17ec4925d57aeb29fa1ff",
+    "plot_results.py": "c3e143dbeead69c23e3f3e8497f49cabefd23dcf6181ceaaf89a8d9c7cb0c644",
+    "process_samples.py": "65dbf00a5ac1a4599f0eb016015bc203a01a73b6a28f13889616cb3265df4b42",
+    "quantize_samples.py": "64af215f31c1a830613129c51d4b579d1b8eca0f123c2eaa67940091d76ad17d",
+    "query_readiness.py": "beee342fefe8d67e9b4d1dd3a69a800e23b11502a91de5043b38023811fcabd5",
+    "read_iq.py": "06c59b7fb36d71c104380854be485b3f6876cd72fa1d18762a720b6a85d34893",
+    "read_telemetry.py": "4465dc5676b75a016ab6d51e140a8f4b307b5791f98e80efb9d1b96589b75fa0",
+    "reset_receiver.py": "d96409e83e32bc88588067fc310f0f438552b093b4ed57970894600d9d56233b",
+    "run_receiver.py": "1da4ffed2b8ce2cff24c431e9c3fc81bd16cc01fdb32603b0094aea25b09af37",
+    "set_center_frequency.py": "e2a42b771d99e008e0a8dfc5538dc82ad28cd3686d92180ac2d4b9519ecac6f9",
+    "set_threshold.py": "08763e5b30bacff1c13f862abbf87fc34fb209f6fc9eb02c7da70c2f81e36dfa",
+    "validate_iq.py": "bfbf5ef511de869368a661d93d5b67afdbc7df760595f2aeebc37cd01861e98b",
+    "validate_scalar.py": "b0c9cc40338e5ec3c5434761f3f3534ec9675db0449592e97e7c0902c08b51f6"
+  },
+  "work_directory": "D:\\实习项目\\提升验证\\environments_20261224_172212",
+  "same_input_final_values_exact": true,
+  "scope": "10 finite test families per interpreter on one Windows machine, not a cross-platform or real accuracy claim"
+}

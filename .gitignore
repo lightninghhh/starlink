@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+/build/
+*.egg-info/
+*.exe
+*.dll
+*.log
+*.sigmf-data
+*.cf32
+*.f32
+*.npy
+*.npz

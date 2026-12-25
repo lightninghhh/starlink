@@ -1,0 +1,40 @@
+{
+  "records": [
+    {
+      "name": "ut_real",
+      "sample_count": 12500000,
+      "sample_rate_hz": 250000000,
+      "center_frequency_hz": 12075117197.1668,
+      "shape": [
+        12500000
+      ],
+      "dtype": "<c8",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little",
+      "duration_seconds": 0.05,
+      "required_seconds_for_four_windows": 1.31072,
+      "window_count": 0,
+      "sha256": "394f9378a98622c3bf331d578f2248edcbe8b23b091f929356a23c99783c149e",
+      "status": "insufficient_duration_not_a_negative_identity_result"
+    },
+    {
+      "name": "ucsd_real",
+      "sample_count": 5000000,
+      "sample_rate_hz": 50000000,
+      "center_frequency_hz": 11575000000,
+      "shape": [
+        5000000
+      ],
+      "dtype": "<c8",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little",
+      "duration_seconds": 0.1,
+      "required_seconds_for_four_windows": 1.31072,
+      "window_count": 0,
+      "sha256": "30fe9450f3bc17633b35ef5cb2b579eb9a47d41981989aebccd356a8f89a61c0",
+      "status": "insufficient_duration_not_a_negative_identity_result"
+    }
+  ],
+  "scope": "real IQ format/stream acceptance only; no complete envelope window, cannot estimate detection accuracy",
+  "passed": true
+}

@@ -1,0 +1,127 @@
+{
+  "upstream_commit": "d411bcfdc2e2cef0ca376d21c677d8a267a1b671",
+  "phase": "step_5_review_passed_local_approval_candidate",
+  "complete_mode_ready": true,
+  "algorithm_baseline": "v0.1.0",
+  "pending_requirements": [],
+  "planned_cases": [
+    {
+      "requirement": "功能10",
+      "case": "M10",
+      "input": "查询模式资料",
+      "correctness": "与系统表及satDetectTuning逐字段比较，确认family=554、stdMode=556、750Hz、默认20Msps等；调谐建议不限制核心输入。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能11",
+      "case": "M11",
+      "input": "新建、未配置、配置后、重配及错误配置",
+      "correctness": "与C++ready输出比较；无就绪时不得处理；非法参数明确拒绝并保留既定安全策略。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能12",
+      "case": "M12",
+      "input": "同一连续流中切换高/低/零/负门限",
+      "correctness": "在下一完整包络窗比较判定；零负恢复默认；不得偷偷重置累计。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能13",
+      "case": "M13",
+      "input": "连续输入中改变中心频率标签",
+      "correctness": "累计谱不变，下一发布快照更新centreHz；与C++同序列比较。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能14",
+      "case": "M14",
+      "input": "先6Msps后20Msps重新配置",
+      "correctness": "旧缓存和累计清除；Fs、时间和就绪状态匹配C++；seq按上游存续。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能15",
+      "case": "M15",
+      "input": "有历史后请求reset，再分别feed空块/非空块",
+      "correctness": "请求在feed入口消费；空块不发布；后续状态及seq与C++一致。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能16",
+      "case": "M16",
+      "input": "clear、连续clear及reset和clear同时挂起",
+      "correctness": "与C++请求消费行为逐步对照，特别检查逻辑或短路导致两个请求分两次消费的情况。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能17",
+      "case": "M17",
+      "input": "每次feed后连续读取telemetry，携带旧/新lastSeq",
+      "correctness": "比较是否有新快照、全部适用字段、等待/运行/检出状态、计数和去重，不只比较分数。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能18",
+      "case": "M18",
+      "input": "原内置信号模式、固定种子、多个块长与SNR",
+      "correctness": "与C++固定导出对照帧周期、保护间隔及统计；Python自身分块/整段严格相同，不宣称不同随机库逐样本相同。",
+      "status": "passed_finite_cases",
+      "evidence": "generator_contract.json"
+    },
+    {
+      "requirement": "功能19",
+      "case": "M19",
+      "input": "Noise only并切换Signal/Noise",
+      "correctness": "与C++比较输出类型、噪声统计及切换时生成器重建语义，保留噪声误报统计。",
+      "status": "passed_finite_cases",
+      "evidence": "generator_contract.json"
+    },
+    {
+      "requirement": "功能20",
+      "case": "M20",
+      "input": "独立命令行读取配套文件及调用内置源",
+      "correctness": "与公共API输出相同；参数、起停、EOF、尾部、错误退出和三图取数可复现，不要求嵌入OnAir。",
+      "status": "passed_finite_cases",
+      "evidence": "runner_contract.json"
+    },
+    {
+      "requirement": "功能21",
+      "case": "M21",
+      "input": "构造等待、运行未检出及已检出遥测",
+      "correctness": "与sdSummary相同条件和文本含义对照；不把feature_db标成RF信噪比。",
+      "status": "passed_finite_cases",
+      "evidence": "mode_contract.json"
+    },
+    {
+      "requirement": "功能22",
+      "case": "M22",
+      "input": "量化半格、正负饱和边界及gainModel开关",
+      "correctness": "用C++quant8逐点黄金值比较，检查半值远离零规则、1/128步长、[-1,127/128]输出和增益公式。",
+      "status": "passed_finite_cases",
+      "evidence": "generator_gain.json"
+    }
+  ],
+  "target_ids": {
+    "id": "starlink",
+    "family": 554,
+    "stdMode": 556,
+    "telemetry_standard": 555
+  },
+  "receiver_contract_evidence": "mode_contract.json",
+  "generator_contract_evidence": "generator_contract.json",
+  "generator_gain_evidence": "generator_gain.json",
+  "final_review_pending": false,
+  "runner_contract_evidence": "runner_contract.json",
+  "upload_approved": false,
+  "feishu_basis": "已保存正文；用户本轮确认没有新条款",
+  "final_review_evidence": "final_review.json"
+}

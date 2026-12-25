@@ -1,0 +1,17 @@
+﻿$ErrorActionPreference='Stop'
+$env:PATH='C:\msys64\ucrt64\bin;'+$env:PATH
+$projectRoot=Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
+$archive=Join-Path $projectRoot 'Doc\参考文献\C++基准参考源码.zip'
+$work=Join-Path ([IO.Path]::GetTempPath()) ('starlink_cpp_reference_'+[guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Path $work | Out-Null
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+[IO.Compression.ZipFile]::ExtractToDirectory($archive, $work)
+$src=Join-Path $work 'upstream'
+$units=@('satmisc/satdetect_live.cpp','satmisc/satdetect_systems.cpp','satmisc/line_tracker.cpp','satmisc/sat_id.cpp','geo/passes.cpp','geo/doppler_fit.cpp','dsp/dsp_compat.cpp') | ForEach-Object {Join-Path "$src/core/src" $_}
+Push-Location $work
+try {
+ & g++.exe -std=c++17 -O2 -flto -D_USE_MATH_DEFINES -DDECT2_PORTABLE -ffunction-sections -fdata-sections '-Wl,--gc-sections' "-I$src/core/include" ./main.cpp @units -o ./starlink_test.exe
+ if($LASTEXITCODE -ne 0){throw 'Build failed; existing executable preserved'}
+ Copy-Item -LiteralPath "$work\starlink_test.exe" -Destination "$PSScriptRoot\starlink_test.exe" -Force
+} finally {Pop-Location}
+Write-Output 'Archived reference build succeeded; existing project sources unchanged.'

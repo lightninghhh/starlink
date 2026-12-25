@@ -1,0 +1,1652 @@
+[
+  {
+    "event": 0,
+    "command": "ready",
+    "ready": false,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 1,
+    "command": "read 0",
+    "ready": false,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 2,
+    "command": "feed 0",
+    "ready": false,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 3,
+    "command": "feed 31",
+    "ready": false,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 4,
+    "command": "threshold 12",
+    "ready": false,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 5,
+    "command": "centre 12075117187.5",
+    "ready": false,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 6,
+    "command": "configure 200000",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 7,
+    "command": "ready",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 8,
+    "command": "read 0",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 9,
+    "command": "feed 31",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 1,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.000155,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 10,
+    "command": "read 1",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 11,
+    "command": "read 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 1,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.000155,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 12,
+    "command": "read 999",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 1,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.000155,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 13,
+    "command": "feed 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 1,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.000155,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 14,
+    "command": "feed 1",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 1,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.000155,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 15,
+    "command": "feed 327680",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 2,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.4448127746582,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.63856,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.4448127746582,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 16,
+    "command": "threshold 100",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 2,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.4448127746582,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.63856,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.4448127746582,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 17,
+    "command": "read 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 2,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.4448127746582,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.63856,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.4448127746582,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 18,
+    "command": "feed 65536",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 3,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 43.34599304199219,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.96624,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.34599304199219,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 19,
+    "command": "threshold 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 3,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 43.34599304199219,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.96624,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.34599304199219,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 20,
+    "command": "feed 65536",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 4,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.23752975463867,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.29392,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.23752975463867,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 21,
+    "command": "threshold -1",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 4,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.23752975463867,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.29392,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.23752975463867,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 22,
+    "command": "centre 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 4,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.23752975463867,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.29392,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.23752975463867,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 23,
+    "command": "read 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 4,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.23752975463867,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.29392,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 12075117187.5,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.23752975463867,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 24,
+    "command": "feed 65536",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 5,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.20513153076172,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.6216,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.20513153076172,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 25,
+    "command": "reset",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 5,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.20513153076172,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.6216,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.20513153076172,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 26,
+    "command": "read 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 5,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.20513153076172,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.6216,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.20513153076172,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 27,
+    "command": "feed 0",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 28,
+    "command": "read 0",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 29,
+    "command": "feed 1",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 6,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 5e-06,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 30,
+    "command": "clear",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 6,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 5e-06,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 31,
+    "command": "read 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 6,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 5e-06,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 32,
+    "command": "feed 31",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 7,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.000155,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 33,
+    "command": "reset",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 7,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.000155,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 34,
+    "command": "clear",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 7,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.000155,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 35,
+    "command": "feed 11",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 8,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 5.5e-05,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 36,
+    "command": "feed 0",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 37,
+    "command": "read 0",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 38,
+    "command": "feed 19",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 9,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 9.5e-05,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 39,
+    "command": "configure 6000000",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 40,
+    "command": "feed 31",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 10,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 5.166666666666667e-06,
+      "inputRate": 6000000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 41,
+    "command": "centre 15000000000",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 10,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 5.166666666666667e-06,
+      "inputRate": 6000000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 42,
+    "command": "read 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 10,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 5.166666666666667e-06,
+      "inputRate": 6000000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 43,
+    "command": "feed 1",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 10,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 5.166666666666667e-06,
+      "inputRate": 6000000.0,
+      "binHz": 0.0,
+      "centreHz": 0.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 44,
+    "command": "feed 1600000",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 11,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.266672,
+      "inputRate": 6000000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 45,
+    "command": "configure 20000000",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 46,
+    "command": "feed 10007",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 12,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.00050035,
+      "inputRate": 20000000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 47,
+    "command": "feed 1",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 12,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.00050035,
+      "inputRate": 20000000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 48,
+    "command": "clear",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 12,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 0.0,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.00050035,
+      "inputRate": 20000000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 0.0,
+          "levelDb": 0.0,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 49,
+    "command": "feed 0",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 50,
+    "command": "configure 200000",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 51,
+    "command": "threshold 8",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 52,
+    "command": "feed 393216",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 13,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.03590774536133,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.96608,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.03590774536133,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 53,
+    "command": "threshold 100",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 13,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.03590774536133,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.96608,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.03590774536133,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 54,
+    "command": "feed 131072",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 14,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 43.21010208129883,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.62144,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.21010208129883,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 55,
+    "command": "threshold 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 14,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 43.21010208129883,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 2.62144,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.21010208129883,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 56,
+    "command": "feed 131072",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 15,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.1463737487793,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 3.2768,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.1463737487793,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 57,
+    "command": "read 0",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 15,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.1463737487793,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 3.2768,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.1463737487793,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 58,
+    "command": "reset",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 15,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.1463737487793,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 2,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 3.2768,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.9699999999999,
+          "levelDb": 43.1463737487793,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 59,
+    "command": "feed 0",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 60,
+    "command": "feed 0",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 61,
+    "command": "feed 65536",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 16,
+      "state": 1,
+      "cfoHz": 0.0,
+      "snrDb": 43.89521408081055,
+      "levelDb": -200.0,
+      "dataValid": false,
+      "blocksOk": 0,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 0.32768,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.955,
+          "levelDb": 43.89521408081055,
+          "detected": false,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 62,
+    "command": "configure 200000",
+    "ready": true,
+    "has": false,
+    "telemetry": null
+  },
+  {
+    "event": 63,
+    "command": "feed 327680",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 17,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.25072479248047,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.6384,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.955,
+          "levelDb": 43.25072479248047,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 64,
+    "command": "read 1",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 17,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.25072479248047,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.6384,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.955,
+          "levelDb": 43.25072479248047,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  },
+  {
+    "event": 65,
+    "command": "read 999",
+    "ready": true,
+    "has": true,
+    "telemetry": {
+      "seq": 17,
+      "state": 2,
+      "cfoHz": 0.0,
+      "snrDb": 43.25072479248047,
+      "levelDb": -200.0,
+      "dataValid": true,
+      "blocksOk": 1,
+      "blocksBad": 0,
+      "standard": 555,
+      "timeSec": 1.6384,
+      "inputRate": 200000.0,
+      "binHz": 0.0,
+      "centreHz": 15000000000.0,
+      "catalog": 0,
+      "lines": [],
+      "channels": [],
+      "frames": [
+        {
+          "rateHz": 750.0,
+          "measuredHz": 749.955,
+          "levelDb": 43.25072479248047,
+          "detected": true,
+          "name": "Starlink detector"
+        }
+      ],
+      "spectrum": []
+    }
+  }
+]

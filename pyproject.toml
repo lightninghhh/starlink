@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "starlink-periodic-detector"
-version = "0.2.0"
-description = "Standalone Python port of the OnAir Starlink periodic feature detector"
-readme = "README.md"
+version = "0.2.1"
+description = "Starlink Periodic Feature Detector"
+readme = "Doc/安装与调用.md"
 requires-python = ">=3.12"
 license = "GPL-3.0-or-later"
-license-files = ["LICENSE", "ADDITIONAL-TERMS.md", "CONTRIBUTORS.md"]
+license-files = ["Doc/LICENSE", "Doc/ADDITIONAL-TERMS.md", "Doc/CONTRIBUTORS.md"]
 dependencies = ["numpy>=2.3.5,<3", "scipy>=1.16.3,<2", "matplotlib>=3.10.6,<4"]
 
 [project.scripts]
@@ -17,3 +17,4 @@ starlink-detector = "starlink_detector.run_receiver:run_receiver"
 
 [tool.setuptools]
 packages = ["starlink_detector"]
+package-dir = {"" = "Source"}

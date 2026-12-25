@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "title": "OnAir Starlink detector官方模式说明",
+      "url": "https://www.on-air.dev/modes/starlink-detector/",
+      "use": "明确750Hz帧间隙检测、没有业务解码、原项目也注明生成信号验证；定义迁移目标",
+      "not_proof": "网页不认证本迁移"
+    },
+    {
+      "title": "ece257b/starlink-passive-detection",
+      "url": "https://github.com/ece257b/starlink-passive-detection/blob/main/scripts/2_plot_750hz_fingerprint.py",
+      "use": "以功率包络谱观察750Hz及谐波的同类Python工作；已有五段公开包络对照",
+      "not_proof": "Welch/z-score与OnAir指标不同，不复制其准确率或身份标签"
+    },
+    {
+      "title": "UT Starlink Signal Simulator",
+      "url": "https://gitlab.com/radionavlab/public/ut-starlink-signal-simulator",
+      "use": "已归档并运行MATLAB原版参考生成器；与迁移发生器区分",
+      "not_proof": "不是本模式同一简化源"
+    },
+    {
+      "title": "Komodromos等 Signal Simulator for Starlink Ku-Band Downlink",
+      "url": "https://radionavlab.ae.utexas.edu/wp-content/uploads/komodromos_starlink_simulator.pdf",
+      "use": "Table I及帧图支持1/750秒、302符号和保护段；验证输入建模依据",
+      "not_proof": "CAF同步方法不同，论文检测性能不能转给本模式"
+    },
+    {
+      "title": "NumPy scalar data types",
+      "url": "https://numpy.org/doc/stable/reference/arrays.scalars.html",
+      "use": "complex64由两个32位浮点组成",
+      "not_proof": "类型定义不等于检测正确性"
+    }
+  ],
+  "csdn_note": "已搜索CSDN；检索结果多为轨道/泛论，部分把星链写成DVB-S2X，未采用为本检测链验收基准。使用原版源码、可运行GitHub材料和UT论文作证据。",
+  "verification": "web checked this review; upstream source bound to frozen commit",
+  "feishu_basis": "用户确认没有新条款，以已保存正文为准"
+}

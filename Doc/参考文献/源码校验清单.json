@@ -1,0 +1,38 @@
+[
+  {
+    "path": "D:\\实习项目\\Starlink模块源码\\完整源码\\OnAir-SDR-main\\core\\src\\satmisc\\satdetect_live.cpp",
+    "sha256": "74343a652995a5c4f78ce761035fb2aa740420e8125a380249929d35d7862615"
+  },
+  {
+    "path": "D:\\实习项目\\Starlink模块源码\\完整源码\\OnAir-SDR-main\\core\\src\\satmisc\\satdetect_systems.cpp",
+    "sha256": "a4fcfdc257f31126d16ac7b16439ecbeed274f177602b8fe7313225c8ad2f230"
+  },
+  {
+    "path": "D:\\实习项目\\Starlink模块源码\\完整源码\\OnAir-SDR-main\\core\\src\\dsp\\dsp_compat.cpp",
+    "sha256": "47cebf8caad04868550e49e97e698a1e8bc4024f18a190ad577eb7ba266b70a5"
+  },
+  {
+    "path": "D:\\实习项目\\signal-tests\\ut-simulator\\ut-starlink-signal-simulator-main\\utils\\genStrlkFrame.m",
+    "sha256": "f5508170152ab0a259e6c63716d74978484a5616257745dba96b1949ff0d854c"
+  },
+  {
+    "path": "D:\\实习项目\\signal-tests\\ut-simulator\\ut-starlink-signal-simulator-main\\utils\\genStrlkStream.m",
+    "sha256": "f0469124ff5f7786f72af5dd9a521f0ff2e524878675357cae98e28c09e08978"
+  },
+  {
+    "path": "D:\\实习项目\\signal-tests\\ut-simulator\\ut-starlink-signal-simulator-main\\utils\\genOFDM.m",
+    "sha256": "ead8e3e2892e919d01f43cbbec3c1aaf78e3202fc20d9ab02c206cf423ea0939"
+  },
+  {
+    "path": "D:\\实习项目\\signal-tests\\ut-simulator\\ut-starlink-signal-simulator-main\\utils\\genPss.m",
+    "sha256": "1d091f2ca957fa01dec5ffc067f7867cc879345785b0f88db515265dcea7e494"
+  },
+  {
+    "path": "D:\\实习项目\\signal-tests\\ut-simulator\\ut-starlink-signal-simulator-main\\utils\\genSss.m",
+    "sha256": "e206791413cf3c8eb2e1aa4b1d7b431d869c3777f17e0672e9870ce889980745"
+  },
+  {
+    "path": "D:\\实习项目\\signal-tests\\ut-simulator\\ut-starlink-signal-simulator-main\\utils\\sssVec.mat",
+    "sha256": "d1e35826279baf0fc3e5a6fa3d34e5a83dd525956132ad9cecdb2af48450f982"
+  }
+]

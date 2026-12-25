@@ -11,6 +11,8 @@ def create_generator(sample_rate_hz,snr_db=30.0,noise_only=False,seed=77,gain_mo
     rate=validate_scalar(sample_rate_hz,'sample_rate_hz',positive=True)
     snr=validate_scalar(snr_db,'snr_db')
     values={name:validate_scalar(value,name) for name,value in [('lna_db',lna_db),('vga_db',vga_db),('cfo_hz',cfo_hz),('sro_ppm',sro_ppm),('echo_db',echo_db)]}
+    if any(values[name] != 0 for name in ('cfo_hz','sro_ppm','echo_db')) or echo_delay != 300:
+        raise ValueError('CFO, SRO and echo settings are unsupported by the native source')
     for name,value in [('noise_only',noise_only),('gain_model',gain_model),('amp_on',amp_on)]:
         if not isinstance(value,(bool,np.bool_)):raise ValueError(name+' must be boolean')
     if isinstance(seed,(bool,np.bool_)) or not isinstance(seed,(int,np.integer)) or not 0<=seed<=2**32-1:raise ValueError('seed must be uint32')

@@ -1,0 +1,49 @@
+--- original
++++ trace
+@@ -12,6 +12,7 @@
+ #include <chrono>
+ #include <cmath>
+ #include <mutex>
++#include <fstream>
+ 
+ namespace dect2 {
+ 
+@@ -217,10 +218,12 @@
+     }
+ 
+     void frameGap(const cf32* x, size_t n) {
++        { std::vector<float> v(n); for(size_t j=0;j<n;j++)v[j]=std::norm(x[j]); std::ofstream f("cpp_power.f32",std::ios::binary|std::ios::app); f.write((char*)v.data(),v.size()*4); }
+         for (size_t i = 0; i < n; i++) {
+             envSum += std::norm(x[i]);
+             if (++envAcc < envDecim) continue;
+             env[envFill++] = envSum / (float)envDecim;
++            {static std::ofstream f("cpp_all_envelope.f32",std::ios::binary|std::ios::app);f.write((char*)&env[envFill-1],4); }
+             envAcc = 0; envSum = 0;
+             if (envFill == env.size()) { envFill = 0; envBlock(); }
+         }
+@@ -230,13 +233,17 @@
+     // frame rate and its harmonics; a radio clock error moves all of them in proportion, so a small range of scales is tried.
+     void envBlock() {
+         const size_t N = env.size();
++        {std::ofstream f("cpp_envelope.f32",std::ios::binary|std::ios::app);f.write((char*)env.data(),N*4);}
+         double mean = 0;
+         for (float e : env) mean += e;
+         mean /= (double)N;
+         std::vector<cf32> w(N);
+         for (size_t i = 0; i < N; i++) w[i] = cf32((float)((env[i] - mean) * (0.5 - 0.5 * std::cos(2 * M_PI * (double)i / (double)N))), 0.f);
++        {std::ofstream f("cpp_window.cf32",std::ios::binary|std::ios::app);f.write((char*)w.data(),N*8); }
+         Fft f((int)N); f.forward(w.data());
++        {std::ofstream cf("cpp_fft.cf32",std::ios::binary|std::ios::app);cf.write((char*)w.data(),N*8);std::vector<float> v(N);for(size_t j=0;j<N;j++)v[j]=std::norm(w[j]);std::ofstream f("cpp_fft_power.f32",std::ios::binary|std::ios::app);f.write((char*)v.data(),N*4);}
+         for (size_t i = 0; i < N; i++) envAvg[i] += std::norm(w[i]);
++        {std::ofstream f("cpp_accumulated.f32",std::ios::binary|std::ios::app);f.write((char*)envAvg.data(),N*4);}
+         envCount++;
+         const double binH = envRate / (double)N;
+         const int kh = 8;
+@@ -253,6 +260,7 @@
+                 std::vector<float> nb;
+                 for (int j = 10; j <= 40; j++) { nb.push_back(envAvg[bi + (size_t)j]); nb.push_back(envAvg[bi - (size_t)j]); }
+                 std::nth_element(nb.begin(), nb.begin() + (long)nb.size() / 2, nb.end());
++                {std::ofstream f("cpp_harmonics.csv",std::ios::app);f.precision(17);f<<envCount<<","<<ppm<<","<<h<<","<<bi<<","<<pk<<","<<nb[nb.size()/2]<<"\n";}
+                 sum += pk; ref += nb[nb.size() / 2];
+             }
+             if (ref > 0 && sum / ref > bestRatio) { bestRatio = sum / ref; bestRate = fr; }

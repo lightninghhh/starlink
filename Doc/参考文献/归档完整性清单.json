@@ -1,0 +1,17 @@
+[
+  {
+    "archive": "C++基准参考源码.zip",
+    "bytes": 3902247,
+    "sha256": "2e69f5843697821919851bbdb53d410993a4995d3d26abdcbdd97cf180adc84b"
+  },
+  {
+    "archive": "UT生成器参考源码.zip",
+    "bytes": 735817,
+    "sha256": "d8c249497214da32e2eda7f8aa9ea5fa426ba78f9950d297b7c2ac05d3eedc3c"
+  },
+  {
+    "archive": "上游范围核查快照.zip",
+    "bytes": 14468,
+    "sha256": "ffee19f31543c701377ab9f873458f786baf623d02e74dad7ddf35b8b57df3f6"
+  }
+]

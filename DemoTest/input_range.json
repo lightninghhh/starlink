@@ -1,0 +1,192 @@
+{
+  "rates": [
+    {
+      "sample_rate_hz": 1000,
+      "center_frequency_hz": 0,
+      "samples": 327680,
+      "python_processing_seconds": 0.01995260000012422,
+      "cpp_process_io_seconds": 0.04059340000003431,
+      "python_samples_per_second": 16422922.325810166,
+      "python_realtime_ratio": 16422.922325810167,
+      "full_windows": 5,
+      "max_feature_error_db": 0.0,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 6000,
+      "center_frequency_hz": 0,
+      "samples": 327680,
+      "python_processing_seconds": 0.02309120000063558,
+      "cpp_process_io_seconds": 0.04590730000018084,
+      "python_samples_per_second": 14190687.361028472,
+      "python_realtime_ratio": 2365.1145601714124,
+      "full_windows": 5,
+      "max_feature_error_db": 4.687450427809381e-11,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 12000,
+      "center_frequency_hz": 0,
+      "samples": 327680,
+      "python_processing_seconds": 0.024704099999780738,
+      "cpp_process_io_seconds": 0.04637970000021596,
+      "python_samples_per_second": 13264195.0122817,
+      "python_realtime_ratio": 1105.3495843568085,
+      "full_windows": 5,
+      "max_feature_error_db": 3.814697265625e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 48000,
+      "center_frequency_hz": 0,
+      "samples": 327680,
+      "python_processing_seconds": 0.03009249999968233,
+      "cpp_process_io_seconds": 0.03696029999991879,
+      "python_samples_per_second": 10889091.96655177,
+      "python_realtime_ratio": 226.85608263649522,
+      "full_windows": 5,
+      "max_feature_error_db": 3.814742576935259e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 199999,
+      "center_frequency_hz": 0,
+      "samples": 327680,
+      "python_processing_seconds": 0.0295258000001013,
+      "cpp_process_io_seconds": 0.037062800000057905,
+      "python_samples_per_second": 11098090.483538998,
+      "python_realtime_ratio": 55.49072987134435,
+      "full_windows": 5,
+      "max_feature_error_db": 3.814733986473584e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 200000,
+      "center_frequency_hz": 0,
+      "samples": 327680,
+      "python_processing_seconds": 0.027168099999016704,
+      "cpp_process_io_seconds": 0.03841449999981705,
+      "python_samples_per_second": 12061204.133224618,
+      "python_realtime_ratio": 60.30602066612309,
+      "full_windows": 5,
+      "max_feature_error_db": 4.218492222207715e-11,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 200001,
+      "center_frequency_hz": 0,
+      "samples": 327680,
+      "python_processing_seconds": 0.025845600000138802,
+      "cpp_process_io_seconds": 0.05451489999995829,
+      "python_samples_per_second": 12678366.917318236,
+      "python_realtime_ratio": 63.39151762900304,
+      "full_windows": 5,
+      "max_feature_error_db": 4.9610093810770195e-11,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 399999.5,
+      "center_frequency_hz": 0,
+      "samples": 327680,
+      "python_processing_seconds": 0.034257700000125624,
+      "cpp_process_io_seconds": 0.041700000000219006,
+      "python_samples_per_second": 9565148.857010202,
+      "python_realtime_ratio": 23.912902033653047,
+      "full_windows": 5,
+      "max_feature_error_db": 4.8046899792097975e-11,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 1000000,
+      "center_frequency_hz": 0,
+      "samples": 1638400,
+      "python_processing_seconds": 0.04652069999929154,
+      "cpp_process_io_seconds": 0.05145029999994222,
+      "python_samples_per_second": 35218730.58713543,
+      "python_realtime_ratio": 35.21873058713543,
+      "full_windows": 5,
+      "max_feature_error_db": 3.814735158869098e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 2048000,
+      "center_frequency_hz": 0,
+      "samples": 3276800,
+      "python_processing_seconds": 0.06659809999973731,
+      "cpp_process_io_seconds": 0.062499600000137434,
+      "python_samples_per_second": 49202604.87931225,
+      "python_realtime_ratio": 24.024709413726683,
+      "full_windows": 5,
+      "max_feature_error_db": 3.814711327265741e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 6000000,
+      "center_frequency_hz": 0,
+      "samples": 9830400,
+      "python_processing_seconds": 0.1313753999970686,
+      "cpp_process_io_seconds": 0.07761439999967479,
+      "python_samples_per_second": 74826794.05900456,
+      "python_realtime_ratio": 12.471132343167428,
+      "full_windows": 5,
+      "max_feature_error_db": 3.8146808591932313e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 8000000,
+      "center_frequency_hz": 0,
+      "samples": 13107200,
+      "python_processing_seconds": 0.13527239999848462,
+      "cpp_process_io_seconds": 0.09742389999973966,
+      "python_samples_per_second": 96894858.08004318,
+      "python_realtime_ratio": 12.111857260005397,
+      "full_windows": 5,
+      "max_feature_error_db": 3.814709764071722e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 20000000,
+      "center_frequency_hz": 0,
+      "samples": 32768000,
+      "python_processing_seconds": 0.3071316000045954,
+      "cpp_process_io_seconds": 0.16185219999988476,
+      "python_samples_per_second": 106690421.95433396,
+      "python_realtime_ratio": 5.334521097716698,
+      "full_windows": 5,
+      "max_feature_error_db": 7.629438670164745e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 50000000,
+      "center_frequency_hz": 0,
+      "samples": 81920000,
+      "python_processing_seconds": 0.7153276000040023,
+      "cpp_process_io_seconds": 0.3893753000002107,
+      "python_samples_per_second": 114520955.15333346,
+      "python_realtime_ratio": 2.2904191030666694,
+      "full_windows": 5,
+      "max_feature_error_db": 3.81474179533825e-06,
+      "kind": "full_window_comparison"
+    },
+    {
+      "sample_rate_hz": 240000000,
+      "center_frequency_hz": 0,
+      "samples": 393216000,
+      "python_processing_seconds": 3.0734889999762345,
+      "cpp_process_io_seconds": 1.597178200000144,
+      "python_samples_per_second": 127937988.39138208,
+      "python_realtime_ratio": 0.5330749516307587,
+      "full_windows": 5,
+      "max_feature_error_db": 1.525880624342335e-05,
+      "kind": "full_window_comparison"
+    }
+  ],
+  "center_labels_tested": [
+    -1,
+    0,
+    10700000000,
+    12700000000,
+    15000000000
+  ],
+  "note": "Synthetic AM-plus-noise interface test, not Starlink identity or true performance"
+}

@@ -1,0 +1,1 @@
+{"global":{"core:datatype":"cf32_le","core:sample_rate":6000000,"core:version":"1.0.0","core:description":"Synthetic: original UT MATLAB frames with stateful FIR decimation, continuous phase CFO/rate and AWGN; not real capture"},"captures":[{"core:sample_start":0,"core:frequency":12075117187.5}],"annotations":[]}

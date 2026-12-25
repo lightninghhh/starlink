@@ -1,0 +1,22 @@
+[
+  {
+    "test": "check_interface",
+    "exit_code": 0
+  },
+  {
+    "test": "check_mode_contract",
+    "exit_code": 0
+  },
+  {
+    "test": "check_generator_contract",
+    "exit_code": 0
+  },
+  {
+    "test": "check_generator_gain",
+    "exit_code": 0
+  },
+  {
+    "test": "check_runner",
+    "exit_code": 0
+  }
+]

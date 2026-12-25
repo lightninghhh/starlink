@@ -1,0 +1,168 @@
+{
+  "quick": true,
+  "passed": true,
+  "kernel_probes": [
+    {
+      "sample_rate_hz": 250000,
+      "symbol_samples": 1,
+      "symbol_count": 64,
+      "kernel_max_abs_error": 0.0,
+      "guard_samples": 196,
+      "trace_unchanged": true
+    },
+    {
+      "sample_rate_hz": 6000000,
+      "symbol_samples": 26,
+      "symbol_count": 64,
+      "kernel_max_abs_error": 4.76837158203125e-07,
+      "guard_samples": 216,
+      "trace_unchanged": true
+    },
+    {
+      "sample_rate_hz": 20000000,
+      "symbol_samples": 88,
+      "symbol_count": 64,
+      "kernel_max_abs_error": 4.777675712830387e-07,
+      "guard_samples": 271,
+      "trace_unchanged": true
+    },
+    {
+      "sample_rate_hz": 240000000,
+      "symbol_samples": 1056,
+      "symbol_count": 64,
+      "kernel_max_abs_error": 7.158763537518098e-07,
+      "guard_samples": 3264,
+      "trace_unchanged": true
+    }
+  ],
+  "chunk_invariance_cases": [
+    {
+      "fs": 250000,
+      "noise_only": false,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 250000,
+      "noise_only": false,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 250000,
+      "noise_only": true,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 250000,
+      "noise_only": true,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 6000000,
+      "noise_only": false,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 6000000,
+      "noise_only": false,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 6000000,
+      "noise_only": true,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 6000000,
+      "noise_only": true,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 20000000,
+      "noise_only": false,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 20000000,
+      "noise_only": false,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 20000000,
+      "noise_only": true,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 20000000,
+      "noise_only": true,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 240000000,
+      "noise_only": false,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 240000000,
+      "noise_only": false,
+      "quantized": true,
+      "max_error": 0.0
+    },
+    {
+      "fs": 240000000,
+      "noise_only": true,
+      "quantized": false,
+      "max_error": 0.0
+    },
+    {
+      "fs": 240000000,
+      "noise_only": true,
+      "quantized": true,
+      "max_error": 0.0
+    }
+  ],
+  "quantizer_golden_complex_values": 1975,
+  "gain_cases": 3,
+  "invalid_parameter_rejections": 15,
+  "switch_restarts_passed": true,
+  "ignored_impairments_matched": true,
+  "statistics": [
+    {
+      "case": "fs6000000_signal_snr0_raw",
+      "sample_rate_hz": 6000000,
+      "center_frequency_label_hz": 11325000000.0,
+      "samples": 600000,
+      "seconds": 0.1,
+      "datatype": "cf32_le",
+      "shape": [
+        600000
+      ],
+      "cpp_mean_power": 0.004984841815999493,
+      "python_mean_power": 0.004990432762889531,
+      "power_relative_error": 0.0011215896304056488,
+      "same_cpp_input_receiver_max_error_db": 0.0,
+      "cpp_detected": false,
+      "python_own_detected": false,
+      "cpp_feature_db": 0.0,
+      "python_own_feature_db": 0.0,
+      "cpp_input_sha256": "ddd3057dc9bcd25592622d31918278412a13824d98e67cdc10bbd9f60aeba05e"
+    }
+  ],
+  "max_power_relative_error": 0.0011215896304056488,
+  "max_same_input_receiver_error_db": 0.0,
+  "wall_seconds": 3.292215600002237,
+  "random_stream_caveat": "separate NumPy MT19937 streams; statistically matched, not C++ random bit identity",
+  "scope": "native-source functional/structure/numeric validation; no real Starlink accuracy claim"
+}
