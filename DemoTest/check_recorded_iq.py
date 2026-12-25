@@ -15,7 +15,10 @@ def check_recorded_iq():
         rows=list(csv.DictReader((out/(stem+'_cpp.csv')).open()));assert state['window_count']==0 and all(int(v['detected'])==0 for v in rows)
         h=hashlib.sha256()
         with (out/(stem+'.sigmf-data')).open('rb') as f:
-            for chunk in iter(lambda:f.read(1024*1024),b''):h.update(chunk)
+            while True:
+                chunk=f.read(1024*1024)
+                if not chunk:break
+                h.update(chunk)
         records.append(dict(name=stem,**info,duration_seconds=x.size/fs,required_seconds_for_four_windows=4*65536*state['decimation']/fs,window_count=state['window_count'],sha256=h.hexdigest(),status='insufficient_duration_not_a_negative_identity_result'))
     result=dict(records=records,scope='real IQ format/stream acceptance only; no complete envelope window, cannot estimate detection accuracy',passed=True)
     (d/'recorded_iq.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))

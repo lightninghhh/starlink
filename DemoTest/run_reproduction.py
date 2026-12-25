@@ -43,7 +43,7 @@ def run_reproduction():
         with (d/('clean_'+label+'.log')).open('wb') as log:
             proc=subprocess.run(cmd,cwd=target,stdout=log,stderr=subprocess.STDOUT,timeout=600)
         records.append({'test':label,'exit_code':proc.returncode,'seconds':time.time()-start})
-        (d/'clean_reproduction.json').write_text(json.dumps(dict(target=str(target),copied_from=str(source),removed_derived_files=removed,tests=records,source_sha256={str(p.relative_to(target)):hashlib.sha256(p.read_bytes()).hexdigest() for p in (target/'Source').rglob('*.py')},passed=all(v['exit_code']==0 for v in records)),ensure_ascii=False,indent=2),encoding='utf-8')
+        (d/'clean_reproduction.json').write_text(json.dumps(dict(target=str(target),copied_from=str(source),removed_derived_files=removed,tests=records,source_sha256={str(p.relative_to(target)):hashlib.sha256(p.read_bytes()).hexdigest() for p in (target/'Source').rglob('*.py')},source_text_lf_sha256={str(p.relative_to(target)):hashlib.sha256(p.read_bytes().replace(b'\r\n',b'\n')).hexdigest() for p in (target/'Source').rglob('*.py')},test_sha256={str(p.relative_to(target)):hashlib.sha256(p.read_bytes()).hexdigest() for p in (target/'DemoTest').rglob('*.py')},hash_policy='raw bytes authoritative; separate UTF-8 text LF normalization hash for diagnosis only',passed=len(records)==22 and all(v['exit_code']==0 for v in records)),ensure_ascii=False,indent=2),encoding='utf-8')
         print('DONE',label,proc.returncode,round(time.time()-start,2),flush=True)
         if proc.returncode:print((d/('clean_'+label+'.log')).read_text(errors='replace')[-2500:],flush=True);raise SystemExit(proc.returncode)
     print('CLEAN_REPRODUCTION_OK',target,'seconds',round(time.time()-t0,2),flush=True)

@@ -27,7 +27,10 @@ def check_recording(record):
     if count<required_count:issues.append('fewer than four complete envelope windows')
     digest=hashlib.sha256()
     with path.open('rb') as f:
-        for chunk in iter(lambda:f.read(1024*1024),b''):digest.update(chunk)
+        while True:
+            chunk=f.read(1024*1024)
+            if not chunk:break
+            digest.update(chunk)
     return dict(eligible=not issues,issues=issues,path=str(path.resolve()),bytes=size,physical_sample_count=count,declared_sample_count=declared,shape=[count],datatype=record['datatype'],iq_order=record['iq_order'],byte_order='little',sample_rate_hz=rate,center_frequency_hz=center,duration_seconds=count/rate,required_samples_for_four_windows=required_count,required_seconds_for_four_windows=required_count/rate,complete_envelope_windows=count//decimation//65536,sha256=digest.hexdigest(),needs_complex64_conversion=record['datatype']!='cf32_le',independent_identity_verified=record.get('independent_identity_verified') is True,scope='format/count/duration/provenance declarations only; not signal identity or detection accuracy')
 
 if __name__=='__main__':

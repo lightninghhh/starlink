@@ -1,6 +1,8 @@
 import sys,os,json,tempfile,shutil,subprocess,hashlib
 from pathlib import Path
 import numpy as np
+import io,pickle
+from resolve_numpy_class import resolve_numpy_class
 from prepare_reference import prepare_reference
 from load_recorded_envelope import load_recorded_envelope
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'Source'))
@@ -8,6 +10,10 @@ from starlink_detector.create_detector import create_detector
 from starlink_detector.analyze_envelope import analyze_envelope
 
 def check_recorded_envelopes():
+    restricted=type('RestrictedTestUnpickler',(pickle.Unpickler,),{'find_class':resolve_numpy_class})
+    try:restricted(io.BytesIO(b'cos\nsystem\n.')).load()
+    except ValueError:pass
+    else:raise AssertionError('unsafe pickle global accepted')
     root=Path(__file__).resolve().parents[1];d=root/'DemoTest';out=d/'RealData';records=[]
     ref=prepare_reference(root/'Doc/参考文献/C++基准参考源码.zip');work=Path(tempfile.mkdtemp(prefix='starlink_real_'));shutil.copytree(ref,work,dirs_exist_ok=True)
     hp=work/'upstream/core/include/dect2/satmisc/satdetect_live.h'

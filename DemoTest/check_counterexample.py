@@ -11,7 +11,10 @@ def check_counterexample():
     assert state['detected'],'known false-positive counterexample must remain visible'
     h=hashlib.sha256()
     with p.open('rb') as f:
-        for chunk in iter(lambda:f.read(1024*1024),b''):h.update(chunk)
+        while True:
+            chunk=f.read(1024*1024)
+            if not chunk:break
+            h.update(chunk)
     result=dict(file=p.name,sha256=h.hexdigest(),sample_rate_hz=6000000,center_frequency_hz=12075117187.5,sample_count=int(x.size),dtype='<c8',iq_order='I0,Q0,I1,Q1,...',feature_db=state['feature_db'],detected=True,true_identity='non-Starlink periodic tone; preserved original fixture',interpretation='known identity false positive; consistency does not remove this algorithmic boundary')
     (d/'counterexample.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))
 

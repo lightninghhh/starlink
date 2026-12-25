@@ -1,13 +1,10 @@
 import pickle
+from resolve_numpy_class import resolve_numpy_class
 import numpy as np
 
 def load_recorded_envelope(path):
     """Read the published object NPY via a restricted NumPy-only unpickler."""
-    allowed={('numpy','ndarray'):np.ndarray,('numpy','dtype'):np.dtype}
-    for prefix in ['numpy.core.multiarray','numpy._core.multiarray']:
-        allowed[(prefix,'_reconstruct')]=np._core.multiarray._reconstruct
-        allowed[(prefix,'scalar')]=np._core.multiarray.scalar
-    restricted=type('RestrictedNumpyUnpickler',(pickle.Unpickler,),{'find_class':lambda self,module,name:allowed[(module,name)]})
+    restricted=type('RestrictedNumpyUnpickler',(pickle.Unpickler,),{'find_class':resolve_numpy_class})
     with open(path,'rb') as f:
         version=np.lib.format.read_magic(f)
         if version==(1,0):shape,order,dtype=np.lib.format.read_array_header_1_0(f)

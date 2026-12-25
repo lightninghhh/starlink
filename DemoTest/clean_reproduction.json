@@ -1,5 +1,5 @@
 {
-  "target": "D:\\实习项目\\starlink-clean-20261225-092033",
+  "target": "D:\\实习项目\\starlink-clean-20261225-095958",
   "copied_from": "D:\\实习项目\\starlink-python-v0.2.0",
   "removed_derived_files": [
     "cpp-reference/starlink_mode_test.exe",
@@ -34,141 +34,201 @@
     {
       "test": "build_cpp",
       "exit_code": 0,
-      "seconds": 16.31974983215332
+      "seconds": 9.9850594997406
     },
     {
       "test": "interface",
       "exit_code": 0,
-      "seconds": 0.8376729488372803
+      "seconds": 0.8332643508911133
     },
     {
       "test": "mode_build",
       "exit_code": 0,
-      "seconds": 11.524659872055054
+      "seconds": 9.455671548843384
     },
     {
       "test": "mode_contract",
       "exit_code": 0,
-      "seconds": 1.7927601337432861
+      "seconds": 2.4619102478027344
     },
     {
       "test": "generator_build",
       "exit_code": 0,
-      "seconds": 19.631269216537476
+      "seconds": 18.519570112228394
     },
     {
       "test": "generator_contract",
       "exit_code": 0,
-      "seconds": 83.53561544418335
+      "seconds": 71.97486352920532
     },
     {
       "test": "generator_gain",
       "exit_code": 0,
-      "seconds": 0.7655255794525146
+      "seconds": 0.6920440196990967
     },
     {
       "test": "standalone_runner",
       "exit_code": 0,
-      "seconds": 15.857757329940796
+      "seconds": 14.516290187835693
     },
     {
       "test": "python_generator",
       "exit_code": 0,
-      "seconds": 51.508363008499146
+      "seconds": 49.96572232246399
     },
     {
       "test": "matlab_generator_reference",
       "exit_code": 0,
-      "seconds": 64.44754147529602
+      "seconds": 59.22238636016846
     },
     {
       "test": "legacy_regression",
       "exit_code": 0,
-      "seconds": 2.2058968544006348
+      "seconds": 2.4562394618988037
     },
     {
       "test": "python_capture",
       "exit_code": 0,
-      "seconds": 1.8068580627441406
+      "seconds": 1.5022914409637451
     },
     {
       "test": "matlab_capture",
       "exit_code": 0,
-      "seconds": 1.0042145252227783
+      "seconds": 0.6528840065002441
     },
     {
       "test": "independent_matlab",
       "exit_code": 0,
-      "seconds": 0.8542144298553467
+      "seconds": 0.6451292037963867
     },
     {
       "test": "input_range",
       "exit_code": 0,
-      "seconds": 35.479130029678345
+      "seconds": 33.784066915512085
     },
     {
       "test": "adversarial",
       "exit_code": 0,
-      "seconds": 4.533604621887207
+      "seconds": 4.4958741664886475
     },
     {
       "test": "statistics",
       "exit_code": 0,
-      "seconds": 10.52774691581726
+      "seconds": 10.113500356674194
     },
     {
       "test": "cpp_trace",
       "exit_code": 0,
-      "seconds": 11.517065525054932
+      "seconds": 12.08569622039795
     },
     {
       "test": "recorded_envelopes",
       "exit_code": 0,
-      "seconds": 7.705300807952881
+      "seconds": 8.23710036277771
     },
     {
       "test": "recorded_iq",
       "exit_code": 0,
-      "seconds": 0.8635969161987305
+      "seconds": 0.8447451591491699
     },
     {
       "test": "counterexample",
       "exit_code": 0,
-      "seconds": 1.0684423446655273
+      "seconds": 1.0142579078674316
     },
     {
       "test": "plots",
       "exit_code": 0,
-      "seconds": 1.3555781841278076
+      "seconds": 1.4025099277496338
     }
   ],
   "source_sha256": {
-    "Source\\starlink_detector\\analyze_envelope.py": "af4c473bd2dcd05b1a9640864b7318b952f4ee5a6a6c846aae8c57dcf385d0af",
-    "Source\\starlink_detector\\clear_results.py": "8f1a82b62e9e79c3cd0443d2ed12863b33e75c2db6c4826fb16e10baa8382a08",
-    "Source\\starlink_detector\\configure_generator.py": "6a5b903cbaf0d3aa94ec0d181b53f4d30607d3e0d317482bbc6d497991d4d1ac",
-    "Source\\starlink_detector\\configure_mode.py": "5ba5559104f804e3d520ec9bc43a4ab2ee726c9c20f477d022341ac6673cbc5c",
-    "Source\\starlink_detector\\create_detector.py": "0229f20a35ceece70da7d17850fd773ebb399a361e5999e7f2830f534c7f415e",
-    "Source\\starlink_detector\\create_generator.py": "c2c326d7f7e118329933cb9e305c3bf6f37d57b4731533aab08385ef84d4ed1e",
-    "Source\\starlink_detector\\create_mode.py": "d055d7675929dbf205e779523284d743673acd261dc32dd1ed5d48b822e5513d",
-    "Source\\starlink_detector\\feed_mode.py": "2ee148e0f1e92431d9fc9f9d7b4749f08cd088964e0aad86cb8a3243e6f65380",
-    "Source\\starlink_detector\\format_summary.py": "dcc3e3693033a6f04d8929da3191711f941cf714ced128827fc190deae4de00e",
-    "Source\\starlink_detector\\generate_samples.py": "a235df24f0f2c9a2119fbfbbff611f2be0389515d9c34e185cfe25f89f2e7825",
-    "Source\\starlink_detector\\generate_symbols.py": "be982205b71ee7152031bb47055c6c4e3c542ae332fa982ed10631e443d1a992",
-    "Source\\starlink_detector\\get_mode_config.py": "871efc3d450f1905f987583b134a83e6bb3fcc412773b1618ba479c58a4d2f4b",
-    "Source\\starlink_detector\\modulate_symbols.py": "1c40a1436acbe0ccbe56e579369f43e579fc1530dad17ec4925d57aeb29fa1ff",
-    "Source\\starlink_detector\\plot_results.py": "1b6feb0b76ec133b7d9ee4f91fdc291969706ea258e019792ceec29bc99471d3",
-    "Source\\starlink_detector\\process_samples.py": "92d875856de3486418133fc1b0d1e6d1af48729fca6b11f64964af9ba363b732",
-    "Source\\starlink_detector\\quantize_samples.py": "2e9b14b3aeee52f2af5358fa799bf8e989256aad8608497ffc5e99d615e9f4df",
-    "Source\\starlink_detector\\query_readiness.py": "beee342fefe8d67e9b4d1dd3a69a800e23b11502a91de5043b38023811fcabd5",
-    "Source\\starlink_detector\\read_iq.py": "06c59b7fb36d71c104380854be485b3f6876cd72fa1d18762a720b6a85d34893",
-    "Source\\starlink_detector\\read_telemetry.py": "4465dc5676b75a016ab6d51e140a8f4b307b5791f98e80efb9d1b96589b75fa0",
-    "Source\\starlink_detector\\reset_receiver.py": "d96409e83e32bc88588067fc310f0f438552b093b4ed57970894600d9d56233b",
-    "Source\\starlink_detector\\run_receiver.py": "008611a1cfe3d95dc54fbc3fe83a5d4375e040218c05dd7c0afb83894a380798",
-    "Source\\starlink_detector\\set_center_frequency.py": "7cf85f6c1f9d4897d0325c9e30c01476a90d61a1acf871c1f6a7fdffe725ae9d",
-    "Source\\starlink_detector\\set_threshold.py": "673a3546fed6b24b11cd733678a56d4cd04016a9f98754f4e8bafd2ae1ea19f1",
-    "Source\\starlink_detector\\validate_iq.py": "bfbf5ef511de869368a661d93d5b67afdbc7df760595f2aeebc37cd01861e98b",
-    "Source\\starlink_detector\\validate_scalar.py": "b0c9cc40338e5ec3c5434761f3f3534ec9675db0449592e97e7c0902c08b51f6"
+    "Source\\starlink_detector\\analyze_envelope.py": "892ffa0063afc036dfd591cc8ed954152aeb2a518c759fbc65b8059b254519e7",
+    "Source\\starlink_detector\\clear_results.py": "aada737b76844c1d0996c714a12afb70d1de7a0d23b22e548eb5337291b2e820",
+    "Source\\starlink_detector\\configure_generator.py": "ca826829c76af4305e2efddbfad957b92f171ce31ac1bfb5f5557f9792d151fe",
+    "Source\\starlink_detector\\configure_mode.py": "2d0985cefa0dc90c3994ee2072a2e7aefc7e6495e7193d4e9093251d94a41da7",
+    "Source\\starlink_detector\\create_detector.py": "5607755fddc68113ba486d10371924e203e33e7fe17798e366f1cddb4efe6e3e",
+    "Source\\starlink_detector\\create_generator.py": "95a9e2ab605621092487a1d14ad9abe542fa882cc70cf8d75296fa46ef7b5892",
+    "Source\\starlink_detector\\create_mode.py": "3f209e82a09d018bd2068495cfcdf89dac9890d3cd0fc66f854449dd9173a020",
+    "Source\\starlink_detector\\feed_mode.py": "fc864836c915490e60da355666c4e5952dcb67a890c9928507b11c7ccc225db7",
+    "Source\\starlink_detector\\format_summary.py": "7cd441a0b1cf810221da1b5dbec482c0f08253af0723a2ab01e5ba6ab3c42c7e",
+    "Source\\starlink_detector\\generate_samples.py": "b840220b684ffad586f31c7b274fbf0abd436fd32f7b4c697e25f2b1e0a100c3",
+    "Source\\starlink_detector\\generate_symbols.py": "6c730903a49d0f9454a2f2d3b5260553deb691f2d8023654da98a35738e933c5",
+    "Source\\starlink_detector\\get_mode_config.py": "5cc79c83a9911bb45519f3705a4aadfc1fae18ce05a1a443b79ecd4492114bc3",
+    "Source\\starlink_detector\\modulate_symbols.py": "3a3f138d6d3f2c2dc6e0fd34518e01c1ee1103c323a498e3df3054ab69d9199d",
+    "Source\\starlink_detector\\plot_results.py": "c3e143dbeead69c23e3f3e8497f49cabefd23dcf6181ceaaf89a8d9c7cb0c644",
+    "Source\\starlink_detector\\process_samples.py": "dd283a05ca758de1cfb8fb07534478b7ca2ec06144d9e8dfbc295b4c7369ec0b",
+    "Source\\starlink_detector\\quantize_samples.py": "f9414e4356a21f499f11bcf8fd68c8097da56344aa36212a26cad4ef53f2cf9d",
+    "Source\\starlink_detector\\query_readiness.py": "d7f7ecc81daac65122ef238505055f1028ba51d1b1f22af40da54619f11b60b7",
+    "Source\\starlink_detector\\read_iq.py": "dbcce5f9f6a415a2ef337ac90117321c58ee82abd7202101070a94e30fb4c150",
+    "Source\\starlink_detector\\read_telemetry.py": "eb025231b9900e21e389442e49b682b719f9d2765c098de66387449877ffa406",
+    "Source\\starlink_detector\\reset_receiver.py": "2b4819cfebc0dc3695c9eb25f40a680aea108bf6c482efd9f6079f73a6c04086",
+    "Source\\starlink_detector\\run_receiver.py": "26e329b2d1068b229709d95e7b7dc0ddb634cd7f949d60e7d50a0487934fbf73",
+    "Source\\starlink_detector\\set_center_frequency.py": "5e92ed16fb97df3b1a096231c8221244fef7cea320c45759b1e8acb877d7ed6a",
+    "Source\\starlink_detector\\set_threshold.py": "80f24b5cfcefc6eb9e7e02dee0d349173222aacc2373d62f526d8cde49e920d7",
+    "Source\\starlink_detector\\validate_iq.py": "9d6a38fd2a435cfc2850fd524e633d677e0024ec1ac9b7197b6e7dae9da58c03",
+    "Source\\starlink_detector\\validate_scalar.py": "7150a082d97c41d7a4ffa5c2f42a90b398e5c2733cce35305abf517813ee8366"
   },
-  "passed": true,
-  "rectification_notes": "Resumed failed checks in the same clean workspace after correcting child-process and trace test imports. All 22 final exits were zero."
+  "source_text_lf_sha256": {
+    "Source\\starlink_detector\\analyze_envelope.py": "892ffa0063afc036dfd591cc8ed954152aeb2a518c759fbc65b8059b254519e7",
+    "Source\\starlink_detector\\clear_results.py": "aada737b76844c1d0996c714a12afb70d1de7a0d23b22e548eb5337291b2e820",
+    "Source\\starlink_detector\\configure_generator.py": "ca826829c76af4305e2efddbfad957b92f171ce31ac1bfb5f5557f9792d151fe",
+    "Source\\starlink_detector\\configure_mode.py": "2d0985cefa0dc90c3994ee2072a2e7aefc7e6495e7193d4e9093251d94a41da7",
+    "Source\\starlink_detector\\create_detector.py": "5607755fddc68113ba486d10371924e203e33e7fe17798e366f1cddb4efe6e3e",
+    "Source\\starlink_detector\\create_generator.py": "95a9e2ab605621092487a1d14ad9abe542fa882cc70cf8d75296fa46ef7b5892",
+    "Source\\starlink_detector\\create_mode.py": "3f209e82a09d018bd2068495cfcdf89dac9890d3cd0fc66f854449dd9173a020",
+    "Source\\starlink_detector\\feed_mode.py": "fc864836c915490e60da355666c4e5952dcb67a890c9928507b11c7ccc225db7",
+    "Source\\starlink_detector\\format_summary.py": "7cd441a0b1cf810221da1b5dbec482c0f08253af0723a2ab01e5ba6ab3c42c7e",
+    "Source\\starlink_detector\\generate_samples.py": "b840220b684ffad586f31c7b274fbf0abd436fd32f7b4c697e25f2b1e0a100c3",
+    "Source\\starlink_detector\\generate_symbols.py": "6c730903a49d0f9454a2f2d3b5260553deb691f2d8023654da98a35738e933c5",
+    "Source\\starlink_detector\\get_mode_config.py": "5cc79c83a9911bb45519f3705a4aadfc1fae18ce05a1a443b79ecd4492114bc3",
+    "Source\\starlink_detector\\modulate_symbols.py": "3a3f138d6d3f2c2dc6e0fd34518e01c1ee1103c323a498e3df3054ab69d9199d",
+    "Source\\starlink_detector\\plot_results.py": "c3e143dbeead69c23e3f3e8497f49cabefd23dcf6181ceaaf89a8d9c7cb0c644",
+    "Source\\starlink_detector\\process_samples.py": "dd283a05ca758de1cfb8fb07534478b7ca2ec06144d9e8dfbc295b4c7369ec0b",
+    "Source\\starlink_detector\\quantize_samples.py": "f9414e4356a21f499f11bcf8fd68c8097da56344aa36212a26cad4ef53f2cf9d",
+    "Source\\starlink_detector\\query_readiness.py": "d7f7ecc81daac65122ef238505055f1028ba51d1b1f22af40da54619f11b60b7",
+    "Source\\starlink_detector\\read_iq.py": "dbcce5f9f6a415a2ef337ac90117321c58ee82abd7202101070a94e30fb4c150",
+    "Source\\starlink_detector\\read_telemetry.py": "eb025231b9900e21e389442e49b682b719f9d2765c098de66387449877ffa406",
+    "Source\\starlink_detector\\reset_receiver.py": "2b4819cfebc0dc3695c9eb25f40a680aea108bf6c482efd9f6079f73a6c04086",
+    "Source\\starlink_detector\\run_receiver.py": "26e329b2d1068b229709d95e7b7dc0ddb634cd7f949d60e7d50a0487934fbf73",
+    "Source\\starlink_detector\\set_center_frequency.py": "5e92ed16fb97df3b1a096231c8221244fef7cea320c45759b1e8acb877d7ed6a",
+    "Source\\starlink_detector\\set_threshold.py": "80f24b5cfcefc6eb9e7e02dee0d349173222aacc2373d62f526d8cde49e920d7",
+    "Source\\starlink_detector\\validate_iq.py": "9d6a38fd2a435cfc2850fd524e633d677e0024ec1ac9b7197b6e7dae9da58c03",
+    "Source\\starlink_detector\\validate_scalar.py": "7150a082d97c41d7a4ffa5c2f42a90b398e5c2733cce35305abf517813ee8366"
+  },
+  "test_sha256": {
+    "DemoTest\\build_generator_reference.py": "4e9cb553f0001e0be3a9eb3cb40f4106eb1c1743a67d20775be22490ccfea8a2",
+    "DemoTest\\build_mode_reference.py": "43bb26f6f81a923003427844349bee25a06d86846d2b045c4766187cea848c85",
+    "DemoTest\\check_admission.py": "d3cd84de730a4f92422a2e6f6443cdc1275a2584d6bdf52bd9af6508303e1ef6",
+    "DemoTest\\check_adversarial.py": "a38a4b9938cfbb5b1e784d36fdb53968afc8c79b73992c616a335d3f3e9ed959",
+    "DemoTest\\check_capture.py": "dc1b1a7f2c3343a4c566fcc686a74ae7eeab99014dfc2e13000a256ca3ce990b",
+    "DemoTest\\check_counterexample.py": "79be1ed39f2e16f15be6165185420f09f6b84f256841f650bc35c01a9766b591",
+    "DemoTest\\check_cpp_trace.py": "3573d585a79c84e842879bc32b871553f5c685824df18d367f1d322dfd17471e",
+    "DemoTest\\check_documentation.py": "5f89eb1056c9ae4abd19712603009add67e45240d7fc607697377b3af6a02096",
+    "DemoTest\\check_generator_contract.py": "749efee0bafcd78d25dfda4836eba0950d7b59135c6afbdeeb4d2d1d8e069663",
+    "DemoTest\\check_generator_gain.py": "d98235aa7bcd270644f93b9cb72d9913305eb0783b47063f347df9eb1155f366",
+    "DemoTest\\check_input_range.py": "27d69a665218ce91fa69aac99a2b4669a92b4346a19755605c756c8a4bfab58f",
+    "DemoTest\\check_interface.py": "8705d55e7defef88998448466e08ac91e340d23c8822b7456b8b03dcff85b7e8",
+    "DemoTest\\check_long_capture.py": "d6f86cfadf16b23fd48655a71570fbd0733ec8a41733ae018c89c62e4a08c02c",
+    "DemoTest\\check_matlab_results.py": "4b7f032cb7eb91ec09574a3b725cff954240f56f1289f97d4c7f2df2f3375a5c",
+    "DemoTest\\check_mode_contract.py": "5bb7f5adfa51fb0844af17d84b7b17233006eb60fb4b93836ac0dd34bd1185f7",
+    "DemoTest\\check_recorded_envelopes.py": "560961cf9e5cd7cb998114fcbe600fbf2a44080c99904caa32a60fea63419a26",
+    "DemoTest\\check_recorded_iq.py": "07104f9578e8f6e92b854734ace14472c6d7a172e41b3abc0389d735cea4f325",
+    "DemoTest\\check_recording.py": "915db4da2236ea40dcfe3b91ece59bda4d656335bb65001260064ab209634c3f",
+    "DemoTest\\check_runner.py": "47160e04b2245190e59156d880d1febbbcf24ed56bfdec9764af18e5068e9c95",
+    "DemoTest\\check_statistics.py": "7915d32a12440274e0cfa224a7e8cd175cd7a373207fd549510fae493d1b7816",
+    "DemoTest\\generate_capture.py": "c4294ac780efaf6a9c42c1f55aa9176f444aa2132ef01d961da88e200346c09d",
+    "DemoTest\\generate_frame.py": "ceb31e35a3a52acd3a4eb86e0cc3a853fff2ba64748d56061f3fe15ace2dfc37",
+    "DemoTest\\generate_noise.py": "85ac6051f1df4ef96b74bc306ad87f67ce2f9d0dd465260bbb1fd6069330d20f",
+    "DemoTest\\load_recorded_envelope.py": "7905f9052781e5fa6f904db9619109d53b3f55f714129acfc070ccc49c41b0a0",
+    "DemoTest\\plot_capture.py": "d6b3027256cf8c508332f728ed07a2781be517d01b05bab34579aed40c53cadb",
+    "DemoTest\\plot_processing.py": "f279009c4c69fefb6c4a0381e4a802fb1b5da776bf9a6599a6d44469c4cf0baf",
+    "DemoTest\\plot_recorded_results.py": "a8e91417cc7502b5edfce52cd95ff3e125d3eb5dc6cf3185de911c2d2c4d2136",
+    "DemoTest\\prepare_reference.py": "7330cf5fa0a20ec4aab018f3f935c395e55e36aacc16001728ccb086ffb46fd0",
+    "DemoTest\\resolve_numpy_class.py": "a3a28b0227dc4a6c51d37321d5719df915ecd2db31667974dce8f54102c6bccc",
+    "DemoTest\\run_comparison.py": "87567947898f652f0f590d864c14b57b682bb2d295230075b3c65092205e8a83",
+    "DemoTest\\run_reproduction.py": "3da05d4a296b4f4e8feee7117fdd64baae15863ddf8b53f9f935a86d5364dbe5"
+  },
+  "hash_policy": "raw bytes authoritative; separate UTF-8 text LF normalization hash for diagnosis only",
+  "passed": true
 }

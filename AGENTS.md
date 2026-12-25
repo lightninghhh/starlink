@@ -6,7 +6,35 @@
 https://github.com/lightninghhh/starlink.git
 
 ## 存储目录结构
-Source 保存可安装的 Python 功能源码。Doc 保存设计、操作说明、教案、测试报告和授权材料。DemoTest 保存验收脚本、输入及结果。根目录包含工程约定与构建配置。
+
+根目录保存工程约定与构建配置。下表覆盖正式交付的每个目录；本地运行生成的缓存、构建和安装元数据不属于交付。
+
+|目录|内容|
+|---|---|
+|Source|功能源码|
+|Source/starlink_detector|可安装命名空间包|
+|Doc|规范与学习文档|
+|Doc/参考文献|固定参考源码、论文及溯源材料|
+|Doc/参考文献/公开实采来源|公开实采项目原始说明与代码快照|
+|Doc/演示截图|软件观察截图|
+|DemoTest|验收入口及结果|
+|DemoTest/Data|回归信号、噪声与周期反例|
+|DemoTest/RealData|公开实采描述、包络及对照结果|
+|DemoTest/cpp-reference|C++参考构建入口与驱动|
+|DemoTest/干净目录复现日志|干净副本运行日志归档|
+|DemoTest/扩展验证|扩展边界用例输出|
+|DemoTest/扩展验证/code_trace|C++中间量导出|
+|DemoTest/模式级验证|模式控制契约输出|
+|DemoTest/内置源验证|生成器结构统计输出|
+|DemoTest/内置源增益验证|增益量化对照输出|
+|DemoTest/LongSimulation|长仿真结果|
+|DemoTest/LongSimulation/noise|长噪声结果|
+|DemoTest/LongSimulation/signal|长信号结果|
+|DemoTest/LongSimulation/noise/standalone|长噪声独立宿主输出|
+|DemoTest/LongSimulation/signal/standalone|长信号独立宿主输出|
+|DemoTest/standalone_file_20261224|文件输入宿主输出|
+|DemoTest/standalone_noise_20261224|噪声输入宿主输出|
+|DemoTest/standalone_signal_20261224|合成信号宿主输出|
 
 ## 标识约定
 分发名 starlink-periodic-detector，导入命名空间 starlink_detector，命令 starlink-detector。运行标签 Starlink detector 沿用上游。源文件一文件一函数，命名空间无需初始化文件。

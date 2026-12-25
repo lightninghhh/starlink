@@ -21,7 +21,7 @@
     "complex_noise_variance": 0.0002
   },
   "model_snr_db": 20.23567836542217,
-  "wall_seconds": 58.86306220000006,
+  "wall_seconds": 49.237222499999916,
   "caveats": [
     "not calibrated to a particular real capture",
     "no Doppler time-scaling",
