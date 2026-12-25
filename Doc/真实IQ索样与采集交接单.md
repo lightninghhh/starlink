@@ -4,7 +4,7 @@
 
 ## 发给老师/数据持有人的索样文字（仅草稿，未发送）
 
-您好，我们已完成Starlink周期检测模块从C++到Python的独立迁移及同输入验证，现在需要补充真实环境测试。请问能否提供一段连续的Starlink Ku下行原始IQ（优先30秒以上）及Fs、RF中心、LNB LO/IF关系、I/Q排列、位宽和字节序说明？如果是16位整型或其他原始格式，我们可以按已确认参数转换为complex64并保留转换记录。也请提供大致采集时间、设备、增益、连续性/丢样情况、已知目标出现证据，以及允许本地测试和是否允许再分发的范围。我们只分析功率周期结构，不解密业务数据，最终会保留未检出及误检结果。
+您好，我们已完成星链周期特征检测模块从C++到Python的独立迁移及同输入验证，现在需要补充真实环境测试。请问能否提供一段连续的Starlink Ku下行原始IQ（优先30秒以上）及Fs、RF中心、LNB LO/IF关系、I/Q排列、位宽和字节序说明？如果是16位整型或其他原始格式，我们可以按已确认参数转换为complex64并保留转换记录。也请提供大致采集时间、设备、增益、连续性/丢样情况、已知目标出现证据，以及允许本地测试和是否允许再分发的范围。我们只分析功率周期结构，不解密业务数据，最终会保留未检出及误检结果。
 
 English draft: We are validating a standalone Python migration of a Starlink Ku-band periodic-feature detector against the original C++ implementation. Could you share a continuous raw complex-IQ excerpt, preferably at least 30 seconds, with sample rate, RF/IF center frequencies and LNB LO mapping, sample datatype, IQ ordering, endianness, and recording continuity/drop information? Please include available recording provenance and permissions for local analysis and redistribution separately. Processed envelopes, spectra and repeated short snippets cannot replace continuous raw IQ in this validation. We do not request decryption or user payload contents.
 
