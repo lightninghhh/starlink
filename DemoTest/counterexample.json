@@ -1,12 +1,12 @@
 {
   "file": "nonstarlink_periodic_tone.cf32",
-  "sha256": "a0e81394e10ed49c1f8f60958401468386087241dcc501883f6b697c3c374a2e",
+  "sha256": "2d267d4b24122f92da9d653ffce9957627d0f5cc0637993f83c9349b99a5f58d",
   "sample_rate_hz": 6000000,
   "center_frequency_hz": 12075117187.5,
   "sample_count": 30000000,
   "dtype": "<c8",
   "iq_order": "I0,Q0,I1,Q1,...",
-  "feature_db": 95.78787994384766,
+  "feature_db": 95.37467956542969,
   "detected": true,
   "true_identity": "non-Starlink periodic tone; preserved original fixture",
   "interpretation": "known identity false positive; consistency does not remove this algorithmic boundary"
