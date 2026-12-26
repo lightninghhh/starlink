@@ -15,7 +15,7 @@ def run_reproduction():
         assert p.resolve().is_relative_to(target.resolve())
         if p.exists():p.unlink();removed.append(name)
     commands=[
-      ('build_cpp',['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(d/'cpp-reference/build.ps1')]),
+      ('build_cpp',['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(d/'cpp-reference/build_reference.ps1')]),
       ('interface',[sys.executable,str(d/'check_interface.py')]),
       ('mode_build',[sys.executable,str(d/'build_mode_reference.py')]),
       ('mode_contract',[sys.executable,str(d/'check_mode_contract.py')]),
@@ -23,6 +23,8 @@ def run_reproduction():
       ('generator_contract',[sys.executable,str(d/'check_generator_contract.py')]),
       ('generator_gain',[sys.executable,str(d/'check_generator_gain.py')]),
       ('standalone_runner',[sys.executable,str(d/'check_runner.py')]),
+      ('plot_mapping',[sys.executable,str(d/'check_plot_mapping.py')]),
+      ('reference_cache',[sys.executable,str(d/'check_reference_cache.py')]),
       ('python_generator',[sys.executable,str(d/'generate_capture.py')]),
       ('matlab_generator_reference',[r'D:\matlab\bin\matlab.exe','-batch',"addpath('DemoTest');run_ut_frame;generate_ut_stream;verify_reference('ut_matlab_stream');"]),
       ('legacy_regression',[sys.executable,str(d/'run_comparison.py')]),
@@ -43,12 +45,12 @@ def run_reproduction():
         with (d/('clean_'+label+'.log')).open('wb') as log:
             proc=subprocess.run(cmd,cwd=target,stdout=log,stderr=subprocess.STDOUT,timeout=600)
         records.append({'test':label,'exit_code':proc.returncode,'seconds':time.time()-start})
-        (d/'clean_reproduction.json').write_text(json.dumps(dict(target=str(target),copied_from=str(source),removed_derived_files=removed,tests=records,source_sha256={str(p.relative_to(target)):hashlib.sha256(p.read_bytes()).hexdigest() for p in (target/'Source').rglob('*.py')},source_text_lf_sha256={str(p.relative_to(target)):hashlib.sha256(p.read_bytes().replace(b'\r\n',b'\n')).hexdigest() for p in (target/'Source').rglob('*.py')},test_sha256={str(p.relative_to(target)):hashlib.sha256(p.read_bytes()).hexdigest() for p in (target/'DemoTest').rglob('*.py')},hash_policy='raw bytes authoritative; separate UTF-8 text LF normalization hash for diagnosis only',passed=len(records)==22 and all(v['exit_code']==0 for v in records)),ensure_ascii=False,indent=2),encoding='utf-8')
+        (d/'clean_reproduction.json').write_text(json.dumps(dict(target=str(target),copied_from=str(source),removed_derived_files=removed,tests=records,source_sha256={p.relative_to(target).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (target/'Source').rglob('*.py')},source_text_lf_sha256={p.relative_to(target).as_posix():hashlib.sha256(p.read_bytes().replace(b'\r\n',b'\n')).hexdigest() for p in (target/'Source').rglob('*.py')},test_sha256={p.relative_to(target).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (target/'DemoTest').rglob('*.py')},hash_policy='raw bytes authoritative; separate UTF-8 text LF normalization hash for diagnosis only',passed=len(records)==24 and all(v['exit_code']==0 for v in records)),ensure_ascii=False,indent=2),encoding='utf-8')
         print('DONE',label,proc.returncode,round(time.time()-start,2),flush=True)
         if proc.returncode:print((d/('clean_'+label+'.log')).read_text(errors='replace')[-2500:],flush=True);raise SystemExit(proc.returncode)
     print('CLEAN_REPRODUCTION_OK',target,'seconds',round(time.time()-t0,2),flush=True)
     shutil.copy2(d/'clean_reproduction.json',source/'DemoTest/clean_reproduction.json')
-    for name in ['mode_contract.json','mode_reference_build.json','generator_reference_build.json','generator_contract.json','generator_gain.json','runner_contract.json','input_range.json','adversarial.json','statistics.json','cpp_trace.json','recorded_envelopes.json','recorded_iq.json','counterexample.json']:
+    for name in ['mode_contract.json','mode_reference_build.json','generator_reference_build.json','generator_contract.json','generator_gain.json','runner_contract.json','plot_mapping.json','reference_cache.json','comparison.json','ut_structural_channel_comparison.json','ut_matlab_stream_comparison.json','ut_matlab_stream_matlab_comparison.json','input_range.json','adversarial.json','statistics.json','cpp_trace.json','recorded_envelopes.json','recorded_iq.json','counterexample.json']:
         shutil.copy2(d/name,source/'DemoTest'/name)
     (source.parent/'latest-clean-reproduction.txt').write_text(str(target),encoding='utf-8')
 

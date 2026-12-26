@@ -116,7 +116,7 @@
   "extreme_rate_checks_passed": true,
   "long_window_count": 1000,
   "equivalent_envelope_seconds": 327.68,
-  "long_test_wall_seconds": 3.867115300000478,
+  "long_test_wall_seconds": 4.419835499999863,
   "forced_overflow_scale": 2.0,
   "scope": "finite adversarial suite; long accumulation tested directly, not infinite-time proof"
 }

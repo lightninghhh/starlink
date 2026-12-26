@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "frequency_curve_exact": true,
+  "mesh_coordinates_and_power_exact": true,
+  "surface_coordinates_and_height_exact": true,
+  "axis_labels_checked": true,
+  "scope": "plotting API mapping; no pixel-level rendering claim"
+}

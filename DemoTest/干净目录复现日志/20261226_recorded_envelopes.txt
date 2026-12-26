@@ -1,0 +1,78 @@
+{
+  "records": [
+    {
+      "file": "env_z3.3_2026-03-13T16-35-59-567315.npy",
+      "sha256": "fc2bdd972eec01e1250b07c29ac757df6e2e53368db751f81f8eefc2010c616c",
+      "envelope_sample_rate_hz": 10000,
+      "sample_count": 300000,
+      "duration_seconds": 30.0,
+      "full_windows": 4,
+      "tail_samples": 37856,
+      "final_feature_db": 1.9539783000946045,
+      "detected": false,
+      "source_z_score": 3.2859224167220393,
+      "source_peak_hz": 758.0,
+      "cpp_python_max_error_db": 9.53677446347001e-07
+    },
+    {
+      "file": "env_z3.4_2026-03-13T18-49-10-348202.npy",
+      "sha256": "8c386bccd0fc990d652135f23f34d409f7ce76ff86b3fce66c31d0bbd0ea30e1",
+      "envelope_sample_rate_hz": 10000,
+      "sample_count": 300000,
+      "duration_seconds": 30.0,
+      "full_windows": 4,
+      "tail_samples": 37856,
+      "final_feature_db": 1.918502688407898,
+      "detected": false,
+      "source_z_score": 3.412055222211164,
+      "source_peak_hz": 706.0,
+      "cpp_python_max_error_db": 9.536778979857274e-07
+    },
+    {
+      "file": "env_z3.5_2026-03-13T17-45-22-803885.npy",
+      "sha256": "c77dd0fc5cdf203ec444443897634a18c9d427bea4feb7f9ec720f32474bf075",
+      "envelope_sample_rate_hz": 10000,
+      "sample_count": 300000,
+      "duration_seconds": 30.0,
+      "full_windows": 4,
+      "tail_samples": 37856,
+      "final_feature_db": 1.3480839729309082,
+      "detected": false,
+      "source_z_score": 3.4675461068385465,
+      "source_peak_hz": 738.0,
+      "cpp_python_max_error_db": 9.536764062900716e-07
+    },
+    {
+      "file": "env_z4.3_2026-03-13T17-26-27-068591.npy",
+      "sha256": "275ca240a8a719cf95989a94a99845548fbf5286a9a280ad169d0d11a7a149b0",
+      "envelope_sample_rate_hz": 10000,
+      "sample_count": 300000,
+      "duration_seconds": 30.0,
+      "full_windows": 4,
+      "tail_samples": 37856,
+      "final_feature_db": 1.906408429145813,
+      "detected": false,
+      "source_z_score": 4.2673499446194745,
+      "source_peak_hz": 774.0,
+      "cpp_python_max_error_db": 9.536758178718685e-07
+    },
+    {
+      "file": "env_z4.4_2026-02-28T11-02-39-737567.npy",
+      "sha256": "013b3638d87f01238036ca2e34a764e6f5dfdec227d7ab17d5fbba667f9e7d63",
+      "envelope_sample_rate_hz": 10000,
+      "sample_count": 300000,
+      "duration_seconds": 30.0,
+      "full_windows": 4,
+      "tail_samples": 37856,
+      "final_feature_db": 1.5537227392196655,
+      "detected": false,
+      "source_z_score": 4.44805105041083,
+      "source_peak_hz": 760.0,
+      "cpp_python_max_error_db": 9.536725489311948e-07
+    }
+  ],
+  "total_seconds": 150.0,
+  "scope": "public author-labeled selected real envelopes; envelope stage only; not raw IQ, not independent ground truth, no real accuracy estimate",
+  "source": "https://github.com/ece257b/starlink-passive-detection",
+  "passed": true
+}

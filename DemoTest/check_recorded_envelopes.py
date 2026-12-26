@@ -15,7 +15,7 @@ def check_recorded_envelopes():
     except ValueError:pass
     else:raise AssertionError('unsafe pickle global accepted')
     root=Path(__file__).resolve().parents[1];d=root/'DemoTest';out=d/'RealData';records=[]
-    ref=prepare_reference(root/'Doc/参考文献/C++基准参考源码.zip');work=Path(tempfile.mkdtemp(prefix='starlink_real_'));shutil.copytree(ref,work,dirs_exist_ok=True)
+    ref=prepare_reference('C++基准参考源码.zip');work=Path(tempfile.mkdtemp(prefix='starlink_real_'));shutil.copytree(ref,work,dirs_exist_ok=True)
     hp=work/'upstream/core/include/dect2/satmisc/satdetect_live.h'
     text=hp.read_text();assert 'private:' in text;hp.write_text(text.replace('private:','public:'))
     # Expose only the envelope stage in a temporary reference copy. No synthetic IQ reconstruction.
@@ -31,7 +31,13 @@ int main(int argc,char**argv){dect2::SatDetectReceiver rx;for(auto &s:dect2::sat
     cmd=['C:/msys64/ucrt64/bin/g++.exe','-std=c++17','-O2','-flto','-D_USE_MATH_DEFINES','-DDECT2_PORTABLE','-I'+str(work/'upstream/core/include'),str(work/'real.cpp')]+[str(work/'upstream/core/src'/v) for v in units]+['-o',str(work/'real.exe')]
     compiled=subprocess.run(cmd,cwd=work,env=env,capture_output=True,text=True)
     if compiled.returncode:raise RuntimeError(compiled.stderr[-6000:])
-    for i,path in enumerate(sorted(out.glob('*.npy'))):
+    expected=json.loads((out/'sources.json').read_text(encoding='utf-8'))
+    assert len(expected)==5,'expected five explicit real envelope fixtures'
+    paths=[out/item['name'] for item in expected]
+    for path,item in zip(paths,expected):
+        assert path.is_file() and path.stat().st_size==item['bytes'],('missing real envelope',path)
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==item['sha256'],('real envelope hash mismatch',path)
+    for i,path in enumerate(paths):
         data=load_recorded_envelope(path);v=np.asarray(data['envelope'],dtype=np.float32);v.tofile(work/'input.f32')
         proc=subprocess.run([str(work/'real.exe'),'input.f32'],cwd=work,env=env,capture_output=True,text=True,check=True)
         (out/(path.stem+'_cpp.csv')).write_text(proc.stdout)

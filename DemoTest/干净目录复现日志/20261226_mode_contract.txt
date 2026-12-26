@@ -1,0 +1,18 @@
+{
+  "upstream_commit": "d411bcfdc2e2cef0ca376d21c677d8a267a1b671",
+  "commands": 66,
+  "input_samples": 3183029,
+  "profile_fields": 29,
+  "discrete_field_comparisons": 308,
+  "max_feature_error_db": 3.814697265625e-06,
+  "max_time_error_seconds": 0.0,
+  "invalid_parameter_rejections": 28,
+  "reset_clear_short_circuit_matched": true,
+  "sequence_survives_reset": true,
+  "detection_event_counter_matched": true,
+  "copied_telemetry_isolated": true,
+  "numerical_failure_recovery_passed": true,
+  "scope": "stage 2 receiver contracts; synthetic periodic control probe, not real identity validation",
+  "wall_seconds": 1.50625859999991,
+  "passed": true
+}

@@ -5,7 +5,7 @@ if nargin<2,output_directory=fullfile(fileparts(mfilename('fullpath')),['ut_long
 assert(isscalar(seconds)&&isfinite(seconds)&&seconds>=2&&abs(seconds*750-round(seconds*750))<1e-9,'Use >=2 seconds and a whole number of frames.');
 assert(~isfolder(output_directory)&&~isfile(output_directory),'Output must not exist.');
 d=fileparts(mfilename('fullpath'));root=fileparts(d);
-archive=fullfile(root,'Doc','参考文献','UT生成器参考源码.zip');
+archive='UT生成器参考源码.zip';
 ref=prepare_reference(archive);addpath(fullfile(ref,'utils'));rng(20261225);
 fs=240e6;outfs=6e6;fc=12075117187.5;frames=round(seconds*750);
 b=fir1(800,1/40,kaiser(801,5));dec=dsp.FIRDecimator(40,b);

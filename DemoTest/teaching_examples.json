@@ -1,8 +1,7 @@
 {
   "document": "Doc/星链周期特征检测模块_教案.md",
-  "document_sha256": "a1a3d943d9eb175243a668c34d30c7c27cb53367acf638f55ee6aa40333c66bb",
+  "document_sha256": "75a20b77c56ae5a4a4805cb8223774d0437f764390fd8d4d2e5a0a35721e98f6",
   "python_version": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
-  "execution_method": "Current Source import path; Python blocks extracted from this document; dependencies already installed",
   "exercises": [
     {
       "exercise": 1,
@@ -24,66 +23,158 @@
       "stdout": "lesson C passed\n",
       "stderr": "",
       "code_sha256": "4d5c5563f07010732ac1bd3c58e585a3aff9028e96cea7ee220f756f17dbbee6"
-    }
-  ],
-  "cli_cases": [
+    },
     {
       "source": "signal",
       "exit_code": 0,
-      "processed_samples": 12000037,
-      "complete_windows": 6,
-      "pending_power_samples": 7,
-      "pending_envelope_samples": 6785,
-      "eof": true,
-      "padded_samples": 0,
-      "final_detector": {
-        "detected": true,
-        "feature_db": 14.496238708496094,
-        "measured_hz": 749.955
-      },
-      "plots": {
-        "plotted": true,
-        "preview_samples": 65536,
-        "stft_shape": [
-          1024,
-          127
-        ],
-        "frequency_reference": "baseband; RF coordinate = frequency_hz + center_frequency_hz",
-        "power_units": "relative STFT power, not calibrated dBm/Hz",
-        "output_spectrum": "accumulated envelope periodicity power, scaled",
-        "spectrum_scale": 1.0
+      "result": {
+        "status": "completed",
+        "requested_samples": 12000037,
+        "processed_samples": 12000037,
+        "processed_seconds": 2.0000061666666666,
+        "eof": true,
+        "padded_samples": 0,
+        "complete_windows": 6,
+        "pending_power_samples": 7,
+        "pending_envelope_samples": 6785,
+        "final_detector": {
+          "detected": true,
+          "feature_db": 14.496238708496094,
+          "measured_hz": 749.955
+        },
+        "last_published": {
+          "seq": 8,
+          "state": 2,
+          "cfoHz": 0.0,
+          "snrDb": 14.56736946105957,
+          "levelDb": -200.0,
+          "dataValid": true,
+          "blocksOk": 1,
+          "blocksBad": 0,
+          "standard": 555,
+          "timeSec": 1.769472,
+          "inputRate": 6000000.0,
+          "binHz": 0.0,
+          "centreHz": 11325000000.0,
+          "catalog": 0,
+          "lines": [],
+          "channels": [],
+          "frames": [
+            {
+              "rateHz": 750.0,
+              "measuredHz": 749.955,
+              "levelDb": 14.56736946105957,
+              "detected": true,
+              "name": "Starlink Periodic Feature Detector"
+            }
+          ],
+          "spectrum": []
+        },
+        "summary": "Starlink Periodic Feature Detector detected: 14.6 dB",
+        "plots": {
+          "plotted": true,
+          "preview_samples": 65536,
+          "stft_shape": [
+            1024,
+            127
+          ],
+          "frequency_reference": "baseband; RF coordinate = frequency_hz + center_frequency_hz",
+          "power_units": "relative STFT power, not calibrated dBm/Hz",
+          "output_spectrum": "accumulated envelope periodicity power, scaled",
+          "spectrum_scale": 1.0
+        },
+        "identity_confirmed": false
       }
     },
     {
       "source": "noise",
       "exit_code": 0,
-      "processed_samples": 12000037,
-      "complete_windows": 6,
-      "pending_power_samples": 7,
-      "pending_envelope_samples": 6785,
-      "eof": true,
-      "padded_samples": 0,
-      "final_detector": {
-        "detected": false,
-        "feature_db": 1.4095758199691772,
-        "measured_hz": 749.9699999999999
-      },
-      "plots": {
-        "plotted": true,
-        "preview_samples": 65536,
-        "stft_shape": [
-          1024,
-          127
-        ],
-        "frequency_reference": "baseband; RF coordinate = frequency_hz + center_frequency_hz",
-        "power_units": "relative STFT power, not calibrated dBm/Hz",
-        "output_spectrum": "accumulated envelope periodicity power, scaled",
-        "spectrum_scale": 1.0
+      "result": {
+        "status": "completed",
+        "requested_samples": 12000037,
+        "processed_samples": 12000037,
+        "processed_seconds": 2.0000061666666666,
+        "eof": true,
+        "padded_samples": 0,
+        "complete_windows": 6,
+        "pending_power_samples": 7,
+        "pending_envelope_samples": 6785,
+        "final_detector": {
+          "detected": false,
+          "feature_db": 1.4095758199691772,
+          "measured_hz": 749.9699999999999
+        },
+        "last_published": {
+          "seq": 8,
+          "state": 1,
+          "cfoHz": 0.0,
+          "snrDb": 1.7792716026306152,
+          "levelDb": -200.0,
+          "dataValid": false,
+          "blocksOk": 0,
+          "blocksBad": 0,
+          "standard": 555,
+          "timeSec": 1.769472,
+          "inputRate": 6000000.0,
+          "binHz": 0.0,
+          "centreHz": 11325000000.0,
+          "catalog": 0,
+          "lines": [],
+          "channels": [],
+          "frames": [
+            {
+              "rateHz": 750.0,
+              "measuredHz": 749.9699999999999,
+              "levelDb": 1.7792716026306152,
+              "detected": false,
+              "name": "Starlink Periodic Feature Detector"
+            }
+          ],
+          "spectrum": []
+        },
+        "summary": "no signature yet (2 s)",
+        "plots": {
+          "plotted": true,
+          "preview_samples": 65536,
+          "stft_shape": [
+            1024,
+            127
+          ],
+          "frequency_reference": "baseband; RF coordinate = frequency_hz + center_frequency_hz",
+          "power_units": "relative STFT power, not calibrated dBm/Hz",
+          "output_spectrum": "accumulated envelope periodicity power, scaled",
+          "spectrum_scale": 1.0
+        },
+        "identity_confirmed": false
       }
     }
   ],
-  "all_examples_passed": true,
-  "full_22_test_suite_rerun": false,
-  "file_input_lesson_rerun": false,
-  "scope": "Teaching examples and built-in signal/noise commands; not a real-world identification accuracy claim"
+  "source_sha256": {
+    "Source/starlink_detector/analyze_envelope.py": "892ffa0063afc036dfd591cc8ed954152aeb2a518c759fbc65b8059b254519e7",
+    "Source/starlink_detector/clear_results.py": "aada737b76844c1d0996c714a12afb70d1de7a0d23b22e548eb5337291b2e820",
+    "Source/starlink_detector/configure_generator.py": "ca826829c76af4305e2efddbfad957b92f171ce31ac1bfb5f5557f9792d151fe",
+    "Source/starlink_detector/configure_mode.py": "2d0985cefa0dc90c3994ee2072a2e7aefc7e6495e7193d4e9093251d94a41da7",
+    "Source/starlink_detector/create_detector.py": "5607755fddc68113ba486d10371924e203e33e7fe17798e366f1cddb4efe6e3e",
+    "Source/starlink_detector/create_generator.py": "95a9e2ab605621092487a1d14ad9abe542fa882cc70cf8d75296fa46ef7b5892",
+    "Source/starlink_detector/create_mode.py": "3f209e82a09d018bd2068495cfcdf89dac9890d3cd0fc66f854449dd9173a020",
+    "Source/starlink_detector/feed_mode.py": "fc864836c915490e60da355666c4e5952dcb67a890c9928507b11c7ccc225db7",
+    "Source/starlink_detector/format_summary.py": "7cd441a0b1cf810221da1b5dbec482c0f08253af0723a2ab01e5ba6ab3c42c7e",
+    "Source/starlink_detector/generate_samples.py": "b840220b684ffad586f31c7b274fbf0abd436fd32f7b4c697e25f2b1e0a100c3",
+    "Source/starlink_detector/generate_symbols.py": "6c730903a49d0f9454a2f2d3b5260553deb691f2d8023654da98a35738e933c5",
+    "Source/starlink_detector/get_mode_config.py": "8fc8e9058be0c85816da095f80bb0e96216fea98f303f39855fa56c8770892b7",
+    "Source/starlink_detector/modulate_symbols.py": "3a3f138d6d3f2c2dc6e0fd34518e01c1ee1103c323a498e3df3054ab69d9199d",
+    "Source/starlink_detector/plot_results.py": "c3e143dbeead69c23e3f3e8497f49cabefd23dcf6181ceaaf89a8d9c7cb0c644",
+    "Source/starlink_detector/process_samples.py": "dd283a05ca758de1cfb8fb07534478b7ca2ec06144d9e8dfbc295b4c7369ec0b",
+    "Source/starlink_detector/quantize_samples.py": "f9414e4356a21f499f11bcf8fd68c8097da56344aa36212a26cad4ef53f2cf9d",
+    "Source/starlink_detector/query_readiness.py": "d7f7ecc81daac65122ef238505055f1028ba51d1b1f22af40da54619f11b60b7",
+    "Source/starlink_detector/read_iq.py": "dbcce5f9f6a415a2ef337ac90117321c58ee82abd7202101070a94e30fb4c150",
+    "Source/starlink_detector/read_telemetry.py": "eb025231b9900e21e389442e49b682b719f9d2765c098de66387449877ffa406",
+    "Source/starlink_detector/reset_receiver.py": "2b4819cfebc0dc3695c9eb25f40a680aea108bf6c482efd9f6079f73a6c04086",
+    "Source/starlink_detector/run_receiver.py": "26e329b2d1068b229709d95e7b7dc0ddb634cd7f949d60e7d50a0487934fbf73",
+    "Source/starlink_detector/set_center_frequency.py": "5e92ed16fb97df3b1a096231c8221244fef7cea320c45759b1e8acb877d7ed6a",
+    "Source/starlink_detector/set_threshold.py": "80f24b5cfcefc6eb9e7e02dee0d349173222aacc2373d62f526d8cde49e920d7",
+    "Source/starlink_detector/validate_iq.py": "9d6a38fd2a435cfc2850fd524e633d677e0024ec1ac9b7197b6e7dae9da58c03",
+    "Source/starlink_detector/validate_scalar.py": "7150a082d97c41d7a4ffa5c2f42a90b398e5c2733cce35305abf517813ee8366"
+  },
+  "editorial_update": "Only directory wording changed after execution; all extracted Python example code hashes are unchanged"
 }

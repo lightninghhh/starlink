@@ -1,0 +1,26 @@
+{
+  "info": {
+    "sample_count": 12000000,
+    "sample_rate_hz": 6000000,
+    "center_frequency_hz": 12075117187.5,
+    "shape": [
+      12000000
+    ],
+    "dtype": "<c8",
+    "iq_order": "I0,Q0,I1,Q1,...",
+    "byte_order": "little"
+  },
+  "max_feature_error_db": 1.9073919936829498e-06,
+  "last_snapshot": {
+    "sample_count": 10616832,
+    "sample_rate_hz": 6000000.0,
+    "center_frequency_hz": 12075117187.5,
+    "signal_seconds": 1.769472,
+    "window_count": 5,
+    "detected": true,
+    "feature_db": 21.312179565429688,
+    "measured_hz": 749.955
+  },
+  "total_samples": 12000000,
+  "window_count": 6
+}

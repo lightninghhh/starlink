@@ -1,9 +1,10 @@
 import hashlib,tempfile,zipfile
 from pathlib import Path
+from resolve_reference import resolve_reference
 
 def prepare_reference(archive_path):
     """Extract an immutable reference archive outside the delivered project."""
-    archive=Path(archive_path)
+    archive=resolve_reference(Path(archive_path).name)
     key=hashlib.sha256(archive.read_bytes()).hexdigest()
     target=Path(tempfile.gettempdir())/'starlink_reference_cache'/key
     if not (target/'.complete').exists():

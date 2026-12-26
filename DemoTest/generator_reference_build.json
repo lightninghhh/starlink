@@ -8,7 +8,7 @@
   "original_source_sha256": "92519e9b956cbd663ee0c0e72a8ee4e00021ab369ec9e008580cabfa37241824",
   "trace_source_sha256": "288173e0b7db6a6f8fed2d30d2a464bc4f1c0e447076a5b6d764537afdd4d44f",
   "executables": {
-    "starlink_generator_test.exe": "fb34ee0fdeb5cc7ce8878a261df33b3310897f574e3ae9f16aa74531205a88de",
-    "starlink_generator_trace.exe": "99dc4bb3aced2920d2aac03378c869fcf442a14029aa86fb8eb3245beb255fb5"
+    "starlink_generator_test.exe": "24003c8277e43817fae4d43e9b2bc279629c53f40914353b3761d2e6c0480e64",
+    "starlink_generator_trace.exe": "88e1e31cec2f92e3fc061b810f404b11973854abbf277abe6d40934bd9a8bfce"
   }
 }

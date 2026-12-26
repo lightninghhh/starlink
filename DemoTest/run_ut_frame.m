@@ -1,5 +1,5 @@
 function run_ut_frame()
-d=fileparts(mfilename('fullpath'));ref=prepare_reference(fullfile(fileparts(d),'Doc','参考文献','UT生成器参考源码.zip'));addpath(fullfile(ref,'utils'));
+d=fileparts(mfilename('fullpath'));ref=prepare_reference('UT生成器参考源码.zip');addpath(fullfile(ref,'utils'));
 rng(20261224);
 s=struct('SNRdB',NaN,'Fsr',240e6,'Fcr',12075117187.5,'beta',0);
 x=genStrlkFrame(s);

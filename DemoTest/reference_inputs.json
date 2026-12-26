@@ -1,0 +1,26 @@
+{
+  "revision": "4fc5ad88d2583e44d1f4b5f349669ae528660605",
+  "upstream_mode_name": "Starlink detector",
+  "archives": {
+    "C++基准参考源码.zip": {
+      "git_path": "Doc/参考文献/C++基准参考源码.zip",
+      "sha256": "2e69f5843697821919851bbdb53d410993a4995d3d26abdcbdd97cf180adc84b"
+    },
+    "Starlink整模式源码基线.zip": {
+      "git_path": "Doc/参考文献/Starlink整模式源码基线.zip",
+      "sha256": "e4a2ec4304ca47e5cef0819136732ef0c420c0ec8ce6ab2b2be2a23a8b23e641"
+    },
+    "UT生成器参考源码.zip": {
+      "git_path": "Doc/参考文献/UT生成器参考源码.zip",
+      "sha256": "d8c249497214da32e2eda7f8aa9ea5fa426ba78f9950d297b7c2ac05d3eedc3c"
+    },
+    "模式级C++测试驱动.zip": {
+      "git_path": "Doc/参考文献/模式级C++测试驱动.zip",
+      "sha256": "a9bad6c5c7b56f69376447f124386bf122610261b7f2d54c54e506aa2f80908e"
+    },
+    "内置源C++测试驱动.zip": {
+      "git_path": "Doc/参考文献/内置源C++测试驱动.zip",
+      "sha256": "4ce2d3edcd4fd05186dbd176c289a810af3c3e666d615def842ab088a8d2b84f"
+    }
+  }
+}

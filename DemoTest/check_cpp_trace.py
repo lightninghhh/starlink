@@ -9,7 +9,7 @@ from starlink_detector.process_samples import process_samples
 
 def check_cpp_trace():
     root=Path(__file__).resolve().parents[1];d=root/'DemoTest';out=d/'扩展验证/code_trace';out.mkdir(parents=True,exist_ok=True)
-    original=prepare_reference(root/'Doc/参考文献/C++基准参考源码.zip')
+    original=prepare_reference('C++基准参考源码.zip')
     work=Path(tempfile.mkdtemp(prefix='starlink_trace_'));shutil.copytree(original,work,dirs_exist_ok=True)
     p=work/'upstream/core/src/satmisc/satdetect_live.cpp';s=p.read_text();before=hashlib.sha256(p.read_bytes()).hexdigest()
     s=s.replace('#include <mutex>','#include <mutex>\n#include <fstream>')
@@ -22,7 +22,7 @@ def check_cpp_trace():
     p.write_text(s);after=hashlib.sha256(p.read_bytes()).hexdigest()
     # Save instrumentation as reference patch, not production algorithm changes.
     import difflib
-    (root/'Doc/参考文献/C++中间量插桩.patch').write_text(''.join(difflib.unified_diff((original/'upstream/core/src/satmisc/satdetect_live.cpp').read_text().splitlines(True),s.splitlines(True),fromfile='original',tofile='trace')),encoding='utf-8')
+    (root/'DemoTest/扩展验证/code_trace/C++中间量插桩.patch').write_text(''.join(difflib.unified_diff((original/'upstream/core/src/satmisc/satdetect_live.cpp').read_text().splitlines(True),s.splitlines(True),fromfile='original',tofile='trace')),encoding='utf-8')
     env=os.environ.copy();env['PATH']='C:/msys64/ucrt64/bin;'+env.get('PATH','')
     units=['satmisc/satdetect_live.cpp','satmisc/satdetect_systems.cpp','satmisc/line_tracker.cpp','satmisc/sat_id.cpp','geo/passes.cpp','geo/doppler_fit.cpp','dsp/dsp_compat.cpp']
     command=['C:/msys64/ucrt64/bin/g++.exe','-std=c++17','-O2','-flto','-D_USE_MATH_DEFINES','-DDECT2_PORTABLE','-I'+str(work/'upstream/core/include'),str(work/'main.cpp')]+[str(work/'upstream/core/src'/v) for v in units]+['-o',str(work/'trace.exe')]

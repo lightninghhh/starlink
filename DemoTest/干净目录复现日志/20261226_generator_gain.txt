@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "cpp_ignored_impairments_exact": true,
+  "symbol_rounding_boundaries": [
+    {
+      "sample_rate_hz": 113636.36363636362,
+      "accepted": false
+    },
+    {
+      "sample_rate_hz": 113636.36363636363,
+      "accepted": true
+    },
+    {
+      "sample_rate_hz": 113636.36363636365,
+      "accepted": true
+    }
+  ],
+  "cpp_source_gain_cases": [
+    {
+      "gain_model": false,
+      "lna_db": 100,
+      "vga_db": 100,
+      "amp_on": true,
+      "gain": 1.0,
+      "samples": 65536,
+      "exact": true
+    },
+    {
+      "gain_model": true,
+      "lna_db": 22,
+      "vga_db": 20,
+      "amp_on": false,
+      "gain": 0.10000000149011612,
+      "samples": 65536,
+      "exact": true
+    },
+    {
+      "gain_model": true,
+      "lna_db": 32,
+      "vga_db": 30,
+      "amp_on": true,
+      "gain": 5.011872291564941,
+      "samples": 65536,
+      "exact": true
+    },
+    {
+      "gain_model": true,
+      "lna_db": 31.5,
+      "vga_db": 30.5,
+      "amp_on": false,
+      "gain": 1.0,
+      "samples": 65536,
+      "exact": true
+    },
+    {
+      "gain_model": true,
+      "lna_db": 40,
+      "vga_db": 40,
+      "amp_on": false,
+      "gain": 7.943282127380371,
+      "samples": 65536,
+      "exact": true
+    }
+  ],
+  "golden_complex_samples": 327680,
+  "amp_14db_branch_verified": true,
+  "gain_disabled_ignored": true,
+  "nonfinite_quantizer_rejected": true,
+  "seed_repeatability_verified": true,
+  "rate_reconfiguration_verified": true,
+  "scope": "native source gain/ADC layer, not receiver calibration"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "file": "Signal_Structure_2023.pdf",
+    "title": "Signal Structure of the Starlink Ku-Band Downlink",
+    "source": "https://radionavlab.ae.utexas.edu/wp-content/uploads/starlink_structure.pdf",
+    "sha256": "29ecf4a77c4a7bbd5c3aacd65ec07f85aa1057f8a1d4f230a29dd17029392907",
+    "bytes": 880001
+  },
+  {
+    "file": "Signal_Simulator_2023.pdf",
+    "title": "Signal Simulator for Starlink Ku-Band Downlink",
+    "source": "https://radionavlab.ae.utexas.edu/wp-content/uploads/komodromos_starlink_simulator.pdf",
+    "sha256": "fcf1bb30b8be1995723ea0def5adc90f3b7e53e8a942c3febc6a92b463482ffc",
+    "bytes": 1239789
+  }
+]

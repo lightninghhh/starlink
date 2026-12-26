@@ -1,0 +1,57 @@
+{
+  "test_unit": "one independent four-window trial",
+  "sample_rate_hz": 200000,
+  "threshold_db_effective": 5,
+  "results": [
+    {
+      "amplitude_power_modulation_depth": 0,
+      "detected": 0,
+      "trials": 100,
+      "rate": 0.0,
+      "clopper_pearson_95": [
+        0,
+        0.03621669264517641
+      ],
+      "label": "noise false-alarm rate"
+    },
+    {
+      "amplitude_power_modulation_depth": 0.05,
+      "detected": 100,
+      "trials": 100,
+      "rate": 1.0,
+      "clopper_pearson_95": [
+        0.9637833073548235,
+        1
+      ],
+      "label": "synthetic periodic-structure detection rate"
+    },
+    {
+      "amplitude_power_modulation_depth": 0.1,
+      "detected": 100,
+      "trials": 100,
+      "rate": 1.0,
+      "clopper_pearson_95": [
+        0.9637833073548235,
+        1
+      ],
+      "label": "synthetic periodic-structure detection rate"
+    },
+    {
+      "amplitude_power_modulation_depth": 0.3,
+      "detected": 100,
+      "trials": 100,
+      "rate": 1.0,
+      "clopper_pearson_95": [
+        0.9637833073548235,
+        1
+      ],
+      "label": "synthetic periodic-structure detection rate"
+    }
+  ],
+  "wall_seconds": 17.212978399999884,
+  "caveats": [
+    "not measured Starlink Pd/Pfa",
+    "trials at different modulation depths share paired seeds; not independent across depths",
+    "no real capture identity ground truth"
+  ]
+}

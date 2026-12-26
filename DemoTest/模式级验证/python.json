@@ -90,7 +90,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -131,7 +131,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -165,7 +165,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -199,7 +199,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -233,7 +233,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -267,7 +267,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.4448127746582,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -301,7 +301,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.4448127746582,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -335,7 +335,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.4448127746582,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -369,7 +369,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.34599304199219,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -403,7 +403,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.34599304199219,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -437,7 +437,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.23752975463867,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -471,7 +471,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.23752975463867,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -505,7 +505,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.23752975463867,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -539,7 +539,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.23752975463867,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -573,7 +573,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.20513153076172,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -607,7 +607,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.20513153076172,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -641,7 +641,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.20513153076172,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -689,7 +689,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -723,7 +723,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -757,7 +757,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -791,7 +791,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -825,7 +825,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -859,7 +859,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -893,7 +893,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -941,7 +941,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -982,7 +982,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1016,7 +1016,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1050,7 +1050,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1084,7 +1084,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1118,7 +1118,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1159,7 +1159,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1193,7 +1193,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1227,7 +1227,7 @@
           "measuredHz": 0.0,
           "levelDb": 0.0,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1282,7 +1282,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.03590774536133,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1316,7 +1316,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.03590774536133,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1350,7 +1350,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.21010208129883,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1384,7 +1384,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.21010208129883,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1418,7 +1418,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.1463737487793,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1452,7 +1452,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.1463737487793,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1486,7 +1486,7 @@
           "measuredHz": 749.9699999999999,
           "levelDb": 43.1463737487793,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1534,7 +1534,7 @@
           "measuredHz": 749.955,
           "levelDb": 43.89521408081055,
           "detected": false,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1575,7 +1575,7 @@
           "measuredHz": 749.955,
           "levelDb": 43.25072479248047,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1609,7 +1609,7 @@
           "measuredHz": 749.955,
           "levelDb": 43.25072479248047,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []
@@ -1643,7 +1643,7 @@
           "measuredHz": 749.955,
           "levelDb": 43.25072479248047,
           "detected": true,
-          "name": "Starlink detector"
+          "name": "Starlink Periodic Feature Detector"
         }
       ],
       "spectrum": []

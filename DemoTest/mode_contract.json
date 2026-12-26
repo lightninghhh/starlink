@@ -13,6 +13,6 @@
   "copied_telemetry_isolated": true,
   "numerical_failure_recovery_passed": true,
   "scope": "stage 2 receiver contracts; synthetic periodic control probe, not real identity validation",
-  "wall_seconds": 2.016261400000076,
+  "wall_seconds": 1.50625859999991,
   "passed": true
 }

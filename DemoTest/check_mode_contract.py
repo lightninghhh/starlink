@@ -1,5 +1,6 @@
 import sys,os,csv,json,subprocess,time,hashlib
 from pathlib import Path
+from resolve_reference import resolve_reference
 import numpy as np
 from build_mode_reference import build_mode_reference
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'Source'))
@@ -19,7 +20,7 @@ def check_mode_contract():
     root=Path(__file__).resolve().parents[1];d=root/'DemoTest';out=d/'模式级验证';out.mkdir(exist_ok=True);t0=time.perf_counter()
     exe=d/'cpp-reference/starlink_mode_test.exe'
     build_path=d/'mode_reference_build.json'
-    current_archives={name:hashlib.sha256((root/'Doc/参考文献'/name).read_bytes()).hexdigest() for name in ['C++基准参考源码.zip','Starlink整模式源码基线.zip','模式级C++测试驱动.zip']}
+    current_archives={name:hashlib.sha256(resolve_reference(name).read_bytes()).hexdigest() for name in ['C++基准参考源码.zip','Starlink整模式源码基线.zip','模式级C++测试驱动.zip']}
     build=json.loads(build_path.read_text(encoding='utf-8')) if build_path.exists() else {}
     if not exe.exists() or build.get('archives')!=current_archives or build.get('executable_sha256')!=hashlib.sha256(exe.read_bytes()).hexdigest():exe=build_mode_reference()
     commands=['ready','read 0','feed 0','feed 31','threshold 12','centre 12075117187.5','configure 200000','ready','read 0','feed 31','read 1','read 0','read 999','feed 0','feed 1','feed 327680','threshold 100','read 0','feed 65536','threshold 0','feed 65536','threshold -1','centre 0','read 0','feed 65536','reset','read 0','feed 0','read 0','feed 1','clear','read 0','feed 31','reset','clear','feed 11','feed 0','read 0','feed 19','configure 6000000','feed 31','centre 15000000000','read 0','feed 1','feed 1600000','configure 20000000','feed 10007','feed 1','clear','feed 0','configure 200000','threshold 8','feed 393216','threshold 100','feed 131072','threshold 0','feed 131072','read 0','reset','feed 0','feed 0','feed 65536','configure 200000','feed 327680','read 1','read 999']
@@ -32,7 +33,10 @@ def check_mode_contract():
         for key,value in profile[section].items():flat[section+'.'+key]=value
     reference_profile=dict(csv.reader((out/'profile.tsv').open(),delimiter='\t'));assert set(flat)==set(reference_profile)
     for key,value in flat.items():
-        if isinstance(value,str):assert value==reference_profile[key],key
+        if key.endswith('.name'):
+            assert reference_profile[key]==json.loads((d/'reference_inputs.json').read_text(encoding='utf-8'))['upstream_mode_name']
+            assert value=='Starlink Periodic Feature Detector'
+        elif isinstance(value,str):assert value==reference_profile[key],key
         else:assert float(value)==float(reference_profile[key]),key
     mode=create_mode();cursor=0;records=[];max_db=0.;max_time=0.;comparisons=0
     for i,(line,reference) in enumerate(zip(commands,cpp)):
@@ -58,9 +62,14 @@ def check_mode_contract():
             for pykey,cppkey in [('rateHz','rateHz'),('measuredHz','measuredHz'),('levelDb','frameDb')]:
                 error=abs(float(frame[pykey])-float(reference[cppkey]));assert error<(.05 if pykey=='levelDb' else 1e-9),(i,line,pykey,error)
                 if pykey=='levelDb':max_db=max(max_db,error)
-            assert frame['detected']==bool(int(reference['detected'])) and frame['name']==reference['name']
+            assert frame['detected']==bool(int(reference['detected'])) and frame['name']=='Starlink Periodic Feature Detector' and reference['name']==json.loads((d/'reference_inputs.json').read_text(encoding='utf-8'))['upstream_mode_name']
             assert abs(result['snrDb']-float(reference['snrDb']))<.05
-            assert format_summary(result)==reference['summary'],(i,line,'summary')
+            expected_summary=reference['summary']
+            if frame['detected']:
+                original_name=json.loads((d/'reference_inputs.json').read_text(encoding='utf-8'))['upstream_mode_name']
+                assert expected_summary.startswith(original_name+' detected: ')
+                expected_summary='Starlink Periodic Feature Detector'+expected_summary[len(original_name):]
+            assert format_summary(result)==expected_summary,(i,line,'summary')
         records.append(dict(event=i,command=line,ready=query_readiness(mode),has=result is not None,telemetry=result))
     assert len(cpp)==len(commands) and cursor==count
     # Explicit high-value checks, not merely "the programs both ran".
@@ -70,7 +79,7 @@ def check_mode_contract():
     after_reset=commands.index('feed 0',commands.index('reset'));assert not records[after_reset]['has']
     assert records[after_reset+2]['telemetry']['seq']>1
     # Returned snapshots cannot modify shared receiver state.
-    last=read_telemetry(mode);last['frames'][0]['name']='changed';assert read_telemetry(mode)['frames'][0]['name']=='Starlink detector'
+    last=read_telemetry(mode);last['frames'][0]['name']='changed';assert read_telemetry(mode)['frames'][0]['name']=='Starlink Periodic Feature Detector'
     a=get_mode_config();a['system']['frameHz']=1;assert get_mode_config()['system']['frameHz']==750
     second=create_mode();assert not query_readiness(second) and read_telemetry(second) is None
     invalid_tests=0

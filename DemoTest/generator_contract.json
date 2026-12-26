@@ -462,7 +462,7 @@
   ],
   "max_power_relative_error": 0.0002569498462497997,
   "max_same_input_receiver_error_db": 1.9073486328125e-06,
-  "wall_seconds": 71.56029940000008,
+  "wall_seconds": 135.45331559999977,
   "random_stream_caveat": "separate NumPy MT19937 streams; statistically matched, not C++ random bit identity",
   "scope": "native-source functional/structure/numeric validation; no real Starlink accuracy claim"
 }

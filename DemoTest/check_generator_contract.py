@@ -1,5 +1,6 @@
 import sys,os,csv,json,hashlib,subprocess,time,math,shutil
 from pathlib import Path
+from resolve_reference import resolve_reference
 import numpy as np
 from build_generator_reference import build_generator_reference
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'Source'))
@@ -14,7 +15,7 @@ from starlink_detector.feed_mode import feed_mode
 def check_generator_contract(quick=False):
     root=Path(__file__).resolve().parents[1];d=root/'DemoTest';out=d/'内置源验证';out.mkdir(exist_ok=True);start=time.perf_counter()
     exe=d/'cpp-reference/starlink_generator_test.exe';trace=d/'cpp-reference/starlink_generator_trace.exe';ref=root/'Doc/参考文献';build_file=d/'generator_reference_build.json'
-    archives={name:hashlib.sha256((ref/name).read_bytes()).hexdigest() for name in ['C++基准参考源码.zip','Starlink整模式源码基线.zip','内置源C++测试驱动.zip']};build=json.loads(build_file.read_text(encoding='utf-8')) if build_file.exists() else {}
+    archives={name:hashlib.sha256(resolve_reference(name).read_bytes()).hexdigest() for name in ['C++基准参考源码.zip','Starlink整模式源码基线.zip','内置源C++测试驱动.zip']};build=json.loads(build_file.read_text(encoding='utf-8')) if build_file.exists() else {}
     if not exe.exists() or not trace.exists() or build.get('archives')!=archives or any(hashlib.sha256(p.read_bytes()).hexdigest()!=build.get('executables',{}).get(p.name) for p in [exe,trace]):build_generator_reference()
     env=os.environ.copy();env['PATH']='C:/msys64/ucrt64/bin;'+env.get('PATH','');probes=[];chunk_cases=[]
     # Finite-value converter oracle: include all half-step neighborhoods and saturation.

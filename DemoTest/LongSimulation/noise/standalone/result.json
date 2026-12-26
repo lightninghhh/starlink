@@ -36,7 +36,7 @@
         "measuredHz": 749.9699999999999,
         "levelDb": 0.940601110458374,
         "detected": false,
-        "name": "Starlink detector"
+        "name": "Starlink Periodic Feature Detector"
       }
     ],
     "spectrum": []

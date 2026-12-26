@@ -62,7 +62,7 @@
     "Source\\starlink_detector\\format_summary.py": "7cd441a0b1cf810221da1b5dbec482c0f08253af0723a2ab01e5ba6ab3c42c7e",
     "Source\\starlink_detector\\generate_samples.py": "b840220b684ffad586f31c7b274fbf0abd436fd32f7b4c697e25f2b1e0a100c3",
     "Source\\starlink_detector\\generate_symbols.py": "6c730903a49d0f9454a2f2d3b5260553deb691f2d8023654da98a35738e933c5",
-    "Source\\starlink_detector\\get_mode_config.py": "5cc79c83a9911bb45519f3705a4aadfc1fae18ce05a1a443b79ecd4492114bc3",
+    "Source\\starlink_detector\\get_mode_config.py": "8fc8e9058be0c85816da095f80bb0e96216fea98f303f39855fa56c8770892b7",
     "Source\\starlink_detector\\modulate_symbols.py": "3a3f138d6d3f2c2dc6e0fd34518e01c1ee1103c323a498e3df3054ab69d9199d",
     "Source\\starlink_detector\\plot_results.py": "c3e143dbeead69c23e3f3e8497f49cabefd23dcf6181ceaaf89a8d9c7cb0c644",
     "Source\\starlink_detector\\process_samples.py": "dd283a05ca758de1cfb8fb07534478b7ca2ec06144d9e8dfbc295b4c7369ec0b",

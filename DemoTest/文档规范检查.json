@@ -1,45 +1,17 @@
 {
-  "complete_mode_ready": true,
-  "pending_mode_requirements": [],
-  "clean_directory_reproduced": true,
+  "passed": true,
   "overview_characters": 78,
-  "functional_requirements": 24,
+  "functional_requirements": 26,
   "performance_requirements": 12,
+  "own_python_file_count": 59,
   "all_requirements_have_test_rows": true,
-  "unique_agents": true,
-  "unique_headings": true,
+  "archive_contents_checked": true,
   "unique_project_address": true,
   "broken_markdown_links": [],
-  "own_python_file_count": 56,
-  "evidence_files": [
-    "adversarial.json",
-    "clean_reproduction.json",
-    "comparison.json",
-    "counterexample.json",
-    "environments.json",
-    "final_review.json",
-    "generator_contract.json",
-    "generator_gain.json",
-    "input_range.json",
-    "interface.json",
-    "mode_contract.json",
-    "rectification_results.json",
-    "result.json",
-    "runner_contract.json",
-    "ut_matlab_stream_comparison.json",
-    "ut_matlab_stream_generation.json",
-    "ut_matlab_stream_matlab_comparison.json",
-    "ut_structural_channel_comparison.json",
-    "交付边界检查.json",
-    "文档规范检查.json"
-  ],
-  "manual_review": [
-    "Historical statuses replaced by current results; old versions archived",
-    "Test result claims restricted to observed cases",
-    "Directory and project identity definitions remain in AGENTS only"
-  ],
-  "not_completed": [
-    "independently_labeled_long_real_iq_accuracy",
-    "unbounded_or_exhaustive_input_proof_not_claimed"
+  "clean_directory_reproduced": true,
+  "semantic_review": "human/agent review bound by document SHA256; headings alone do not prove meaning",
+  "not_claimed": [
+    "real_identity_accuracy",
+    "exhaustive_input_proof"
   ]
 }

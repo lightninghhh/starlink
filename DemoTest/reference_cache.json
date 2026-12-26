@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "corrupt_cache_rejected": true,
+  "project_cache_rejected": true,
+  "wrong_snapshot_revision_rejected": true,
+  "unknown_input_rejected": true
+}

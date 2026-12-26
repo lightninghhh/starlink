@@ -1,0 +1,114 @@
+[
+  {
+    "case": "signal",
+    "block": 65536,
+    "info": {
+      "sample_count": 30000000,
+      "sample_rate_hz": 6000000,
+      "center_frequency_hz": 12075117187.5,
+      "shape": [
+        30000000
+      ],
+      "dtype": "<c8",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little"
+    },
+    "last_snapshot": {
+      "sample_count": 28704768,
+      "sample_rate_hz": 6000000.0,
+      "center_frequency_hz": 12075117187.5,
+      "signal_seconds": 4.784128,
+      "window_count": 14,
+      "detected": true,
+      "feature_db": 21.77935218811035,
+      "measured_hz": 749.9699999999999
+    },
+    "window_count": 15,
+    "max_feature_error_db": 4.8828496801434085e-11,
+    "wall_seconds": 0.6979197999999087
+  },
+  {
+    "case": "signal",
+    "block": 10007,
+    "info": {
+      "sample_count": 30000000,
+      "sample_rate_hz": 6000000,
+      "center_frequency_hz": 12075117187.5,
+      "shape": [
+        30000000
+      ],
+      "dtype": "<c8",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little"
+    },
+    "last_snapshot": {
+      "sample_count": 28529957,
+      "sample_rate_hz": 6000000.0,
+      "center_frequency_hz": 12075117187.5,
+      "signal_seconds": 4.754992833333334,
+      "window_count": 14,
+      "detected": true,
+      "feature_db": 21.77935218811035,
+      "measured_hz": 749.9699999999999
+    },
+    "window_count": 15,
+    "max_feature_error_db": null,
+    "wall_seconds": 0.34744690000025
+  },
+  {
+    "case": "noise",
+    "block": 65536,
+    "info": {
+      "sample_count": 30000000,
+      "sample_rate_hz": 6000000,
+      "center_frequency_hz": 12075117187.5,
+      "shape": [
+        30000000
+      ],
+      "dtype": "<c8",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little"
+    },
+    "last_snapshot": {
+      "sample_count": 28704768,
+      "sample_rate_hz": 6000000.0,
+      "center_frequency_hz": 12075117187.5,
+      "signal_seconds": 4.784128,
+      "window_count": 14,
+      "detected": false,
+      "feature_db": 1.374664068222046,
+      "measured_hz": 749.955
+    },
+    "window_count": 15,
+    "max_feature_error_db": 4.768389598730494e-07,
+    "wall_seconds": 0.6585875000000669
+  },
+  {
+    "case": "noise",
+    "block": 10007,
+    "info": {
+      "sample_count": 30000000,
+      "sample_rate_hz": 6000000,
+      "center_frequency_hz": 12075117187.5,
+      "shape": [
+        30000000
+      ],
+      "dtype": "<c8",
+      "iq_order": "I0,Q0,I1,Q1,...",
+      "byte_order": "little"
+    },
+    "last_snapshot": {
+      "sample_count": 28529957,
+      "sample_rate_hz": 6000000.0,
+      "center_frequency_hz": 12075117187.5,
+      "signal_seconds": 4.754992833333334,
+      "window_count": 14,
+      "detected": false,
+      "feature_db": 1.374664068222046,
+      "measured_hz": 749.955
+    },
+    "window_count": 15,
+    "max_feature_error_db": null,
+    "wall_seconds": 0.33107139999992796
+  }
+]

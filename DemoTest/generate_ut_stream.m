@@ -1,7 +1,7 @@
 function generate_ut_stream()
 % Original UT frame generator plus an explicit stateful receiver-rate wrapper.
 d=fileparts(mfilename('fullpath'));root=fileparts(d);
-ref=prepare_reference(fullfile(root,'Doc','参考文献','UT生成器参考源码.zip'));
+ref=prepare_reference('UT生成器参考源码.zip');
 addpath(fullfile(ref,'utils'));rng(20261225);
 fs=240e6;outfs=6e6;fc=12075117187.5;frames=1500;
 b=fir1(800,1/40,kaiser(801,5));dec=dsp.FIRDecimator(40,b);

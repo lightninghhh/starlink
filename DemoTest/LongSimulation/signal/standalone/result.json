@@ -36,12 +36,12 @@
         "measuredHz": 749.955,
         "levelDb": 20.87862205505371,
         "detected": true,
-        "name": "Starlink detector"
+        "name": "Starlink Periodic Feature Detector"
       }
     ],
     "spectrum": []
   },
-  "summary": "Starlink detector detected: 20.9 dB",
+  "summary": "Starlink Periodic Feature Detector detected: 20.9 dB",
   "plots": {
     "plotted": true,
     "preview_samples": 65536,
