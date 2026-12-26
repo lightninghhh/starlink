@@ -200,9 +200,9 @@
     "Doc/ADDITIONAL-TERMS.md": "a0238fc91b7fa25458d59ac830ca951b836da10eef9c1bb2e9265436308fc9f2",
     "Doc/CONTRIBUTORS.md": "eae953fff3f8ac3c25dab9cac92ca987c7a7afa743b065e460494dc28bd55a48",
     "Doc/THIRD_PARTY.md": "f27eafe87db339d72ba061896f065ecb860e8efee9fd60c443ccffcf429620c6",
-    "Doc/发布与更新.md": "0d8cf72f8228f4cd75bf5ba97a27d57b9c1bdbe26b8cb6d6bfff2654f23a8abb",
+    "Doc/发布与更新.md": "1330763ad8590ea13e0307cc4e3658122055c7a1672b04dfffdf4f6187f8ac12",
     "Doc/安装与调用.md": "5b5921bad2ec21fb5c0792edc7286fb63ba62d907e581898428fbe0fe43f402c",
-    "Doc/星链周期特征检测模块_教案.md": "75a20b77c56ae5a4a4805cb8223774d0437f764390fd8d4d2e5a0a35721e98f6",
+    "Doc/星链周期特征检测模块_教案.md": "6110760a7924320e1353ddfbc75ae382ab01ba9538fb899e75c09e6bb37d75df",
     "Doc/星链周期特征检测模块_测试报告.md": "d6c0b20c5b71b7fab3c0e548b156098a631809a6262c23214fb99ce4644b5aef",
     "Doc/星链周期特征检测模块_设计实施方案.md": "560f4a37f82afd175108ad33334a45ee6f5d56ff94860ed88a855becaec545ee",
     "Doc/独立运行操作手册.md": "6d4310e7d06820e6e9153f115564c904a7457f3befb937b79b339f7ce46454bf"
@@ -365,5 +365,22 @@
       "rejected": true,
       "exit_code": 1
     }
-  ]
+  ],
+  "concurrent_update_review": {
+    "preserved_revision": "539b7f9",
+    "changes": "counterexample fixture recipe, refreshed fixture result, and linked teaching instructions",
+    "source_code_changes_from_remote": false,
+    "documentation_reviewed": true
+  },
+  "counterexample_recipe_verification": {
+    "passed": true,
+    "exit_code": 0,
+    "result": "DemoTest/counterexample.json",
+    "prior_fixture_result": "DemoTest/counterexample_before_recipe.json",
+    "log": "DemoTest/干净目录复现日志/20261226_counterexample_recipe.txt",
+    "log_sha256": "0a7802731bf062f2b83181aacab490bbb20473a410c2016207ba93b5bb702397",
+    "sha256": "2d267d4b24122f92da9d653ffce9957627d0f5cc0637993f83c9349b99a5f58d",
+    "feature_db": 95.37467956542969,
+    "detected": true
+  }
 }
