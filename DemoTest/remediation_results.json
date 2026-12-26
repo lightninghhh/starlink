@@ -203,7 +203,7 @@
     "Doc/发布与更新.md": "0d8cf72f8228f4cd75bf5ba97a27d57b9c1bdbe26b8cb6d6bfff2654f23a8abb",
     "Doc/安装与调用.md": "5b5921bad2ec21fb5c0792edc7286fb63ba62d907e581898428fbe0fe43f402c",
     "Doc/星链周期特征检测模块_教案.md": "75a20b77c56ae5a4a4805cb8223774d0437f764390fd8d4d2e5a0a35721e98f6",
-    "Doc/星链周期特征检测模块_测试报告.md": "328a0d9d8aa90192c5789347443b1c902dce92d495d1b47f4100cd3cd4897757",
+    "Doc/星链周期特征检测模块_测试报告.md": "5c5cbd93e94d7bbbfef1f7f66689e51db2357b67a6fee38a970e9c9e3964e354",
     "Doc/星链周期特征检测模块_设计实施方案.md": "560f4a37f82afd175108ad33334a45ee6f5d56ff94860ed88a855becaec545ee",
     "Doc/独立运行操作手册.md": "6d4310e7d06820e6e9153f115564c904a7457f3befb937b79b339f7ce46454bf"
   },
@@ -276,5 +276,10 @@
       "exit_code": 1
     }
   ],
-  "log_normalization": "UTF-8 output bytes, CRLF normalized to LF and trailing empty lines removed; raw process logs retained in the clean execution snapshot"
+  "log_normalization": "UTF-8 output bytes, CRLF normalized to LF and trailing empty lines removed; raw process logs retained in the clean execution snapshot",
+  "documentation_revision_review": {
+    "reason": "Corrected requirement F25 test wording to match actual finite-spectrum and scale-factor assertions; ratio preservation is a design derivation, not a separately executed numeric assertion",
+    "source_and_test_code_unchanged": true,
+    "prior_24_execution_results_retained": true
+  }
 }
