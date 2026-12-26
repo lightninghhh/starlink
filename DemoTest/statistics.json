@@ -48,7 +48,7 @@
       "label": "synthetic periodic-structure detection rate"
     }
   ],
-  "wall_seconds": 17.212978399999884,
+  "wall_seconds": 16.501451199999792,
   "caveats": [
     "not measured Starlink Pd/Pfa",
     "trials at different modulation depths share paired seeds; not independent across depths",

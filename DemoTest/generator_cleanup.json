@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "seconds": 2,
+  "complex_samples": 12000000,
+  "raw_bytes": 96000000,
+  "raw_sha256": "c5f6526d33ea7791cce3b9120a3f788114696b11606190563f57b51ec489cfc9",
+  "file_handles_balanced": true,
+  "matches_current_ut_stream_bytes": true,
+  "matches_previous_ut_stream_bytes": true,
+  "matlab_exit_code": 0,
+  "code_sha256": {
+    "generate_long_stream.m": "09c1fbbe655190b573b4716b671ffad8b88513ee3e9f0504ede8973b234f34ae",
+    "generate_ut_stream.m": "ad2dee6d06e0b2bc9d6215ee6d725fa02d88d400ea14ed6b0f34e0849544205f"
+  }
+}

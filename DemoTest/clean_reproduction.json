@@ -1,5 +1,5 @@
 {
-  "target": "D:\\实习项目\\starlink-clean-20261226-094439",
+  "target": "D:\\实习项目\\starlink-clean-20261226-103016",
   "copied_from": "D:\\实习项目\\starlink-remediation-20261226",
   "removed_derived_files": [
     "mode_contract.json",
@@ -28,122 +28,122 @@
     {
       "test": "build_cpp",
       "exit_code": 0,
-      "seconds": 13.576382160186768
+      "seconds": 11.36614820000068
     },
     {
       "test": "interface",
       "exit_code": 0,
-      "seconds": 0.8470752239227295
+      "seconds": 0.7572098000000551
     },
     {
       "test": "mode_build",
       "exit_code": 0,
-      "seconds": 12.664748907089233
+      "seconds": 10.508969499999694
     },
     {
       "test": "mode_contract",
       "exit_code": 0,
-      "seconds": 1.995025396347046
+      "seconds": 1.8287151999993512
     },
     {
       "test": "generator_build",
       "exit_code": 0,
-      "seconds": 24.231573820114136
+      "seconds": 19.923132599999917
     },
     {
       "test": "generator_contract",
       "exit_code": 0,
-      "seconds": 136.15165638923645
+      "seconds": 96.32105310000043
     },
     {
       "test": "generator_gain",
       "exit_code": 0,
-      "seconds": 1.3505902290344238
+      "seconds": 1.1066445999995267
     },
     {
       "test": "standalone_runner",
       "exit_code": 0,
-      "seconds": 29.5258150100708
+      "seconds": 20.938355199999933
     },
     {
       "test": "plot_mapping",
       "exit_code": 0,
-      "seconds": 2.5985872745513916
+      "seconds": 1.59148069999992
     },
     {
       "test": "reference_cache",
       "exit_code": 0,
-      "seconds": 0.21270418167114258
+      "seconds": 0.21360980000008567
     },
     {
       "test": "python_generator",
       "exit_code": 0,
-      "seconds": 79.02677480000011
+      "seconds": 73.96583869999995
     },
     {
       "test": "matlab_generator_reference",
       "exit_code": 0,
-      "seconds": 71.10707920000004
+      "seconds": 94.88308810000035
     },
     {
       "test": "legacy_regression",
       "exit_code": 0,
-      "seconds": 2.7041048000000956
+      "seconds": 2.139527199999975
     },
     {
       "test": "python_capture",
       "exit_code": 0,
-      "seconds": 1.9676312000001417
+      "seconds": 1.6328824000001987
     },
     {
       "test": "matlab_capture",
       "exit_code": 0,
-      "seconds": 0.9206607999999505
+      "seconds": 0.6919539000000441
     },
     {
       "test": "independent_matlab",
       "exit_code": 0,
-      "seconds": 0.9828016000001298
+      "seconds": 0.6729680999997072
     },
     {
       "test": "input_range",
       "exit_code": 0,
-      "seconds": 46.40136649999977
+      "seconds": 35.333332999999584
     },
     {
       "test": "adversarial",
       "exit_code": 0,
-      "seconds": 5.191797599999973
+      "seconds": 4.5221871000003375
     },
     {
       "test": "statistics",
       "exit_code": 0,
-      "seconds": 18.433898399999634
+      "seconds": 17.5675097000003
     },
     {
       "test": "cpp_trace",
       "exit_code": 0,
-      "seconds": 20.49059030000035
+      "seconds": 17.720336499999576
     },
     {
       "test": "recorded_envelopes",
       "exit_code": 0,
-      "seconds": 12.666759100000036
+      "seconds": 10.776755799999592
     },
     {
       "test": "recorded_iq",
       "exit_code": 0,
-      "seconds": 1.2947769000002154
+      "seconds": 1.2437706000000617
     },
     {
       "test": "counterexample",
       "exit_code": 0,
-      "seconds": 1.5391287000002194
+      "seconds": 1.8152500000005602
     },
     {
       "test": "plots",
       "exit_code": 0,
-      "seconds": 2.0518346999997448
+      "seconds": 2.482410399999935
     }
   ],
   "source_sha256": {
@@ -208,7 +208,7 @@
     "DemoTest/check_capture.py": "dc1b1a7f2c3343a4c566fcc686a74ae7eeab99014dfc2e13000a256ca3ce990b",
     "DemoTest/check_counterexample.py": "79be1ed39f2e16f15be6165185420f09f6b84f256841f650bc35c01a9766b591",
     "DemoTest/check_cpp_trace.py": "96b3c31bde26980ebd562e1b42e0b33c418b3f1aed9e81ac3194cc67f5d56c60",
-    "DemoTest/check_documentation.py": "5fa69294b059bd46d140046787f2b95009de6e034b05664edcf049ccb899f739",
+    "DemoTest/check_documentation.py": "edb8f7d733584ff55f288e50cacceb6abc3a49162ae44d31f74a30d3f4ee8f2a",
     "DemoTest/check_generator_contract.py": "b4914557414fd026b0d08bdc9d4e3c7bfff612f841beffff2d175eb6b6a83878",
     "DemoTest/check_generator_gain.py": "d98235aa7bcd270644f93b9cb72d9913305eb0783b47063f347df9eb1155f366",
     "DemoTest/check_input_range.py": "27d69a665218ce91fa69aac99a2b4669a92b4346a19755605c756c8a4bfab58f",
@@ -240,19 +240,34 @@
   "passed": true,
   "resume_events": [
     {
-      "starting_completed_tests": 10,
-      "reason": "tool host ended the orchestration before recording remaining test exits; all source/test byte hashes verified unchanged",
-      "time_utc": "2026-12-26T01:51:49Z"
+      "starting_completed_tests": 0,
+      "reason": "segmented execution of the current-code test plan; all source/test byte hashes verified unchanged",
+      "time_utc": "2026-12-26T02:30:51Z"
+    },
+    {
+      "starting_completed_tests": 5,
+      "reason": "segmented execution of the current-code test plan; all source/test byte hashes verified unchanged",
+      "time_utc": "2026-12-26T02:32:04Z"
+    },
+    {
+      "starting_completed_tests": 6,
+      "reason": "segmented execution of the current-code test plan; all source/test byte hashes verified unchanged",
+      "time_utc": "2026-12-26T02:36:51Z"
+    },
+    {
+      "starting_completed_tests": 11,
+      "reason": "segmented execution of the current-code test plan; all source/test byte hashes verified unchanged",
+      "time_utc": "2026-12-26T02:39:01Z"
     },
     {
       "starting_completed_tests": 12,
-      "reason": "tool host ended the orchestration before recording remaining test exits; all source/test byte hashes verified unchanged",
-      "time_utc": "2026-12-26T01:55:11Z"
+      "reason": "segmented execution of the current-code test plan; all source/test byte hashes verified unchanged",
+      "time_utc": "2026-12-26T02:42:49Z"
     },
     {
       "starting_completed_tests": 18,
-      "reason": "tool host ended the orchestration before recording remaining test exits; all source/test byte hashes verified unchanged",
-      "time_utc": "2026-12-26T01:58:42Z"
+      "reason": "segmented execution of the current-code test plan; all source/test byte hashes verified unchanged",
+      "time_utc": "2026-12-26T02:44:28Z"
     }
   ]
 }

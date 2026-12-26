@@ -8,12 +8,12 @@
               pss_power: 1
               sss_power: 0.9947
 
-frames=250/1500 samples=2000000 elapsed=7.8s
-frames=500/1500 samples=4000000 elapsed=15.8s
-frames=750/1500 samples=6000000 elapsed=25.1s
-frames=1000/1500 samples=8000000 elapsed=37.7s
-frames=1250/1500 samples=10000000 elapsed=48.4s
-frames=1500/1500 samples=12000000 elapsed=59.6s
+frames=250/1500 samples=2000000 elapsed=13.5s
+frames=500/1500 samples=4000000 elapsed=26.7s
+frames=750/1500 samples=6000000 elapsed=39.7s
+frames=1000/1500 samples=8000000 elapsed=52.2s
+frames=1250/1500 samples=10000000 elapsed=65.2s
+frames=1500/1500 samples=12000000 elapsed=78.2s
                             frames: 1500
                            samples: 12000000
                     sample_rate_hz: 6000000
@@ -31,7 +31,7 @@ frames=1500/1500 samples=12000000 elapsed=59.6s
                             cfo_hz: 15000
           frequency_slope_hz_per_s: 100
                       model_snr_db: 20.0283
-                   elapsed_seconds: 59.6338
+                   elapsed_seconds: 78.1883
 
 MATLAB_REFERENCE_OK
     1.0000  749.9550   22.6996         0

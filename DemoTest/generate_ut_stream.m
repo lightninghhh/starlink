@@ -11,7 +11,8 @@ a=genStrlkFrame(s);v=genStrlkFrame(s);whole=filter(b,1,[a;v]);whole=whole(1:40:e
 pieces=[dec(a);dec(v)];err=max(abs(whole-pieces));assert(err<1e-10);reset(dec);
 % Return to fixed seed so the verification does not consume generation draws.
 rng(20261225);fid=fopen(fullfile(d,'ut_matlab_stream.sigmf-data'),'w','ieee-le');assert(fid>=0);
-cleanup=onCleanup(@()fclose(fid));count=0;sp=0;npow=0;t0=tic;
+count=0;sp=0;npow=0;t0=tic;
+try
 for k=1:frames
  frame=genStrlkFrame(s);assert(numel(frame)==320000 && all(frame(end-1087:end)==0));
  y=dec(frame);assert(numel(y)==8000);
@@ -24,7 +25,10 @@ for k=1:frames
  fwrite(fid,iq,'single');count=count+numel(y);
  if mod(k,250)==0,fprintf('frames=%d/%d samples=%d elapsed=%.1fs\n',k,frames,count,toc(t0));end
 end
-clear cleanup;assert(count==12000000);
+catch caught_error
+ fclose(fid);rethrow(caught_error);
+end
+assert(fclose(fid)==0);assert(count==12000000);
 info=dir(fullfile(d,'ut_matlab_stream.sigmf-data'));assert(info.bytes==count*8);
 meta=sprintf('{"global":{"core:datatype":"cf32_le","core:sample_rate":6000000,"core:version":"1.0.0","core:description":"Original UT MATLAB frames plus stateful FIR receiver wrapper, CFO slope and AWGN; synthetic, not real capture"},"captures":[{"core:sample_start":0,"core:frequency":%.15g}],"annotations":[]}',fc);
 fid=fopen(fullfile(d,'ut_matlab_stream.sigmf-meta'),'w');fwrite(fid,meta);fclose(fid);

@@ -13,7 +13,8 @@ s=struct('SNRdB',NaN,'Fsr',fs,'Fcr',fc,'beta',0);
 a=genStrlkFrame(s);v=genStrlkFrame(s);whole=filter(b,1,[a;v]);whole=whole(1:40:end);
 pieces=[dec(a);dec(v)];err=max(abs(whole-pieces));assert(err<1e-10);reset(dec);rng(20261225);
 mkdir(output_directory);fid=fopen(fullfile(output_directory,'stream.sigmf-data'),'w','ieee-le');assert(fid>=0);
-cleanup=onCleanup(@()fclose(fid));count=0;sp=0;npow=0;t0=tic;prefixes=zeros(256,3);
+count=0;sp=0;npow=0;t0=tic;prefixes=zeros(256,3);
+try
 for k=1:frames
  frame=genStrlkFrame(s);assert(numel(frame)==320000&&all(frame(end-1087:end)==0));
  if k<=3,prefixes(:,k)=frame(2113:2368);end
@@ -26,7 +27,10 @@ for k=1:frames
  assert(fwrite(fid,iq,'single')==2*numel(y));count=count+numel(y);
  if mod(k,250)==0,fprintf('frames=%d/%d samples=%d elapsed=%.1fs\n',k,frames,count,toc(t0));end
 end
-clear cleanup;assert(count==round(seconds*outfs));assert(~isequal(prefixes(:,1),prefixes(:,2))&&~isequal(prefixes(:,2),prefixes(:,3)));
+catch caught_error
+ fclose(fid);rethrow(caught_error);
+end
+assert(fclose(fid)==0);assert(count==round(seconds*outfs));assert(~isequal(prefixes(:,1),prefixes(:,2))&&~isequal(prefixes(:,2),prefixes(:,3)));
 info=dir(fullfile(output_directory,'stream.sigmf-data'));assert(info.bytes==count*8);
 global_meta=struct('core_datatype','cf32_le','core_sample_rate',outfs,'core_version','1.0.0');
 meta=sprintf('{"global":{"core:datatype":"cf32_le","core:sample_rate":6000000,"core:version":"1.0.0","core:description":"Synthetic: original UT MATLAB frames with stateful FIR decimation, continuous phase CFO/rate and AWGN; not real capture"},"captures":[{"core:sample_start":0,"core:frequency":%.15g}],"annotations":[]}',fc);

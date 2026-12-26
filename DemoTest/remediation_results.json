@@ -1,7 +1,7 @@
 {
   "passed": true,
-  "validated_utc": "2026-12-26T02:01:14.163569+00:00",
-  "base_revision": "4fc5ad88d2583e44d1f4b5f349669ae528660605",
+  "validated_utc": "2026-12-26T02:51:16.388378+00:00",
+  "base_revision": "cb93ebeb25c5a805d863442b63e7b7d833378309",
   "package_version": "0.2.3",
   "functional_requirements": 26,
   "performance_requirements": 12,
@@ -9,125 +9,125 @@
     {
       "test": "build_cpp",
       "exit_code": 0,
-      "seconds": 13.576382160186768
+      "seconds": 11.36614820000068
     },
     {
       "test": "interface",
       "exit_code": 0,
-      "seconds": 0.8470752239227295
+      "seconds": 0.7572098000000551
     },
     {
       "test": "mode_build",
       "exit_code": 0,
-      "seconds": 12.664748907089233
+      "seconds": 10.508969499999694
     },
     {
       "test": "mode_contract",
       "exit_code": 0,
-      "seconds": 1.995025396347046
+      "seconds": 1.8287151999993512
     },
     {
       "test": "generator_build",
       "exit_code": 0,
-      "seconds": 24.231573820114136
+      "seconds": 19.923132599999917
     },
     {
       "test": "generator_contract",
       "exit_code": 0,
-      "seconds": 136.15165638923645
+      "seconds": 96.32105310000043
     },
     {
       "test": "generator_gain",
       "exit_code": 0,
-      "seconds": 1.3505902290344238
+      "seconds": 1.1066445999995267
     },
     {
       "test": "standalone_runner",
       "exit_code": 0,
-      "seconds": 29.5258150100708
+      "seconds": 20.938355199999933
     },
     {
       "test": "plot_mapping",
       "exit_code": 0,
-      "seconds": 2.5985872745513916
+      "seconds": 1.59148069999992
     },
     {
       "test": "reference_cache",
       "exit_code": 0,
-      "seconds": 0.21270418167114258
+      "seconds": 0.21360980000008567
     },
     {
       "test": "python_generator",
       "exit_code": 0,
-      "seconds": 79.02677480000011
+      "seconds": 73.96583869999995
     },
     {
       "test": "matlab_generator_reference",
       "exit_code": 0,
-      "seconds": 71.10707920000004
+      "seconds": 94.88308810000035
     },
     {
       "test": "legacy_regression",
       "exit_code": 0,
-      "seconds": 2.7041048000000956
+      "seconds": 2.139527199999975
     },
     {
       "test": "python_capture",
       "exit_code": 0,
-      "seconds": 1.9676312000001417
+      "seconds": 1.6328824000001987
     },
     {
       "test": "matlab_capture",
       "exit_code": 0,
-      "seconds": 0.9206607999999505
+      "seconds": 0.6919539000000441
     },
     {
       "test": "independent_matlab",
       "exit_code": 0,
-      "seconds": 0.9828016000001298
+      "seconds": 0.6729680999997072
     },
     {
       "test": "input_range",
       "exit_code": 0,
-      "seconds": 46.40136649999977
+      "seconds": 35.333332999999584
     },
     {
       "test": "adversarial",
       "exit_code": 0,
-      "seconds": 5.191797599999973
+      "seconds": 4.5221871000003375
     },
     {
       "test": "statistics",
       "exit_code": 0,
-      "seconds": 18.433898399999634
+      "seconds": 17.5675097000003
     },
     {
       "test": "cpp_trace",
       "exit_code": 0,
-      "seconds": 20.49059030000035
+      "seconds": 17.720336499999576
     },
     {
       "test": "recorded_envelopes",
       "exit_code": 0,
-      "seconds": 12.666759100000036
+      "seconds": 10.776755799999592
     },
     {
       "test": "recorded_iq",
       "exit_code": 0,
-      "seconds": 1.2947769000002154
+      "seconds": 1.2437706000000617
     },
     {
       "test": "counterexample",
       "exit_code": 0,
-      "seconds": 1.5391287000002194
+      "seconds": 1.8152500000005602
     },
     {
       "test": "plots",
       "exit_code": 0,
-      "seconds": 2.0518346999997448
+      "seconds": 2.482410399999935
     }
   ],
-  "regression_method": "24 actual test exits in the same clean snapshot; interrupted orchestration resumed only after all Python source/test bytes matched the checkpoint and candidate",
+  "regression_method": "24 newly executed test exits in the same current-code clean snapshot, run in bounded segments with code-byte verification before every segment",
   "all_code_sha256": {
     "Source/starlink_detector/analyze_envelope.py": "892ffa0063afc036dfd591cc8ed954152aeb2a518c759fbc65b8059b254519e7",
     "Source/starlink_detector/clear_results.py": "aada737b76844c1d0996c714a12afb70d1de7a0d23b22e548eb5337291b2e820",
@@ -161,7 +161,7 @@
     "DemoTest/check_capture.py": "dc1b1a7f2c3343a4c566fcc686a74ae7eeab99014dfc2e13000a256ca3ce990b",
     "DemoTest/check_counterexample.py": "79be1ed39f2e16f15be6165185420f09f6b84f256841f650bc35c01a9766b591",
     "DemoTest/check_cpp_trace.py": "96b3c31bde26980ebd562e1b42e0b33c418b3f1aed9e81ac3194cc67f5d56c60",
-    "DemoTest/check_documentation.py": "5fa69294b059bd46d140046787f2b95009de6e034b05664edcf049ccb899f739",
+    "DemoTest/check_documentation.py": "edb8f7d733584ff55f288e50cacceb6abc3a49162ae44d31f74a30d3f4ee8f2a",
     "DemoTest/check_generator_contract.py": "b4914557414fd026b0d08bdc9d4e3c7bfff612f841beffff2d175eb6b6a83878",
     "DemoTest/check_generator_gain.py": "d98235aa7bcd270644f93b9cb72d9913305eb0783b47063f347df9eb1155f366",
     "DemoTest/check_input_range.py": "27d69a665218ce91fa69aac99a2b4669a92b4346a19755605c756c8a4bfab58f",
@@ -178,9 +178,9 @@
     "DemoTest/check_statistics.py": "7915d32a12440274e0cfa224a7e8cd175cd7a373207fd549510fae493d1b7816",
     "DemoTest/generate_capture.py": "c4294ac780efaf6a9c42c1f55aa9176f444aa2132ef01d961da88e200346c09d",
     "DemoTest/generate_frame.py": "ceb31e35a3a52acd3a4eb86e0cc3a853fff2ba64748d56061f3fe15ace2dfc37",
-    "DemoTest/generate_long_stream.m": "29bc9945edd2e28c71623ffabf865d41ae21350ea5e882a93f2a6cf9821c6e0c",
+    "DemoTest/generate_long_stream.m": "09c1fbbe655190b573b4716b671ffad8b88513ee3e9f0504ede8973b234f34ae",
     "DemoTest/generate_noise.py": "85ac6051f1df4ef96b74bc306ad87f67ce2f9d0dd465260bbb1fd6069330d20f",
-    "DemoTest/generate_ut_stream.m": "66633afea615112925861bacb7e9b88457dc2415c549a1125408e780053d406d",
+    "DemoTest/generate_ut_stream.m": "ad2dee6d06e0b2bc9d6215ee6d725fa02d88d400ea14ed6b0f34e0849544205f",
     "DemoTest/load_recorded_envelope.py": "7905f9052781e5fa6f904db9619109d53b3f55f714129acfc070ccc49c41b0a0",
     "DemoTest/plot_capture.py": "d6b3027256cf8c508332f728ed07a2781be517d01b05bab34579aed40c53cadb",
     "DemoTest/plot_processing.py": "f279009c4c69fefb6c4a0381e4a802fb1b5da776bf9a6599a6d44469c4cf0baf",
@@ -193,7 +193,7 @@
     "DemoTest/run_reproduction.py": "46feb0caee49e7560ebfa934351a053cf03c08b2b9424b045452d69592ce46ae",
     "DemoTest/run_ut_frame.m": "792d578ae8de9a048419024ba808b034b9e4046905d0fbb5995e218300dc37a2",
     "DemoTest/verify_reference.m": "a58c66e1d001682bfc21cae79a6300313a48c84bd145f191a90004a6ae270a1c",
-    "DemoTest/cpp-reference/build_reference.ps1": "20287198724e6528286c212248fd2356cd6f8cb2a8581af755903678b742d280"
+    "DemoTest/cpp-reference/build_reference.ps1": "bf495dcce556c3b84d2e178a4c47600707179779729478c20fccace13864d284"
   },
   "document_sha256": {
     "AGENTS.md": "98f0232d0b84e888931004de94d37d6e5849e491ec5240f4b040535d57f5ac75",
@@ -203,7 +203,7 @@
     "Doc/发布与更新.md": "0d8cf72f8228f4cd75bf5ba97a27d57b9c1bdbe26b8cb6d6bfff2654f23a8abb",
     "Doc/安装与调用.md": "5b5921bad2ec21fb5c0792edc7286fb63ba62d907e581898428fbe0fe43f402c",
     "Doc/星链周期特征检测模块_教案.md": "75a20b77c56ae5a4a4805cb8223774d0437f764390fd8d4d2e5a0a35721e98f6",
-    "Doc/星链周期特征检测模块_测试报告.md": "5c5cbd93e94d7bbbfef1f7f66689e51db2357b67a6fee38a970e9c9e3964e354",
+    "Doc/星链周期特征检测模块_测试报告.md": "d6c0b20c5b71b7fab3c0e548b156098a631809a6262c23214fb99ce4644b5aef",
     "Doc/星链周期特征检测模块_设计实施方案.md": "560f4a37f82afd175108ad33334a45ee6f5d56ff94860ed88a855becaec545ee",
     "Doc/独立运行操作手册.md": "6d4310e7d06820e6e9153f115564c904a7457f3befb937b79b339f7ce46454bf"
   },
@@ -211,23 +211,23 @@
     "DemoTest/干净目录复现日志/20261226_build_cpp.txt": "bbe87328666c2eaf280d022c134704874ce0d4f3e1b30662b13a0af892d53671",
     "DemoTest/干净目录复现日志/20261226_interface.txt": "371195cf98a19193f822ec20b018b5659220f92fe68cd229a84e5111dc7b1abf",
     "DemoTest/干净目录复现日志/20261226_mode_build.txt": "eed29f9224805674868523ea005ce2e873345aecc10e4bc42399e06c312d2d4b",
-    "DemoTest/干净目录复现日志/20261226_mode_contract.txt": "729c1742f4ec502e5bf29441580cec644e2ef576694bb250660b3c33a109dd3b",
+    "DemoTest/干净目录复现日志/20261226_mode_contract.txt": "44b9d0d10e7966df2b21c705648d33b8c86b002629edc9825e4595165969e1f2",
     "DemoTest/干净目录复现日志/20261226_generator_build.txt": "a61f0e76dc80d5be0ecc3e2b7d0c4ad90e5a3da4cb41501cfcc86fd98dbd9899",
-    "DemoTest/干净目录复现日志/20261226_generator_contract.txt": "ad8a2a9428d834420d984f1d53c36a0a990b6d65a0daf830cdd6c9ce75af06bb",
+    "DemoTest/干净目录复现日志/20261226_generator_contract.txt": "6407d3406b5345df17b9585046096cd92bc75b0701c5881b25dacf644adcd91f",
     "DemoTest/干净目录复现日志/20261226_generator_gain.txt": "f1485b3763f26f333a7815b0b35b899cedd5dc61e887e21a76a22d92f143eaed",
-    "DemoTest/干净目录复现日志/20261226_standalone_runner.txt": "de51c8cf495adafe2e8fa227a04477de81d72c8162488292837d9efa5ae0c2ad",
+    "DemoTest/干净目录复现日志/20261226_standalone_runner.txt": "a81eb4da3c6db9d15616840e260c61ae4f03beee037deea34365c2523e973f49",
     "DemoTest/干净目录复现日志/20261226_plot_mapping.txt": "336db9699a61c1fb8dea7ca5ee15cea0ffa2604d8157f077017fa1a251a76863",
     "DemoTest/干净目录复现日志/20261226_reference_cache.txt": "476b8b77673c89e858aebe0636cb688928ff1ee8578a752f6757af63d94fbf6e",
-    "DemoTest/干净目录复现日志/20261226_python_generator.txt": "36078ba97386e439d77c645426f0205cf101a3c4016e7a6fa546e671323a04e0",
-    "DemoTest/干净目录复现日志/20261226_matlab_generator_reference.txt": "9ddfad838b04bc504c1ce25f9a5cc4886be73aca13cdd8ee4c098f203c7689ee",
-    "DemoTest/干净目录复现日志/20261226_legacy_regression.txt": "a705aebdc944d6c679e61cd699d566399f2640e084b5c905282edf4f410a8161",
+    "DemoTest/干净目录复现日志/20261226_python_generator.txt": "8eda3a30b6e77ebc3a675ae38b87724c98ce8d933dcf251c92644272683f8149",
+    "DemoTest/干净目录复现日志/20261226_matlab_generator_reference.txt": "48c7aafc572a327c2f41145485e7d20bbad6bb8a5f1c16471d739fcfdb918207",
+    "DemoTest/干净目录复现日志/20261226_legacy_regression.txt": "0b309200f595c4b84327ffa58b11f0ab0253738eeacdabadfaba11fbfc1593ec",
     "DemoTest/干净目录复现日志/20261226_python_capture.txt": "1be04d7b980b438338745dbbefb23ca502065776251eaa4faf39404b77e0fbd8",
     "DemoTest/干净目录复现日志/20261226_matlab_capture.txt": "fbe1712fbe7f54449f8ec4006359a96608e54549515b22a60dcade35178adebe",
     "DemoTest/干净目录复现日志/20261226_independent_matlab.txt": "c0fe1019f6d7e7edab3e50e28765729ffc4863eef7c1218c67be2b10a64c33c3",
-    "DemoTest/干净目录复现日志/20261226_input_range.txt": "903d720e12cce5a90e247c66c466b782f52186f88a562206a739b1a6a25d7e0e",
-    "DemoTest/干净目录复现日志/20261226_adversarial.txt": "c95561d34506258563bf146438368fd7248745af559d3351574db84937767094",
-    "DemoTest/干净目录复现日志/20261226_statistics.txt": "0f5cb0e24ef1ee4fdce6fd098b28130325d925fb2d02fbf3c2848b0603f45b27",
-    "DemoTest/干净目录复现日志/20261226_cpp_trace.txt": "479704aba16eed34f951331870ff15a0352e0f85fdec8fbbb3d82833c0e13021",
+    "DemoTest/干净目录复现日志/20261226_input_range.txt": "d08e8def50885d4f759a926e88139e0bb86eb64aec6a6a12d3c6f6adc5e313c3",
+    "DemoTest/干净目录复现日志/20261226_adversarial.txt": "4b87e57b9c71dd58c26a611dd3caba4b03ee213ede6d62def21c3ca2afe10816",
+    "DemoTest/干净目录复现日志/20261226_statistics.txt": "266b8ebfcbd478f47f03159a640d2e3bb80c9fdf5487621705bea0029ca20fa8",
+    "DemoTest/干净目录复现日志/20261226_cpp_trace.txt": "e4c689535d2f8d2a9f353ca203718a48c5f1bd07fee63266aae5ba8efc6b6a6d",
     "DemoTest/干净目录复现日志/20261226_recorded_envelopes.txt": "414bd2e2a1290a39687f6259f295adaa8307f4229ea8f79dab244e16640c232e",
     "DemoTest/干净目录复现日志/20261226_recorded_iq.txt": "bd139562c152c4e5e3ea84c739e5edec257711dd68a9f8113c46ec308c6d130e",
     "DemoTest/干净目录复现日志/20261226_counterexample.txt": "238e2e152be67a23e1cfb7f1bcf36ffc0e032fc0f1de3a06035917a212f6c733",
@@ -242,6 +242,7 @@
       "Current test report references the designated overview instead of restating all capabilities",
       "Old narrative documents and bundled source/document archives remain only in Git history",
       "Teaching algorithm derivations and API exercises describe individual mechanisms rather than defining another overall overview or requirements list",
+      "Two MATLAB anonymous cleanup functions were replaced by explicit try/catch closure; the gate now rejects MATLAB anonymous functions; the PowerShell builder uses an ordinary loop",
       "Directory inventory appears only in the root convention table; operating examples give paths without a second inventory",
       "Canonical project names match the root convention; original C++ names are explicitly labelled reference data",
       "Independently testable overflow/protection and gain/quantization requirements have separate rows"
@@ -259,6 +260,90 @@
     "wheel_import": "WHEEL_IMPORT_PASSED\n",
     "cli_help_exit": 0
   },
+  "runtime_installation": {
+    "passed": true,
+    "installation": "new virtual environment; existing system scientific dependencies explicitly reused",
+    "installed_wheel": "starlink_periodic_detector-0.2.3-py3-none-any.whl",
+    "installed_modules_verified": 25,
+    "actual_console_entry_point": true,
+    "cases": [
+      {
+        "case": "signal",
+        "exit_code": 0,
+        "samples_processed": 12000037,
+        "complete_windows": 6,
+        "detected": true,
+        "feature_db": 14.496238708496094,
+        "eof": true,
+        "padded_samples": 0,
+        "plots_written": true
+      },
+      {
+        "case": "noise",
+        "exit_code": 0,
+        "samples_processed": 12000037,
+        "complete_windows": 6,
+        "detected": false,
+        "feature_db": 1.4095758199691772,
+        "eof": true,
+        "padded_samples": 0,
+        "plots_written": true
+      },
+      {
+        "case": "file",
+        "exit_code": 0,
+        "samples_processed": 12000000,
+        "complete_windows": 6,
+        "detected": true,
+        "feature_db": 21.335847854614258,
+        "eof": true,
+        "padded_samples": 0,
+        "plots_written": true
+      }
+    ],
+    "source_sha256": {
+      "analyze_envelope.py": "892ffa0063afc036dfd591cc8ed954152aeb2a518c759fbc65b8059b254519e7",
+      "clear_results.py": "aada737b76844c1d0996c714a12afb70d1de7a0d23b22e548eb5337291b2e820",
+      "configure_generator.py": "ca826829c76af4305e2efddbfad957b92f171ce31ac1bfb5f5557f9792d151fe",
+      "configure_mode.py": "2d0985cefa0dc90c3994ee2072a2e7aefc7e6495e7193d4e9093251d94a41da7",
+      "create_detector.py": "5607755fddc68113ba486d10371924e203e33e7fe17798e366f1cddb4efe6e3e",
+      "create_generator.py": "95a9e2ab605621092487a1d14ad9abe542fa882cc70cf8d75296fa46ef7b5892",
+      "create_mode.py": "3f209e82a09d018bd2068495cfcdf89dac9890d3cd0fc66f854449dd9173a020",
+      "feed_mode.py": "fc864836c915490e60da355666c4e5952dcb67a890c9928507b11c7ccc225db7",
+      "format_summary.py": "7cd441a0b1cf810221da1b5dbec482c0f08253af0723a2ab01e5ba6ab3c42c7e",
+      "generate_samples.py": "b840220b684ffad586f31c7b274fbf0abd436fd32f7b4c697e25f2b1e0a100c3",
+      "generate_symbols.py": "6c730903a49d0f9454a2f2d3b5260553deb691f2d8023654da98a35738e933c5",
+      "get_mode_config.py": "8fc8e9058be0c85816da095f80bb0e96216fea98f303f39855fa56c8770892b7",
+      "modulate_symbols.py": "3a3f138d6d3f2c2dc6e0fd34518e01c1ee1103c323a498e3df3054ab69d9199d",
+      "plot_results.py": "c3e143dbeead69c23e3f3e8497f49cabefd23dcf6181ceaaf89a8d9c7cb0c644",
+      "process_samples.py": "dd283a05ca758de1cfb8fb07534478b7ca2ec06144d9e8dfbc295b4c7369ec0b",
+      "quantize_samples.py": "f9414e4356a21f499f11bcf8fd68c8097da56344aa36212a26cad4ef53f2cf9d",
+      "query_readiness.py": "d7f7ecc81daac65122ef238505055f1028ba51d1b1f22af40da54619f11b60b7",
+      "read_iq.py": "dbcce5f9f6a415a2ef337ac90117321c58ee82abd7202101070a94e30fb4c150",
+      "read_telemetry.py": "eb025231b9900e21e389442e49b682b719f9d2765c098de66387449877ffa406",
+      "reset_receiver.py": "2b4819cfebc0dc3695c9eb25f40a680aea108bf6c482efd9f6079f73a6c04086",
+      "run_receiver.py": "26e329b2d1068b229709d95e7b7dc0ddb634cd7f949d60e7d50a0487934fbf73",
+      "set_center_frequency.py": "5e92ed16fb97df3b1a096231c8221244fef7cea320c45759b1e8acb877d7ed6a",
+      "set_threshold.py": "80f24b5cfcefc6eb9e7e02dee0d349173222aacc2373d62f526d8cde49e920d7",
+      "validate_iq.py": "9d6a38fd2a435cfc2850fd524e633d677e0024ec1ac9b7197b6e7dae9da58c03",
+      "validate_scalar.py": "7150a082d97c41d7a4ffa5c2f42a90b398e5c2733cce35305abf517813ee8366"
+    }
+  },
+  "generator_cleanup": {
+    "passed": true,
+    "seconds": 2,
+    "complex_samples": 12000000,
+    "raw_bytes": 96000000,
+    "raw_sha256": "c5f6526d33ea7791cce3b9120a3f788114696b11606190563f57b51ec489cfc9",
+    "file_handles_balanced": true,
+    "matches_current_ut_stream_bytes": true,
+    "matches_previous_ut_stream_bytes": true,
+    "matlab_exit_code": 0,
+    "code_sha256": {
+      "generate_long_stream.m": "09c1fbbe655190b573b4716b671ffad8b88513ee3e9f0504ede8973b234f34ae",
+      "generate_ut_stream.m": "ad2dee6d06e0b2bc9d6215ee6d725fa02d88d400ea14ed6b0f34e0849544205f"
+    }
+  },
   "not_claimed": [
     "real-world identity accuracy",
     "exhaustive input or concurrency proof",
@@ -274,12 +359,11 @@
       "case": "bundled_old_document",
       "rejected": true,
       "exit_code": 1
+    },
+    {
+      "case": "matlab_anonymous_function",
+      "rejected": true,
+      "exit_code": 1
     }
-  ],
-  "log_normalization": "UTF-8 output bytes, CRLF normalized to LF and trailing empty lines removed; raw process logs retained in the clean execution snapshot",
-  "documentation_revision_review": {
-    "reason": "Corrected requirement F25 test wording to match actual finite-spectrum and scale-factor assertions; ratio preservation is a design derivation, not a separately executed numeric assertion",
-    "source_and_test_code_unchanged": true,
-    "prior_24_execution_results_retained": true
-  }
+  ]
 }

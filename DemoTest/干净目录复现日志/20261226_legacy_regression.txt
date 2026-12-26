@@ -25,7 +25,7 @@
     },
     "window_count": 15,
     "max_feature_error_db": 4.8828496801434085e-11,
-    "wall_seconds": 0.6979197999999087
+    "wall_seconds": 0.5953268000002936
   },
   {
     "case": "signal",
@@ -53,7 +53,7 @@
     },
     "window_count": 15,
     "max_feature_error_db": null,
-    "wall_seconds": 0.34744690000025
+    "wall_seconds": 0.3265707000000475
   },
   {
     "case": "noise",
@@ -81,7 +81,7 @@
     },
     "window_count": 15,
     "max_feature_error_db": 4.768389598730494e-07,
-    "wall_seconds": 0.6585875000000669
+    "wall_seconds": 0.47111129999939294
   },
   {
     "case": "noise",
@@ -109,6 +109,6 @@
     },
     "window_count": 15,
     "max_feature_error_db": null,
-    "wall_seconds": 0.33107139999992796
+    "wall_seconds": 0.2883568999995987
   }
 ]

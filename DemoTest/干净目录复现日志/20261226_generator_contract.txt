@@ -14,4 +14,4 @@ fs20000000_signal_snr10_raw power_error 0.000116 native_detected True python_own
 fs20000000_signal_snr10_adc8 power_error 0.000114 native_detected True python_own_detected True
 fs20000000_noise_snr0_raw power_error 2.7e-05 native_detected False python_own_detected False
 fs20000000_noise_snr0_adc8 power_error 1.3e-05 native_detected False python_own_detected False
-GENERATOR_CONTRACT_PASSED 135.45331559999977
+GENERATOR_CONTRACT_PASSED 95.73219490000065

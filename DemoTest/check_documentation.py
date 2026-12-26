@@ -50,6 +50,7 @@ def check_documentation():
     for p in (root/'DemoTest').rglob('*.m'):
         headers=re.findall(r'^function\s+([^\n]+)',p.read_text(encoding='utf-8-sig'),re.M)
         assert len(headers)==1 and re.search(r'\b'+re.escape(p.stem)+r'\s*\(',headers[0]),p
+        assert not re.search(r'@\s*\(',p.read_text(encoding='utf-8-sig')),('MATLAB anonymous function',p)
         assert p.stem.split('_')[0] in verbs and re.fullmatch(r'[a-z]+(?:_[a-z0-9]+)+',p.stem),p
     for p in (root/'DemoTest').rglob('*.ps1'):
         names=re.findall(r'^function\s+([a-z_]+)\s*\{',p.read_text(encoding='utf-8-sig'),re.M)

@@ -11,7 +11,10 @@
     Add-Type -AssemblyName System.IO.Compression.FileSystem
     [IO.Compression.ZipFile]::ExtractToDirectory($archive, $work)
     $src=Join-Path $work 'upstream'
-    $units=@('satmisc/satdetect_live.cpp','satmisc/satdetect_systems.cpp','satmisc/line_tracker.cpp','satmisc/sat_id.cpp','geo/passes.cpp','geo/doppler_fit.cpp','dsp/dsp_compat.cpp') | ForEach-Object {Join-Path "$src/core/src" $_}
+    $units=@()
+    foreach($unit in @('satmisc/satdetect_live.cpp','satmisc/satdetect_systems.cpp','satmisc/line_tracker.cpp','satmisc/sat_id.cpp','geo/passes.cpp','geo/doppler_fit.cpp','dsp/dsp_compat.cpp')) {
+        $units += Join-Path "$src/core/src" $unit
+    }
     Push-Location $work
     try {
      & g++.exe -std=c++17 -O2 -flto -D_USE_MATH_DEFINES -DDECT2_PORTABLE -ffunction-sections -fdata-sections '-Wl,--gc-sections' "-I$src/core/include" ./main.cpp @units -o ./starlink_test.exe
