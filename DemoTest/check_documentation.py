@@ -13,7 +13,7 @@ def check_documentation():
     assert '# GIT地址\n' in agents and '# 工程名称\n' in agents
     overview=design.split('## 功能概述\n',1)[1].split('\n## ',1)[0].strip()
     assert 0<len(overview)<=150
-    for heading in ['功能概述','模块功能与性能','目录结构']:
+    for heading in ['功能概述','模块功能与性能','功能列表','目录结构']:
         count=sum(len(re.findall(r'^#{1,6}\s+'+heading+r'\s*$',p.read_text(encoding='utf-8-sig'),re.M)) for p in docs)
         assert count==1,(heading,count)
     for p in root.rglob('*.zip'):
@@ -27,12 +27,12 @@ def check_documentation():
     maintained={p.relative_to(root).as_posix() for name in ['Source','Doc','DemoTest','Script'] for p in [root/name,*[v for v in (root/name).rglob('*') if v.is_dir()]] if not any(v in {'__pycache__','build'} or v.endswith('.egg-info') for v in p.parts)}
     declared=set(re.findall(r'^\|((?:Source|Doc|DemoTest|Script)(?:/[^|]+)?)\|',agents,re.M))
     assert maintained==declared,{'missing':sorted(maintained-declared),'extra':sorted(declared-maintained)}
-    f=design.split('### 功能项\n',1)[1].split('### 性能项\n',1)[0]
+    f=design.split('### 功能列表\n',1)[1].split('### 性能项\n',1)[0]
     perf=design.split('### 性能项\n',1)[1].split('\n## ',1)[0]
-    functions=re.findall(r'^(\d+)\. (.+)$',f,re.M);performance=re.findall(r'^(\d+)\. (.+)$',perf,re.M)
+    functions=re.findall(r'^(\d+)、(.+)$',f,re.M);performance=re.findall(r'^(\d+)\. (.+)$',perf,re.M)
     assert [int(n) for n,_ in functions]==list(range(1,len(functions)+1))
     assert [int(n) for n,_ in performance]==list(range(1,len(performance)+1))
-    assert len(functions)==26 and len(performance)==12
+    assert len(functions)==34 and len(performance)==12
     for _,text in functions:assert re.match(r'(支持|能够|具备)',text) and not re.search(r'\d',text),text
     for _,text in performance:assert re.search(r'不超过|不少于|不小于|不大于|大于|小于',text) and re.search(r'\d',text),text
     for kind,items in [('功能',functions),('性能',performance)]:

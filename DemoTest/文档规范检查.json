@@ -1,7 +1,7 @@
 {
   "passed": true,
   "overview_characters": 112,
-  "functional_requirements": 26,
+  "functional_requirements": 34,
   "performance_requirements": 12,
   "own_python_file_count": 59,
   "all_requirements_have_test_rows": true,
