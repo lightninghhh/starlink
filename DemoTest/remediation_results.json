@@ -204,7 +204,7 @@
     "Doc/安装与调用.md": "5b5921bad2ec21fb5c0792edc7286fb63ba62d907e581898428fbe0fe43f402c",
     "Doc/星链周期特征检测模块_教案.md": "6110760a7924320e1353ddfbc75ae382ab01ba9538fb899e75c09e6bb37d75df",
     "Doc/星链周期特征检测模块_测试报告.md": "d6c0b20c5b71b7fab3c0e548b156098a631809a6262c23214fb99ce4644b5aef",
-    "Doc/星链周期特征检测模块_设计实施方案.md": "560f4a37f82afd175108ad33334a45ee6f5d56ff94860ed88a855becaec545ee",
+    "Doc/星链周期特征检测模块_设计实施方案.md": "af8fed30b4b69549e253d82985909a704d3d9eb6be89b9b1e6b2723a698fb9b4",
     "Doc/独立运行操作手册.md": "6d4310e7d06820e6e9153f115564c904a7457f3befb937b79b339f7ce46454bf"
   },
   "log_sha256": {
@@ -396,5 +396,22 @@
     "scope": "Current project names in maintained documentation and runtime display; Starlink as satellite-system name, upstream titles, licenses and program identifiers retain their technical meaning.",
     "runtime_source_changed": true,
     "migration_evidence": "DemoTest/git_name_migration.json"
+  },
+  "overview_review": {
+    "passed": true,
+    "characters": 112,
+    "unique_formal_overview": true,
+    "code_mapping": [
+      "read_iq",
+      "generate_samples",
+      "process_samples",
+      "analyze_envelope",
+      "feed_mode",
+      "plot_results",
+      "configure_mode",
+      "reset_receiver",
+      "read_telemetry"
+    ],
+    "runtime_code_changed": false
   }
 }
