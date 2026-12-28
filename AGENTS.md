@@ -1,6 +1,13 @@
 # 工程名称
-中文：星链周期特征检测模块
-英文：Starlink Periodic Feature Detector
+
+## 中文名称
+星链周期特征检测模块
+
+## 英文名称
+Starlink Periodic Feature Detector
+
+## 关键词
+IQ信号、功率包络、周期特征检测、FFT、谐波分析
 
 ## 工程地址
 https://github.com/lightninghhh/starlink.git

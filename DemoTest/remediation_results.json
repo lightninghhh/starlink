@@ -196,7 +196,7 @@
     "DemoTest/cpp-reference/build_reference.ps1": "bf495dcce556c3b84d2e178a4c47600707179779729478c20fccace13864d284"
   },
   "document_sha256": {
-    "AGENTS.md": "98f0232d0b84e888931004de94d37d6e5849e491ec5240f4b040535d57f5ac75",
+    "AGENTS.md": "dcb47023e1398055bfbca46885314d321fa3644b02afafcda76ca739cb80f185",
     "Doc/ADDITIONAL-TERMS.md": "a0238fc91b7fa25458d59ac830ca951b836da10eef9c1bb2e9265436308fc9f2",
     "Doc/CONTRIBUTORS.md": "eae953fff3f8ac3c25dab9cac92ca987c7a7afa743b065e460494dc28bd55a48",
     "Doc/THIRD_PARTY.md": "f27eafe87db339d72ba061896f065ecb860e8efee9fd60c443ccffcf429620c6",
@@ -382,5 +382,18 @@
     "sha256": "2d267d4b24122f92da9d653ffce9957627d0f5cc0637993f83c9349b99a5f58d",
     "feature_db": 95.37467956542969,
     "detected": true
+  },
+  "project_name_review": {
+    "passed": true,
+    "canonical_chinese": "星链周期特征检测模块",
+    "canonical_english": "Starlink Periodic Feature Detector",
+    "ordered_subsections": [
+      "中文名称",
+      "英文名称",
+      "关键词"
+    ],
+    "keyword_count": 5,
+    "scope": "Current project names in maintained documentation and runtime display; Starlink as satellite-system name, upstream titles, licenses and program identifiers retain their technical meaning.",
+    "runtime_source_changed": false
   }
 }
