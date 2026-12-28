@@ -37,6 +37,10 @@ def check_documentation():
     for _,text in performance:assert re.search(r'不超过|不少于|不小于|不大于|大于|小于',text) and re.search(r'\d',text),text
     for kind,items in [('功能',functions),('性能',performance)]:
         for n,_ in items:assert len(re.findall(r'^\|'+kind+n+r'\|',report,re.M))==1,(kind,n)
+    case_rows=re.findall(r'^\|(功能|性能)(\d+)\|([FP]\d+)\|([^|]+)\|',report,re.M)
+    assert len(case_rows)==46 and len({row[2] for row in case_rows})==46
+    for kind,n,case,description in case_rows:
+        assert case==('F' if kind=='功能' else 'P')+n.zfill(2) and '；' in description and len(description)>8
     own=[]
     verbs={'analyze','build','check','clear','configure','create','feed','format','generate','get','load','modulate','plot','prepare','process','quantize','query','read','reset','resolve','run','set','validate','verify'}
     for folder in ['Source','DemoTest']:
