@@ -22,5 +22,6 @@
       "git_path": "Doc/参考文献/内置源C++测试驱动.zip",
       "sha256": "4ce2d3edcd4fd05186dbd176c289a810af3c3e666d615def842ab088a8d2b84f"
     }
-  }
+  },
+  "snapshot_url_prefix": "https://codeload.github.com/lightninghhh/starlink/zip/"
 }

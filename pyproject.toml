@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "starlink-periodic-detector"
 version = "0.2.3"
-description = "Starlink Periodic Feature Detector"
+description = "starlink"
 readme = "Doc/安装与调用.md"
 requires-python = ">=3.12"
 license = "GPL-3.0-or-later"

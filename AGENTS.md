@@ -4,13 +4,13 @@
 星链周期特征检测模块
 
 ## 英文名称
-Starlink Periodic Feature Detector
+starlink
 
 ## 关键词
 IQ信号、功率包络、周期特征检测、FFT、谐波分析
 
-## 工程地址
-https://github.com/lightninghhh/starlink.git
+# GIT地址
+https://git.code.tencent.com/WuQiyou/starlink.git
 
 ## 存储目录结构
 

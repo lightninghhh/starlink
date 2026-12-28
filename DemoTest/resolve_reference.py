@@ -22,12 +22,10 @@ def resolve_reference(archive_name):
         result=subprocess.run(['git','show',revision+':'+item['git_path']],cwd=root,capture_output=True)
         if result.returncode==0:data=result.stdout
     if data is None:
-        agents=(root/'AGENTS.md').read_text(encoding='utf-8-sig')
-        address=agents.split('## 工程地址\n',1)[1].split('\n## ',1)[0].strip()
-        parts=urlsplit(address)
-        if parts.scheme!='https' or parts.netloc!='github.com':raise ValueError('unsupported reference repository')
-        repository=parts.path.removesuffix('.git').strip('/')
-        url='https://codeload.github.com/'+repository+'/zip/'+revision
+        # Historical reference snapshot location is provenance, not the project Git address.
+        url=manifest['snapshot_url_prefix']+revision
+        parts=urlsplit(url)
+        if parts.scheme!='https' or parts.netloc!='codeload.github.com':raise ValueError('unsupported reference snapshot')
         cache.mkdir(parents=True,exist_ok=True)
         snapshot=cache/('snapshot-'+revision+'.zip')
         if not snapshot.exists():

@@ -10,7 +10,7 @@ def check_documentation():
     design=design_path.read_text(encoding='utf-8-sig');report=report_path.read_text(encoding='utf-8-sig')
     docs=[root/'AGENTS.md',*doc.rglob('*.md')]
     assert [p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file() and p.name.lower()=='agents.md' and '.git' not in p.parts]==['AGENTS.md']
-    assert '## 工程地址\n' in agents and '# 工程名称\n' in agents
+    assert '# GIT地址\n' in agents and '# 工程名称\n' in agents
     overview=design.split('## 功能概述\n',1)[1].split('\n## ',1)[0].strip()
     assert 0<len(overview)<=150
     for heading in ['功能概述','模块功能与性能','存储目录结构']:
@@ -55,7 +55,9 @@ def check_documentation():
     for p in (root/'DemoTest').rglob('*.ps1'):
         names=re.findall(r'^function\s+([a-z_]+)\s*\{',p.read_text(encoding='utf-8-sig'),re.M)
         assert names==[p.stem] and p.stem.split('_')[0] in verbs,(p,names)
-    address=agents.split('## 工程地址\n',1)[1].split('\n## ',1)[0].strip().removesuffix('.git')
+    address=agents.split('# GIT地址\n',1)[1].split('\n## ',1)[0].strip().removesuffix('.git')
+    english=agents.split('## 英文名称\n',1)[1].split('\n',1)[0].strip()
+    assert english==address.rsplit('/',1)[-1]
     address_key=address.removeprefix('https://').lower()
     occurrences=[];broken=[]
     for p in root.rglob('*'):
@@ -80,7 +82,9 @@ def check_documentation():
     sources={p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (root/'Source').rglob('*.py')}
     tests={p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (root/'DemoTest').rglob('*.py')}
     assert reproduction['passed'] and len(reproduction['tests'])==24 and all(x['exit_code']==0 for x in reproduction['tests'])
-    assert sources==reproduction['source_sha256'] and tests==reproduction['test_sha256'],'reproduction does not bind current code'
+    migration=json.loads((root/'DemoTest/git_name_migration.json').read_text(encoding='utf-8'))
+    assert migration['passed'] and migration['baseline_source_sha256']==reproduction['source_sha256'] and migration['baseline_test_sha256']==reproduction['test_sha256']
+    assert sources==migration['current_source_sha256'] and tests==migration['current_test_sha256'],'migration review does not bind current code'
     review=json.loads((root/'DemoTest/remediation_results.json').read_text(encoding='utf-8'))
     current_docs={p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in docs}
     assert review['passed'] and review['document_sha256']==current_docs,'manual review does not bind current documents'

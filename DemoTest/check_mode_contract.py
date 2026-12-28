@@ -35,7 +35,7 @@ def check_mode_contract():
     for key,value in flat.items():
         if key.endswith('.name'):
             assert reference_profile[key]==json.loads((d/'reference_inputs.json').read_text(encoding='utf-8'))['upstream_mode_name']
-            assert value=='Starlink Periodic Feature Detector'
+            assert value=='starlink'
         elif isinstance(value,str):assert value==reference_profile[key],key
         else:assert float(value)==float(reference_profile[key]),key
     mode=create_mode();cursor=0;records=[];max_db=0.;max_time=0.;comparisons=0
@@ -62,13 +62,13 @@ def check_mode_contract():
             for pykey,cppkey in [('rateHz','rateHz'),('measuredHz','measuredHz'),('levelDb','frameDb')]:
                 error=abs(float(frame[pykey])-float(reference[cppkey]));assert error<(.05 if pykey=='levelDb' else 1e-9),(i,line,pykey,error)
                 if pykey=='levelDb':max_db=max(max_db,error)
-            assert frame['detected']==bool(int(reference['detected'])) and frame['name']=='Starlink Periodic Feature Detector' and reference['name']==json.loads((d/'reference_inputs.json').read_text(encoding='utf-8'))['upstream_mode_name']
+            assert frame['detected']==bool(int(reference['detected'])) and frame['name']=='starlink' and reference['name']==json.loads((d/'reference_inputs.json').read_text(encoding='utf-8'))['upstream_mode_name']
             assert abs(result['snrDb']-float(reference['snrDb']))<.05
             expected_summary=reference['summary']
             if frame['detected']:
                 original_name=json.loads((d/'reference_inputs.json').read_text(encoding='utf-8'))['upstream_mode_name']
                 assert expected_summary.startswith(original_name+' detected: ')
-                expected_summary='Starlink Periodic Feature Detector'+expected_summary[len(original_name):]
+                expected_summary='starlink'+expected_summary[len(original_name):]
             assert format_summary(result)==expected_summary,(i,line,'summary')
         records.append(dict(event=i,command=line,ready=query_readiness(mode),has=result is not None,telemetry=result))
     assert len(cpp)==len(commands) and cursor==count
@@ -79,7 +79,7 @@ def check_mode_contract():
     after_reset=commands.index('feed 0',commands.index('reset'));assert not records[after_reset]['has']
     assert records[after_reset+2]['telemetry']['seq']>1
     # Returned snapshots cannot modify shared receiver state.
-    last=read_telemetry(mode);last['frames'][0]['name']='changed';assert read_telemetry(mode)['frames'][0]['name']=='Starlink Periodic Feature Detector'
+    last=read_telemetry(mode);last['frames'][0]['name']='changed';assert read_telemetry(mode)['frames'][0]['name']=='starlink'
     a=get_mode_config();a['system']['frameHz']=1;assert get_mode_config()['system']['frameHz']==750
     second=create_mode();assert not query_readiness(second) and read_telemetry(second) is None
     invalid_tests=0
