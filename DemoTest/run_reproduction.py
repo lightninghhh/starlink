@@ -15,7 +15,7 @@ def run_reproduction():
         assert p.resolve().is_relative_to(target.resolve())
         if p.exists():p.unlink();removed.append(name)
     commands=[
-      ('build_cpp',['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(d/'cpp-reference/build_reference.ps1')]),
+      ('build_cpp',['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(target/'Script/build_reference.ps1')]),
       ('interface',[sys.executable,str(d/'check_interface.py')]),
       ('mode_build',[sys.executable,str(d/'build_mode_reference.py')]),
       ('mode_contract',[sys.executable,str(d/'check_mode_contract.py')]),

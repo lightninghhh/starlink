@@ -12,12 +12,13 @@ IQ信号、功率包络、周期特征检测、FFT、谐波分析
 # GIT地址
 https://git.code.tencent.com/WuQiyou/starlink.git
 
-## 存储目录结构
+# 目录结构
 
 根目录保存工程约定与构建配置。下表覆盖正式交付的每个目录；本地运行生成的缓存、构建和安装元数据不属于交付。
 
 |目录|内容|
 |---|---|
+|Script|构建及维护脚本；测试生成数据仍保存在DemoTest|
 |Source|功能源码|
 |Source/starlink_detector|可安装命名空间包|
 |Doc|规范与学习文档|
@@ -27,7 +28,7 @@ https://git.code.tencent.com/WuQiyou/starlink.git
 |DemoTest|验收入口及结果|
 |DemoTest/Data|回归信号与噪声元数据；配套IQ按测试步骤生成|
 |DemoTest/RealData|公开实采描述、包络及对照结果|
-|DemoTest/cpp-reference|C++参考构建入口与对照输出|
+|DemoTest/cpp-reference|C++参考程序构建产物与对照输出|
 |DemoTest/干净目录复现日志|干净副本运行日志归档|
 |DemoTest/扩展验证|扩展边界用例输出|
 |DemoTest/扩展验证/code_trace|C++中间量导出|

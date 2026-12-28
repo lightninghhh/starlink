@@ -1,7 +1,9 @@
 ﻿function build_reference {
     $ErrorActionPreference='Stop'
+    [Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false)
+    $env:PYTHONIOENCODING='utf-8'
     $env:PATH='C:\msys64\ucrt64\bin;'+$env:PATH
-    $projectRoot=Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
+    $projectRoot=Split-Path $PSScriptRoot -Parent
     $resolver=Join-Path $projectRoot 'DemoTest\resolve_reference.py'
     $archive=& python $resolver 'C++基准参考源码.zip'
     if($LASTEXITCODE -ne 0){throw 'Pinned reference preparation failed'}
@@ -19,7 +21,7 @@
     try {
      & g++.exe -std=c++17 -O2 -flto -D_USE_MATH_DEFINES -DDECT2_PORTABLE -ffunction-sections -fdata-sections '-Wl,--gc-sections' "-I$src/core/include" ./main.cpp @units -o ./starlink_test.exe
      if($LASTEXITCODE -ne 0){throw 'Build failed; existing executable preserved'}
-     Copy-Item -LiteralPath "$work\starlink_test.exe" -Destination "$PSScriptRoot\starlink_test.exe" -Force
+     Copy-Item -LiteralPath "$work\starlink_test.exe" -Destination (Join-Path $projectRoot 'DemoTest\cpp-reference\starlink_test.exe') -Force
     } finally {Pop-Location}
     Write-Output 'Archived reference build succeeded; existing project sources unchanged.'
 }

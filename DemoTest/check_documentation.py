@@ -13,7 +13,7 @@ def check_documentation():
     assert '# GIT地址\n' in agents and '# 工程名称\n' in agents
     overview=design.split('## 功能概述\n',1)[1].split('\n## ',1)[0].strip()
     assert 0<len(overview)<=150
-    for heading in ['功能概述','模块功能与性能','存储目录结构']:
+    for heading in ['功能概述','模块功能与性能','目录结构']:
         count=sum(len(re.findall(r'^#{1,6}\s+'+heading+r'\s*$',p.read_text(encoding='utf-8-sig'),re.M)) for p in docs)
         assert count==1,(heading,count)
     for p in root.rglob('*.zip'):
@@ -24,8 +24,8 @@ def check_documentation():
                 assert Path(item).suffix.lower() not in {'.py','.m','.cpp','.h','.hpp','.md','.txt','.patch'},(p,item,'source/document archive must stay outside delivery')
     assert not list(doc.rglob('*.zip'))
     assert not list(doc.rglob('*.patch'))
-    maintained={p.relative_to(root).as_posix() for name in ['Source','Doc','DemoTest'] for p in [root/name,*[v for v in (root/name).rglob('*') if v.is_dir()]] if not any(v in {'__pycache__','build'} or v.endswith('.egg-info') for v in p.parts)}
-    declared=set(re.findall(r'^\|((?:Source|Doc|DemoTest)(?:/[^|]+)?)\|',agents,re.M))
+    maintained={p.relative_to(root).as_posix() for name in ['Source','Doc','DemoTest','Script'] for p in [root/name,*[v for v in (root/name).rglob('*') if v.is_dir()]] if not any(v in {'__pycache__','build'} or v.endswith('.egg-info') for v in p.parts)}
+    declared=set(re.findall(r'^\|((?:Source|Doc|DemoTest|Script)(?:/[^|]+)?)\|',agents,re.M))
     assert maintained==declared,{'missing':sorted(maintained-declared),'extra':sorted(declared-maintained)}
     f=design.split('### 功能项\n',1)[1].split('### 性能项\n',1)[0]
     perf=design.split('### 性能项\n',1)[1].split('\n## ',1)[0]
@@ -52,10 +52,10 @@ def check_documentation():
         assert len(headers)==1 and re.search(r'\b'+re.escape(p.stem)+r'\s*\(',headers[0]),p
         assert not re.search(r'@\s*\(',p.read_text(encoding='utf-8-sig')),('MATLAB anonymous function',p)
         assert p.stem.split('_')[0] in verbs and re.fullmatch(r'[a-z]+(?:_[a-z0-9]+)+',p.stem),p
-    for p in (root/'DemoTest').rglob('*.ps1'):
+    for p in (root/'Script').rglob('*.ps1'):
         names=re.findall(r'^function\s+([a-z_]+)\s*\{',p.read_text(encoding='utf-8-sig'),re.M)
         assert names==[p.stem] and p.stem.split('_')[0] in verbs,(p,names)
-    address=agents.split('# GIT地址\n',1)[1].split('\n## ',1)[0].strip().removesuffix('.git')
+    address=agents.split('# GIT地址\n',1)[1].split('\n# ',1)[0].strip().removesuffix('.git')
     english=agents.split('## 英文名称\n',1)[1].split('\n',1)[0].strip()
     assert english==address.rsplit('/',1)[-1]
     address_key=address.removeprefix('https://').lower()
