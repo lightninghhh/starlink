@@ -4,13 +4,13 @@
 星链周期特征检测模块
 
 ## 英文名称
-starlink
+JXAlgSigDetectorStarlink
 
 ## 关键词
 IQ信号、功率包络、周期特征检测、FFT、谐波分析
 
 # GIT地址
-https://git.code.tencent.com/WuQiyou/starlink.git
+https://git.code.tencent.com/JXCodeRepository/JXAlgSigDetectorStarlink.git
 
 # 目录结构
 
