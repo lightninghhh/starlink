@@ -65,12 +65,12 @@
               "measuredHz": 749.955,
               "levelDb": 14.56736946105957,
               "detected": true,
-              "name": "Starlink Periodic Feature Detector"
+              "name": "JXAlgSigDetectorStarlink"
             }
           ],
           "spectrum": []
         },
-        "summary": "Starlink Periodic Feature Detector detected: 14.6 dB",
+        "summary": "JXAlgSigDetectorStarlink detected: 14.6 dB",
         "plots": {
           "plotted": true,
           "preview_samples": 65536,
@@ -127,7 +127,7 @@
               "measuredHz": 749.9699999999999,
               "levelDb": 1.7792716026306152,
               "detected": false,
-              "name": "Starlink Periodic Feature Detector"
+              "name": "JXAlgSigDetectorStarlink"
             }
           ],
           "spectrum": []

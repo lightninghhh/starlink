@@ -32,13 +32,13 @@ def check_documentation():
     functions=re.findall(r'^(\d+)、(.+)$',f,re.M);performance=re.findall(r'^(\d+)\. (.+)$',perf,re.M)
     assert [int(n) for n,_ in functions]==list(range(1,len(functions)+1))
     assert [int(n) for n,_ in performance]==list(range(1,len(performance)+1))
-    assert len(functions)==34 and len(performance)==12
+    assert len(functions)==35 and len(performance)==12
     for _,text in functions:assert re.match(r'(支持|能够|具备)',text) and not re.search(r'\d',text),text
     for _,text in performance:assert re.search(r'不超过|不少于|不小于|不大于|大于|小于',text) and re.search(r'\d',text),text
     for kind,items in [('功能',functions),('性能',performance)]:
         for n,_ in items:assert len(re.findall(r'^\|'+kind+n+r'\|',report,re.M))==1,(kind,n)
     case_rows=re.findall(r'^\|(功能|性能)(\d+)\|([FP]\d+)\|([^|]+)\|',report,re.M)
-    assert len(case_rows)==46 and len({row[2] for row in case_rows})==46
+    assert len(case_rows)==len(functions)+len(performance) and len({row[2] for row in case_rows})==len(case_rows)
     for kind,n,case,description in case_rows:
         assert case==('F' if kind=='功能' else 'P')+n.zfill(2) and '；' in description and len(description)>8
     own=[]
