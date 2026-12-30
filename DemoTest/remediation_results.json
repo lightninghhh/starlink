@@ -196,7 +196,7 @@
     "DemoTest/cpp-reference/build_reference.ps1": "bf495dcce556c3b84d2e178a4c47600707179779729478c20fccace13864d284"
   },
   "document_sha256": {
-    "AGENTS.md": "26045c9f80e20a6c4a598766cf04b84ff0fcd89ef28b550b5e8714d35130a7e6",
+    "AGENTS.md": "cc468df5369381bd530a06ff903792a054e7cd05f80f5782580f34542dc473fe",
     "Doc/ADDITIONAL-TERMS.md": "a0238fc91b7fa25458d59ac830ca951b836da10eef9c1bb2e9265436308fc9f2",
     "Doc/CONTRIBUTORS.md": "eae953fff3f8ac3c25dab9cac92ca987c7a7afa743b065e460494dc28bd55a48",
     "Doc/THIRD_PARTY.md": "f27eafe87db339d72ba061896f065ecb860e8efee9fd60c443ccffcf429620c6",
@@ -205,7 +205,8 @@
     "Doc/星链周期特征检测模块_教案.md": "6110760a7924320e1353ddfbc75ae382ab01ba9538fb899e75c09e6bb37d75df",
     "Doc/星链周期特征检测模块_测试报告.md": "fc196121ad207409f806a387be2667bba88123f6c861190d72f8092958efca1d",
     "Doc/星链周期特征检测模块_设计实施方案.md": "466db3595187cae8b6a2893aff0ff6e5dd06c44fb60a9588fbbbc624c70d9b76",
-    "Doc/独立运行操作手册.md": "6d4310e7d06820e6e9153f115564c904a7457f3befb937b79b339f7ce46454bf"
+    "Doc/独立运行操作手册.md": "6d4310e7d06820e6e9153f115564c904a7457f3befb937b79b339f7ce46454bf",
+    "Doc/星链周期特征检测模块_功能演示视频.md": "852904a1eb04d54619da5edc0d6d48ea5e2b3ad71939d01c5778e27d2e276eec"
   },
   "log_sha256": {
     "DemoTest/干净目录复现日志/20261226_build_cpp.txt": "bbe87328666c2eaf280d022c134704874ce0d4f3e1b30662b13a0af892d53671",
